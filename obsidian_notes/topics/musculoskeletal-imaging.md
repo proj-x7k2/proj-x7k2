@@ -1,7 +1,7 @@
 ---
 title: "근골격 영상"
 scope: "관절, 골, 근육, 골종양"
-updated: 2026-11-09
+updated: 2026-11-23
 ---
 # 근골격 영상
 
@@ -35,6 +35,9 @@ Slipped capital femoral epiphysis(SCFE)·hip dysplasia 등으로 cementless Zuri
 ### 성장기 개 tibial tuberosity avulsion fracture의 implant 제거 후 방사선 평가
 Tibial tuberosity avulsion fracture 수술 후 23-28일에 implant를 제거한 성장기 개 5마리의 양측 hindlimb radiograph 측정에서, 수술 limb은 정상 limb보다 tibial plateau angle(TPA)이 낮고 axial tuberosity position은 크며 transverse position은 작았으나 gait analysis의 total pressure index에는 차이가 없었다 ([[papers/2026-42994409-tibial-tuberosity-avulsion-implant-removal|Hayes 2026]]; 증례군, n=5). Implant를 남긴 역사적 코호트(n=6)와 의미 있는 해부학적 차이는 없었고, 음의 TPA는 제거군 0마리 vs 역사적 코호트 2/6마리였다. 조기 implant 제거가 정상 해부학을 보존하지는 못했으나 기능은 유지되었다는 결론으로, 5마리·역사적 대조에 근거한 제한적 근거다.
 
+### Legg-Calvé-Perthes disease(LCPD) 개의 FHNO 후 proximal femur 방사선 변화
+LCPD 개 7마리와 non-LCPD hip luxation/subluxation 개 9마리의 FHNO 전·직후·1개월 hip-extended VD 방사선 측정에서, 수술 limb의 proximal diaphyseal bone thickness와 mid-diaphyseal soft tissue thickness는 LCPD군에서 모든 시점에 더 낮았고, proximal diaphyseal cortical thickness index는 수술 전 차이가 없다가 1개월째 LCPD군에서 더 컸다 ([[papers/2026-43063984-femoral-bone-changes-fhno-lcpd|Nam 2026]]; 군 간 비교 방사선 측정 연구, n=16). 저자들은 FHNO 후 방사선 변화가 femoral head를 넘어 proximal femur로 확장될 수 있다고 시사했으나, 추적이 1개월이고 임상 기능과의 연관은 제시되지 않아 — 제한적 근거.
+
 ## 상충되는 근거
 (아직 없음)
 
@@ -50,7 +53,10 @@ Tibial tuberosity avulsion fracture 수술 후 23-28일에 implant를 제거한 
 - ETF 고정 고양이에서 방사선상 정복 정확도·골유합과 기능적 결과의 관계는 초록만으로는 알 수 없다.
 - Tibial tuberosity avulsion 후 TPA 감소·tuberosity 위치 변화가 장기 기능(성장 종료 후)에 영향을 주는지, 어느 시점의 implant 제거가 변형을 줄이는지는 5마리·역사적 대조 연구로는 알 수 없다.
 
+- LCPD 개의 FHNO 후 proximal femur cortical 변화가 1개월 이후에도 지속·진행하는지, 임상 기능 회복과 관련 있는지는 n=16·1개월 추적으로는 알 수 없다.
+
 ## 관련 논문
+- [[papers/2026-43063984-femoral-bone-changes-fhno-lcpd]] — LCPD 개의 FHNO 후 1개월 proximal diaphyseal cortical thickness index가 non-LCPD보다 큼 (군 간 비교 연구, n=16)
 - [[papers/2026-42763011-us-vs-radiography-leishmaniasis-joints]] — leishmaniasis 관절병변 검출에서 초음파가 방사선보다 우수 (전향적 연구, n=43)
 - [[papers/2026-42760893-tplo-popliteus-sparing-radiographic-healing]] — popliteus-sparing TPLO가 45일차 방사선 골유합 점수 개선 (무작위대조군연구, n=100)
 - [[papers/2026-42762824-8-week-tplo-radiographs-management-plan]] — 8주차 TPLO 방사선이 관리계획 변경으로 이어지는 경우는 드묾 (전향적 연구, n=97/291건)

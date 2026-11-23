@@ -1,5 +1,533 @@
 [
   {
+    "pmid": "43067099",
+    "title": "Intra-arterial vinblastine is well tolerated for the treatment of urothelial cell carcinomas and prostatic carcinomas in dogs.",
+    "journal": "American Journal of Veterinary Research",
+    "year": "2026",
+    "authors": [
+      "Oriane Vigouroux",
+      "Alex Horton",
+      "Jen O'Keeffe",
+      "Laura Letwin",
+      "Gerard McLauchlan"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43067099/",
+    "doi": "10.2460/ajvr.26.07.0331",
+    "study_type": "후향적 연구",
+    "sample_size": "14",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43067099-intra-arterial-vinblastine-urothelial-prostatic",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "interventional"
+    ],
+    "system": [
+      "urogenital",
+      "oncology"
+    ],
+    "topics": [
+      "vascular-imaging"
+    ],
+    "tags": [
+      "dog",
+      "interventional",
+      "urogenital",
+      "oncology"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "단일 사설 의뢰병원에서 2016년 9월~2023년 9월 internal iliac artery를 통한 intra-arterial vinblastine으로 치료한 urothelial cell carcinoma(n=8) 또는 prostatic carcinoma(n=6) 개 14마리의 의무기록을 분석했다. 모든 증례에서 internal iliac artery를 통한 투여가 성공했다. 임상 경과가 보고된 10마리 중 9마리가 호전, 1마리가 안정이었고, restaging이 가능했던 8마리 중 partial response 2, stable disease 4, progressive disease 2였다. 저자들은 내약성이 양호하고 빠른 임상 호전에 기여할 수 있으나 추가 연구가 필요하다고 결론지었다.",
+    "summary_en": "Fourteen dogs with urothelial cell carcinoma (n=8) or prostatic carcinoma (n=6) treated with intra-arterial vinblastine via the internal iliac arteries were reviewed retrospectively. Administration was technically successful in all dogs. Of 10 dogs with reported clinical outcome, 9 improved and 1 was stable; of 8 restaged dogs, 2 had partial response, 4 stable disease, and 2 progressive disease. The authors conclude the treatment was well tolerated and promising, but more research is needed.",
+    "clinical_takeaway_ko": "하부요로·전립선 carcinoma에서 internal iliac artery 선택적 카테터 접근을 이용한 intra-arterial 화학요법이 기술적으로 가능한 중재 옵션임을 보여주는 예비 근거다. 다만 대조군이 없으므로 치료 선택을 바꿀 수준은 아니며, 영상 소견은 restaging 결과 정도만 초록에 제시되어 있다."
+  },
+  {
+    "pmid": "43065036",
+    "title": "Spatial accuracy and clinical feasibility of CT/US fusion imaging for hepatic interventions in dogs.",
+    "journal": "BMC Veterinary Research",
+    "year": "2026",
+    "authors": [
+      "Hye-Won Lee",
+      "Kija Lee",
+      "Sang-Kwon Lee"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43065036/",
+    "doi": "",
+    "study_type": "실험 연구",
+    "sample_size": "10",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43065036-ct-us-fusion-hepatic-interventions-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "CT",
+      "ultrasound",
+      "interventional"
+    ],
+    "system": [
+      "hepatobiliary",
+      "abdomen",
+      "technique"
+    ],
+    "topics": [
+      "abdominal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "CT",
+      "ultrasound",
+      "interventional",
+      "hepatobiliary",
+      "abdomen",
+      "technique"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "건강한 Beagle 10마리에서 같은 전신마취 하에 재위치 없이 contrast-enhanced abdominal CT 직후 CT/US fusion imaging을 시행했다. Midline subcostal, right intercostal, left intercostal 3개 scan site에서 plane registration과 3-point manual landmark registration으로 fusion했고 gallbladder(GB)를 target으로 위치 오차를 측정했다. 계획된 60개 image set 중 58개에서 fusion에 성공했으며 실패 2건은 intragastric gas 때문의 subcostal 촬영이었다. 평균 fusion 시간은 72.7±30.2초였고 scan site 간 차이가 없었다. CT와 US의 GB margin 차이는 전 부위·평면에서 평균 2 mm 이하였고 질적 점수의 중앙값은 모든 항목에서 5점이었다.",
+    "summary_en": "In ten healthy Beagles, contrast CT was followed immediately by CT/US fusion under the same anesthesia at three scan sites, with the gallbladder as target. Fusion succeeded in 58/60 image sets (two subcostal failures from intragastric gas), mean fusion time was 72.7±30.2 s, and mean CT/US discrepancy was ≤2 mm in all planes. Quality scores had a median of 5 for all criteria. The authors suggest potential for image-guided hepatic interventions.",
+    "clinical_takeaway_ko": "CT와 초음파를 모두 운용하는 병원에서 간 병변 생검·aspiration 같은 중재 시 fusion imaging이 약 1분 내 mm 단위 정합을 제공할 수 있다는 가능성이 확인되었다. 다만 정합 대상이 정상 담낭이고 건강한 개체이므로, 병변 표적 정확도와 호흡 움직임은 별도 검증이 필요하다. Subcostal 접근은 위장 gas가 있으면 실패할 수 있다."
+  },
+  {
+    "pmid": "43064105",
+    "title": "Serum aldosterone concentrations in Cavalier King Charles Spaniels across ACVIM stages of myxomatous mitral valve disease and their associations with echocardiographic indices.",
+    "journal": "Veterinary Journal",
+    "year": "2026",
+    "authors": [
+      "Maksymilian Lewicki",
+      "Ewa Kumiega",
+      "Zuzanna Wojtczak",
+      "Agnieszka Noszczyk-Nowak"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43064105/",
+    "doi": "10.1016/j.tvjl.2026.106976",
+    "study_type": "기타",
+    "sample_size": "84",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43064105-serum-aldosterone-ckcs-mmvd",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "echocardiography"
+    ],
+    "system": [
+      "cardiovascular"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "dog",
+      "echocardiography",
+      "cardiovascular"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "ACVIM 기준으로 staging한 Cavalier King Charles Spaniel(CKCS) 84마리(A 11, B1 58, B2 7, C 8)에서 혈청 aldosterone 농도를 측정했다. 비보정 비교에서 B2+C군의 중앙값이 A+B1군보다 높았으나(707.0 vs 469.5 pmol/L; p=0.045, r_rb=0.332) 다변량 분석에서는 군 효과가 유의하지 않았다(p=0.072). Aldosterone과 개별 echocardiographic 지표 간 연관성은 FDR 보정 후 유의하지 않았다. 저자들은 예비적·가설 생성 수준의 결과라고 밝혔다.",
+    "summary_en": "In 84 CKCS staged by ACVIM criteria, unadjusted serum aldosterone was higher in B2+C than A+B1 dogs (707.0 vs 469.5 pmol/L; p=0.045), but the group effect was not significant in the multivariable model (p=0.072). No association between aldosterone and echocardiographic variables survived false discovery rate correction. The findings are preliminary and hypothesis-generating.",
+    "clinical_takeaway_ko": "혈청 aldosterone은 echocardiography로 정한 MMVD stage나 개별 심초음파 지표를 대신하거나 보완한다고 보기 어렵다. 내일 진료에서 stage 판단은 계속 echocardiography 지표에 의존하면 된다."
+  },
+  {
+    "pmid": "43063984",
+    "title": "Proximal Femoral Diaphyseal Bone Changes after Femoral Head and Neck Ostectomy in Dogs with Legg-Calvé-Perthes Disease.",
+    "journal": "Veterinary and Comparative Orthopaedics and Traumatology",
+    "year": "2026",
+    "authors": [
+      "Eunryel Nam",
+      "Honoka Murakami",
+      "Shota Kondo",
+      "Yuji Hamamoto",
+      "Hiromu Udagawa",
+      "Shushi Yamamoto",
+      "Toshikazu Sakai",
+      "Shidow Torisu",
+      "Muneki Honnami",
+      "Mitsuhiro Isaka"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43063984/",
+    "doi": "10.1055/a-2994-4005",
+    "study_type": "기타",
+    "sample_size": "16",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43063984-femoral-bone-changes-fhno-lcpd",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "radiography"
+    ],
+    "system": [
+      "musculoskeletal"
+    ],
+    "topics": [
+      "musculoskeletal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "radiography",
+      "musculoskeletal"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "Femoral head and neck ostectomy(FHNO)를 받은 Legg-Calvé-Perthes disease(LCPD) 개 7마리와 non-LCPD hip luxation/subluxation 개 9마리를 비교했다. Hip-extended ventrodorsal pelvic radiograph(수술 전, 직후, 1개월)에서 proximal·mid-diaphyseal femoral bone thickness와 mid-diaphyseal soft tissue thickness를 측정했고 반대쪽 limb을 기준으로 삼았다. 수술한 limb에서 LCPD군의 proximal diaphyseal bone thickness와 mid-diaphyseal soft tissue thickness는 모든 시점에서 더 낮았다. Proximal diaphyseal cortical thickness index는 수술 전 군 간 차이가 없었으나 1개월째 LCPD군에서 더 컸다.",
+    "summary_en": "Radiographic femoral bone and soft tissue thickness were compared before, immediately after, and 1 month after FHNO in 7 dogs with LCPD and 9 with non-LCPD hip luxation/subluxation, using the contralateral limb as reference. LCPD dogs had lower proximal diaphyseal bone and mid-diaphyseal soft tissue thickness at all time points, and a greater proximal diaphyseal cortical thickness index at 1 month. The authors suggest post-FHNO radiographic changes may extend beyond the femoral head to the proximal femur.",
+    "clinical_takeaway_ko": "LCPD 개의 FHNO 후 1개월 방사선에서 proximal femur cortical 변화가 나타날 수 있으므로, 술후 영상에서 이를 병적 소견으로 단정하지 말고 LCPD의 선행 위축(근위 diaphysis 두께·soft tissue 감소)과 구분해 해석해야 한다. 임상 기능과의 관계는 초록으로 알 수 없다."
+  },
+  {
+    "pmid": "43061543",
+    "title": "Ventral approach for ultrasound-guided perineural injection of the canine L7 spinal nerve: a cadaveric feasibility study.",
+    "journal": "Frontiers in Veterinary Science",
+    "year": "2026",
+    "authors": [
+      "R Dittmann",
+      "K Haenssgen",
+      "S Kaessmeyer",
+      "D Schweizer",
+      "P Barge-Carmona"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43061543/",
+    "doi": "",
+    "study_type": "실험 연구",
+    "sample_size": "14",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43061543-ventral-us-guided-l7-perineural-injection-cadaver",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "ultrasound",
+      "CT",
+      "interventional"
+    ],
+    "system": [
+      "spine",
+      "neuro"
+    ],
+    "topics": [
+      "spinal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "ultrasound",
+      "CT",
+      "interventional",
+      "spine",
+      "neuro"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "Degenerative lumbosacral disease에 동반되는 L7 spinal nerve neuropathy에 대한 targeted perineural injection 기법이 드물다는 배경에서, 중·대형견 cadaver에서 ventral ultrasound-guided approach를 양측으로 시행했다. Methylene blue와 contrast agent 혼합액 주입은 14회 중 11회 성공했고 CT로 전부 평가했으며 1예는 해부로 확인했다. 실패는 과체중 cadaver에서만 있었고, degenerative lumbosacral change가 있는 cadaver에서는 6회 중 5회 성공했다.",
+    "summary_en": "Using medium- to large-breed dog cadavers, a ventral ultrasound-guided approach to the L7 spinal nerve was tested with bilateral injections of methylene blue plus contrast. Eleven of 14 injections were successful on CT (dissection in one case). Failures occurred only in overweight cadavers, and 5/6 injections succeeded in cadavers with degenerative lumbosacral changes. In vivo validation is still needed.",
+    "clinical_takeaway_ko": "L7 neuropathy에 대한 perineural injection을 초음파 유도로 시도할 수 있는 ventral approach가 사체에서 가능함이 확인되었으나, 아직 생체 검증이 없어 내일 임상에 적용할 단계는 아니다. 향후 적용 시 비만 환자에서는 성공률이 떨어질 수 있다는 점을 염두에 둔다."
+  },
+  {
+    "pmid": "43059157",
+    "title": "Beating-heart pulmonary arteriotomy under cardiopulmonary bypass for heartworm extraction in three dogs without caval syndrome.",
+    "journal": "Veterinary Surgery",
+    "year": "2026",
+    "authors": [
+      "Murat Vurucu",
+      "Aykut Cokogullu"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43059157/",
+    "doi": "10.1111/vsu.70183",
+    "study_type": "증례군",
+    "sample_size": "3",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43059157-beating-heart-heartworm-extraction-cpb",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "echocardiography",
+      "radiography"
+    ],
+    "system": [
+      "cardiovascular",
+      "thorax"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "dog",
+      "echocardiography",
+      "radiography",
+      "cardiovascular",
+      "thorax"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "Caval syndrome가 없고 한 pulmonary arterial branch에서 adult heartworm이 5마리 이상 보인 heartworm 개 3마리에서, cardiopulmonary bypass(CPB) 하에 cardioplegic arrest 없이 beating-heart 상태로 pulmonary artery를 열어 adult heartworm을 외과적으로 제거했다. 세 마리 모두 생존·퇴원했고 주요 주술기 합병증은 없었다. 6~22개월 추적에서 heartworm antigen이 음성화되었고 echocardiography상 잔존 heartworm은 없었으며, pulmonary arterial dilation과 방사선 이상이 호전되고 right pulmonary artery distensibility(RPAD) index가 27.7/28.0/22.5%에서 38.8/35.6/35.4%로 증가했다.",
+    "summary_en": "Three dogs with heartworm disease (≥5 adult worms in one pulmonary arterial branch, no caval syndrome) underwent beating-heart pulmonary arteriotomy under CPB without cardioplegic arrest. All survived without major complications. During 6–22 months of follow-up, antigen tests became negative, no residual worms were seen on echocardiography, radiographic abnormalities and pulmonary arterial dilation improved, and RPAD index increased in all three dogs.",
+    "clinical_takeaway_ko": "Caval syndrome가 없어도 pulmonary artery 내 worm burden이 영상으로 뚜렷한 경우 외과적 제거라는 선택지가 보고되었으나, CPB가 필요해 일반 2차 병원에서 시행하기는 어렵다. 영상 측면에서는 RPAD index와 echocardiography가 제거 후 반응 추적에 사용되었다는 점이 참고할 만하다."
+  },
+  {
+    "pmid": "43057461",
+    "title": "Computed tomography extracellular volume fraction in canine hepatic fibrosis: a retrospective preliminary study.",
+    "journal": "Veterinary Journal",
+    "year": "2026",
+    "authors": [
+      "Yoshimichi Goda",
+      "Ayane Seki",
+      "Kiwamu Hanazono",
+      "Masahiro Tamura",
+      "Shushi Yamamoto",
+      "Toshikazu Sakai",
+      "Atsushi Sakatani",
+      "Shidow Torisu",
+      "Kenjiro Miyoshi"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43057461/",
+    "doi": "10.1016/j.tvjl.2026.106975",
+    "study_type": "후향적 연구",
+    "sample_size": "36",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43057461-ct-ecv-canine-hepatic-fibrosis",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "hepatobiliary",
+      "abdomen"
+    ],
+    "topics": [
+      "abdominal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "CT",
+      "hepatobiliary",
+      "abdomen"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "Triple-phase contrast-enhanced CT와 liver biopsy를 모두 받은 개 36마리에서, pre-contrast와 equilibrium phase의 간·aorta attenuation 변화와 hematocrit 보정으로 CT extracellular volume fraction(CT-ECV)을 계산했다. 개체 단위 분석에서 정상군 25마리의 평균 CT-ECV는 21.46±3.02%, 유의한 fibrosis군 11마리는 32.75±10.67%였고, CT scanner 보정 후 fibrosis군이 유의하게 높았다(평균차 12.10%p; 95% CI 4.60-19.59; P=.002). ROC AUC는 0.865(95% CI 0.726-1.000)였고, 탐색적 threshold 29.56%에서 민감도 63.6%, 특이도 100%였다. Intra-observer ICC는 0.886이었다.",
+    "summary_en": "In 36 dogs with triple-phase CT and liver biopsy, hepatic CT-ECV (hematocrit-corrected) was higher in dogs with clinically significant fibrosis (32.75±10.67%, n=11) than in dogs with normal histology (21.46±3.02%, n=25); adjusted difference 12.10 percentage points (P=.002). Dog-level AUC was 0.865; an exploratory 29.56% cut-off gave 63.6% sensitivity and 100% specificity. Intra-observer repeatability was high (ICC 0.886). The evidence is preliminary.",
+    "clinical_takeaway_ko": "Equilibrium phase를 포함한 triple-phase CT를 이미 시행하는 경우 CT-ECV는 비침습적 간 fibrosis 보조 지표가 될 가능성이 있다. 그러나 민감도가 낮고(약 64%) threshold가 탐색적이며 scanner 효과가 있으므로, 내일부터 biopsy를 대체할 수준은 아니다. Threshold를 그대로 쓰기 전에 자기 기관의 프로토콜 검증이 필요하다."
+  },
+  {
+    "pmid": "43044240",
+    "title": "Cavitary effusion patterns are associated with different survival times in dogs with pulmonary hypertension and right-sided congestive heart failure.",
+    "journal": "American Journal of Veterinary Research",
+    "year": "2026",
+    "authors": [
+      "Jaechun Cho",
+      "Minsuk Kim",
+      "Mihyun Choi",
+      "Jeongmin Lee",
+      "Chul Park"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43044240/",
+    "doi": "10.2460/ajvr.26.08.0361",
+    "study_type": "후향적 연구",
+    "sample_size": "61",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43044240-effusion-patterns-ph-right-heart-failure",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "echocardiography",
+      "ultrasound"
+    ],
+    "system": [
+      "cardiovascular"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "dog",
+      "echocardiography",
+      "ultrasound",
+      "cardiovascular"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "3개 의뢰병원에서 pulmonary hypertension 관련 right-sided congestive heart failure(RCHF; caudal vena cava 확장을 동반한 ascites로 정의) 개 61마리를 effusion 양상에 따라 나눴다: ascites 단독 40, ascites+pleural effusion 16, ascites+pericardial effusion 5. 중앙 생존기간은 각각 157일, 42.5일, 7일이었다. 연령과 병인군을 보정한 탐색적 Cox 모델에서 pericardial effusion 동반군은 ascites 단독군보다 사망 hazard가 높았고, pleural effusion은 유의하지 않았다. Pericardial effusion군이 5마리뿐이라 신중한 해석이 필요하다.",
+    "summary_en": "Among 61 dogs with pulmonary hypertension-associated RCHF (ascites with caudal vena cava dilation), median survival was 157 days for ascites alone (n=40), 42.5 days with pleural effusion (n=16), and 7 days with pericardial effusion (n=5). In an exploratory Cox model adjusted for age and grouped etiology, pericardial effusion carried a higher mortality hazard than ascites alone; pleural effusion did not. Only 5 dogs had pericardial effusion, so the result is tentative.",
+    "clinical_takeaway_ko": "PH 개에서 echocardiography·복부/흉부 초음파 시 ascites뿐 아니라 pleural·pericardial effusion 동반 여부를 기록하고 보호자 상담에 반영할 수 있다. 특히 pericardial effusion 동반은 예후 불량 신호일 수 있으나 n=5의 탐색적 결과이므로 단독 근거로 치료 결정을 바꾸지는 말아야 한다."
+  },
+  {
+    "pmid": "43041205",
+    "title": "Acute Tracheal Narrowing due to Suspected Intramural Tracheal Hemorrhage in a Dog With Hemophilia A.",
+    "journal": "Journal of Veterinary Emergency and Critical Care",
+    "year": "2026",
+    "authors": [
+      "Aileen Kang",
+      "Anthony L Gonzalez",
+      "Elisa M Mazzaferro"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43041205/",
+    "doi": "10.1111/vec.70188",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43041205-intramural-tracheal-hemorrhage-hemophilia-dog",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "radiography"
+    ],
+    "system": [
+      "thorax"
+    ],
+    "topics": [
+      "thoracic-imaging"
+    ],
+    "tags": [
+      "dog",
+      "radiography",
+      "thorax"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "Hemophilia A(factor VIII deficiency) 병력이 있는 5세 거세 수컷 Havanese가 급성 기침 후 respiratory distress로 내원했다. 전날 타 병원 thoracic radiograph에서 severe tracheal attenuation이 확인되어 tracheal collapse로 presumptive diagnosis되었으나, 내원 후 intubation, 연속 혈액검사에서 anemia와 aPTT 연장이 나타나 intramural tracheal hemorrhage가 의심되었다. Cryoprecipitate 수혈 후 1주 추적 radiograph에서 tracheal narrowing이 완전히 해소되었다. 저자들은 hemophilia A에 의한 자발적 출혈로 tracheal narrowing이 생긴 첫 증례보고라고 밝혔다.",
+    "summary_en": "A 5-year-old neutered male Havanese with known hemophilia A presented in respiratory distress after acute-onset cough. Radiographs the previous day showed severe tracheal attenuation and were read as tracheal collapse. Serial bloodwork showed anemia and a prolonged aPTT, intramural tracheal hemorrhage was suspected, and cryoprecipitate was given. Follow-up radiographs at one week showed complete resolution of the narrowing. The authors report this as the first case of spontaneous hemorrhage from hemophilia A causing tracheal narrowing.",
+    "clinical_takeaway_ko": "Radiograph의 tracheal narrowing을 곧바로 tracheal collapse로 읽지 말고, 만성 기침 병력이 없거나 표준 치료에 반응이 없으면 coagulopathy와 intramural hemorrhage를 감별에 포함한다. 응고장애 병력이 있는 개라면 factor VIII 함유 제제 수혈을 영상 재평가보다 먼저 고려한다."
+  },
+  {
+    "pmid": "43040794",
+    "title": "Intrametatarsal pad injection of indocyanine green for near-infrared fluorescence imaging of the thoracic duct in four dogs and two cats with chylothorax.",
+    "journal": "Veterinary Surgery",
+    "year": "2026",
+    "authors": [
+      "Kaelea Composto",
+      "Ian Porter",
+      "Maureen A Griffin",
+      "Nicole J Buote"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43040794/",
+    "doi": "10.1111/vsu.70180",
+    "study_type": "증례군",
+    "sample_size": "6",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43040794-icg-nirf-thoracic-duct-chylothorax",
+    "species": [
+      "dog",
+      "cat"
+    ],
+    "modality": [
+      "CT",
+      "interventional"
+    ],
+    "system": [
+      "thorax",
+      "technique"
+    ],
+    "topics": [
+      "thoracic-imaging"
+    ],
+    "tags": [
+      "dog",
+      "cat",
+      "CT",
+      "interventional",
+      "thorax",
+      "technique"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "Idiopathic chylothorax로 CT lymphangiogram(CTL) 후 thoracoscopic thoracic duct ligation을 받은 개 4마리와 고양이 2마리(2020-2025)에서, 수술 중 metatarsal pad에 indocyanine green(ICG)을 주입해 near-infrared fluorescence(NIRF)로 thoracic duct를 평가했다. 술전 CT에서 T10-13 부위 duct 수 중앙값은 2.5(1-4)였고 ICG 용량은 0.06-0.25 mg/kg이었으며 2마리는 추가 주입이 필요했다. 한 마리 개에서는 CT에서 보이지 않던 duct가 NIRF로 확인되었다. Duct 시각화까지 중앙값 7분(5-22분)이었고 주입 관련 합병증은 없었다. 6마리 중 5마리가 thoracocentesis 없이 중앙값 647일 추적 동안 임상적으로 양호했다.",
+    "summary_en": "In four dogs and two cats with idiopathic chylothorax that had preoperative CT lymphangiography and thoracoscopic thoracic duct ligation, intrametatarsal pad ICG injection (0.06-0.25 mg/kg) allowed NIRF visualization of the thoracic duct at a median of 7 minutes. One dog had a duct seen on NIRF but not on CT. No injection-related complications occurred, and 5/6 animals needed no further thoracocentesis at a median follow-up of 647 days.",
+    "clinical_takeaway_ko": "Chylothorax 수술 계획에서 CT lymphangiography를 이미 시행한다면, 수술 중 NIRF는 CT에서 놓친 accessory duct를 보완하는 보조 수단이 될 수 있다. 다만 NIRF 장비가 필요하고 6예뿐이어서 CTL을 대체하는 근거는 아니다."
+  },
+  {
+    "pmid": "43039220",
+    "title": "Computed Tomography Lymphography for Sentinel Lymph Node Mapping in Cats.",
+    "journal": "Veterinary Journal",
+    "year": "2026",
+    "authors": [
+      "Adrian Ramos Pérez",
+      "Xavier Escoda-Llorens",
+      "Ivan Alonso-Fernandez",
+      "Mauricio Tobon",
+      "Ignacio Rodriguez-Piza",
+      "Yvonne Espada",
+      "Rosa Novellas"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43039220/",
+    "doi": "10.1016/j.tvjl.2026.106965",
+    "study_type": "전향적 연구",
+    "sample_size": "17",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43039220-ct-lymphography-sentinel-lymph-node-cats",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "oncology"
+    ],
+    "topics": [
+      "oncologic-imaging"
+    ],
+    "tags": [
+      "cat",
+      "CT",
+      "oncology"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "Superficial tumour가 확진된 고양이 17마리에서 contrast-enhanced CT staging 후 peritumoural subcutaneous 주입으로 indirect CT lymphography를 시행하고 1·3·5분에 촬영했다. Sentinel lymph node(SLN)는 15/17마리(88.2%)에서 확인되어 총 26개였고 mandibular lymphocentre가 가장 흔했다(76.9%). 모든 SLN이 3분까지 contrast uptake를 보였고 heterogeneous opacification이 우세했다. 15마리 중 5마리(33.3%)에서 bilateral, contralateral, 비종양 연관 lymphocentre로의 atypical drainage가 있었고 bilateral drainage는 rostral facial tumour에서만 관찰되었다. 26개 SLN 중 5개(19.2%)에서 neoplastic involvement(전이 4, lymphoma 침윤 1)가 확인되었다.",
+    "summary_en": "Seventeen cats with superficial tumours underwent indirect CT lymphography after peritumoural iodinated contrast injection, with scans at 1, 3 and 5 minutes. SLNs were identified in 15/17 cats (26 nodes), most often in the mandibular lymphocentre. Atypical drainage occurred in 5/15 cats, and 5/26 SLNs (19.2%) were neoplastic. The authors conclude the technique is feasible and that anatomically presumed regional nodes may not reliably represent the sentinel node.",
+    "clinical_takeaway_ko": "고양이 superficial tumour의 staging CT에서 peritumoural 조영제 주입 lymphography를 추가하면 약 3분 내 SLN을 확인할 수 있고, 약 1/3에서 예상 밖 drainage가 있어 regional lymph node를 해부학적으로 추정해 aspiration·절제 대상을 정하는 방식에 한계가 있음을 염두에 둔다. 특히 rostral facial tumour에서는 양측 drainage를 확인한다."
+  },
+  {
+    "pmid": "43036475",
+    "title": "Microwave ablation of a primary renal tumor in a cat.",
+    "journal": "JFMS Open Reports",
+    "year": "2026",
+    "authors": [
+      "Emily A Pope",
+      "Eric M Green",
+      "Mina S Makary",
+      "Laura E Selmic"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43036475/",
+    "doi": "10.23937/2469-5742/1510066",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43036475-microwave-ablation-renal-tumor-cat",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "ultrasound",
+      "interventional"
+    ],
+    "system": [
+      "urogenital",
+      "oncology"
+    ],
+    "topics": [
+      "urogenital-imaging",
+      "vascular-imaging"
+    ],
+    "tags": [
+      "cat",
+      "ultrasound",
+      "interventional",
+      "urogenital",
+      "oncology"
+    ],
+    "added_on": "2026-11-23",
+    "summary_ko": "IRIS stage 3 chronic kidney disease와 paraneoplastic polycythemia를 가진 11세 중성화 수컷 domestic shorthair 고양이에서 좌측 renal mass가 발견되었다. Cytology는 nephroblastoma, well-differentiated carcinoma, adenoma 또는 papilloma와 일치했다. 신기능 저하로 nephrectomy가 고위험이라 판단되어, nephron-sparing 대안으로 ultrasound-guided microwave ablation(MWA)을 시행했다. 시술은 즉각적 합병증 없이 잘 견뎠고 renal value는 추적 기간 동안 안정적이었으며 polycythemia는 ablation 후 해소되었다. 지연 합병증으로 probe insertion site에서 body wall을 따라 recurrent abscess와 fistula가 생겼으나 surgical debridement, drainage, 장기 항생제로 해결되었다. 추적 ultrasound에서 mass는 거의 완전히 소실되었고 462일째 재발·전이 증거 없이 임상적으로 양호했다.",
+    "summary_en": "An 11-year-old neutered male domestic shorthair cat with IRIS stage 3 CKD and paraneoplastic polycythemia had a left renal mass with cytology consistent with nephroblastoma, well-differentiated carcinoma, adenoma or papilloma. Because nephrectomy was considered high risk, ultrasound-guided microwave ablation was performed as a nephron-sparing alternative. Renal values stayed stable and the polycythemia resolved. A delayed probe-tract abscess and fistula required debridement, drainage and prolonged antibiotics. Follow-up ultrasound showed near-total resolution of the mass, and the cat was well without recurrence or metastasis at 462 days.",
+    "clinical_takeaway_ko": "신기능이 나빠 nephrectomy가 어려운 고양이 primary renal tumor에서 ultrasound-guided MWA를 nephron-sparing 선택지로 고려할 수 있으나, 단일 증례이므로 적응증 판단은 신중해야 한다. 시술 후에는 probe tract를 따른 abscess·fistula 가능성을 염두에 두고 insertion site를 추적 관찰하고, follow-up ultrasound로 mass 크기 변화를 확인한다."
+  },
+  {
     "pmid": "43032204",
     "title": "Case Report: 18F-FDG PET/CT for precision assessment of tumor aggressiveness in canine subcutaneous leiomyosarcoma.",
     "journal": "Frontiers in Veterinary Science",

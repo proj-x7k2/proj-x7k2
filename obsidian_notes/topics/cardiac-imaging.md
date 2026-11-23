@@ -1,7 +1,7 @@
 ---
 title: "심장·대혈관 영상"
 scope: "심초음파, 심장 CT, 대혈관"
-updated: 2026-11-16
+updated: 2026-11-23
 ---
 # 심장·대혈관 영상
 
@@ -75,7 +75,19 @@ Narrative review에서 저자들은 고양이 HCM의 congestive heart failure, a
 ### 고양이 heartworm의 echocardiography 진단과 basket catheter 제거
 Heartworm antigen·antibody가 모두 음성이었던 5개월령 1.85 kg 고양이 1예에서 echocardiography로 right atrium 내 Dirofilaria immitis에 합당한 hyperechoic 구조물, pulmonary hypertension, right-sided heart failure가 확인되었고, 형광투시 유도하 jugular venotomy와 basket device로 10 cm 미성숙 암컷 heartworm을 제거했다 ([[papers/2026-43017014-heartworm-basket-catheter-cat|Park 2026]]; 증례보고, n=1). 그러나 수술 후 persistent pulmonary hypertension·tricuspid regurgitation·난치성 저혈압으로 5일째 사망했고 부검에서 잔존 worm은 없었으며 eosinophilic arteritis 등 폐혈관 질환이 확인되었다. 이는 고양이에서 혈청 검사가 음성이어도 echocardiography가 진단의 핵심일 수 있고 제거의 기술적 가능성과 별개로 기존 폐혈관 손상이 예후를 좌우함을 시사한다. 위의 개 heartworm 연구들과 달리 고양이는 단일 증례뿐이다 — 제한적 근거.
 
+### CKCS MMVD에서 혈청 aldosterone과 echocardiographic 지표
+CKCS 84마리(ACVIM A 11, B1 58, B2 7, C 8)에서 혈청 aldosterone은 비보정 비교로 B2+C군이 A+B1군보다 높았으나(707.0 vs 469.5 pmol/L; p=0.045) 다변량 분석에서는 군 효과가 유의하지 않았고(p=0.072), 개별 echocardiographic 지표와의 연관성도 FDR 보정 후 확인되지 않았다 ([[papers/2026-43064105-serum-aldosterone-ckcs-mmvd|Lewicki 2026]]; 단면 비교, n=84). 저자들이 예비적·가설 생성 수준이라고 밝혔고 B2·C군이 각각 7·8마리라 제한적 근거이며, MMVD staging은 여전히 echocardiography 지표에 의존해야 함을 시사한다.
+
+### PH 관련 right-sided CHF에서 cavitary effusion 양상과 생존
+Pulmonary hypertension 관련 right-sided CHF 개 61마리(ascites 단독 40, pleural effusion 동반 16, pericardial effusion 동반 5)의 후향적 다기관 연구에서 중앙 생존기간은 각각 157일, 42.5일, 7일이었고, 연령·병인 보정 탐색적 Cox 모델에서 pericardial effusion 동반만 ascites 단독 대비 사망 hazard가 높았다 ([[papers/2026-43044240-effusion-patterns-ph-right-heart-failure|Cho 2026]]; 후향적 연구, n=61). Pericardial effusion군이 5마리뿐이라 저자들도 신중한 해석을 요구하며 — 제한적 근거. 고양이 CHF에서 effusion 유형을 비교한 위 hyperthyroid 연구와 같이 effusion 양상을 영상 소견의 일부로 기록할 가치를 시사한다.
+
+### Beating-heart 하 pulmonary arteriotomy를 통한 heartworm 외과적 제거
+Caval syndrome가 없고 한 pulmonary arterial branch에 adult heartworm이 5마리 이상 보인 개 3마리에서 CPB 하에 cardioplegic arrest 없이 pulmonary artery를 열어 heartworm을 제거했고, 모두 생존·퇴원했다 ([[papers/2026-43059157-beating-heart-heartworm-extraction-cpb|Vurucu 2026]]; 증례군, n=3). 6~22개월 추적에서 echocardiography상 잔존 worm이 없었고 방사선 이상과 pulmonary arterial dilation이 호전되었으며 RPAD index가 27.7/28.0/22.5%에서 38.8/35.6/35.4%로 증가했다. 위의 echocardiography 연구(8마리에서 제거 후 right atrial size 감소)와 함께 제거 후 영상 반응 추적 지표로 RPAD가 쓰였다는 점은 참고할 만하나 3마리 증례군이라 — 제한적 근거.
+
 ## 남은 질문
+- CKCS MMVD에서 aldosterone과 echocardiographic remodeling의 관계는 B2·C군 표본이 작아(7·8마리) 알 수 없고, 더 큰 코호트에서의 검증이 필요하다.
+- PH 관련 RCHF에서 pericardial effusion 동반이 독립적 예후 인자인지는 5마리 근거로는 알 수 없다.
+- Heartworm 외과적 제거(CPB, beating-heart)와 기존 경피적 제거·약물 치료의 장기 성적 비교는 증례 3예로 알 수 없다.
 - 고양이 HCM에서 LA FS·LA strain 등 atrial 지표가 LVH 기준 충족 전 detection에 실제로 쓸 수 있는 cut-off와 예후 예측력은 종설만으로는 알 수 없다.
 - 고양이 heartworm에서 echocardiography 진단 기준(worm 가시화율, PH 지표)과 basket 제거의 적응·시기는 증례 1예로 알 수 없다.
 - 신장 VTIc <8.3 cut-off와 VII·VTIc 결합 분류가 외부 코호트에서도 예후를 구분하는지, 치료(이뇨제 등) 조정에 도움이 되는지, 관찰자 간 재현성은 이 단일 연구로 알 수 없다.
@@ -130,3 +142,6 @@ Heartworm antigen·antibody가 모두 음성이었던 5개월령 1.85 kg 고양�
 - [[papers/2026-43021594-intrarenal-doppler-mmvd]] — MMVD 개에서 intrarenal Doppler VTIc 저하가 stage 진행·짧은 생존과 연관, VII와 결합 시 탐색적 예후 층화 (전향적 연구, n=142)
 - [[papers/2026-43017042-atrial-contribution-feline-hcm]] — 고양이 HCM의 임상 결과가 left atrium 크기·기능과 연관, atrial 중심 평가 제안 (종설)
 - [[papers/2026-43017014-heartworm-basket-catheter-cat]] — 항원·항체 음성 고양이 heartworm을 echocardiography로 진단, basket 제거 후 PH로 사망 (증례보고, n=1)
+- [[papers/2026-43064105-serum-aldosterone-ckcs-mmvd]] — CKCS에서 aldosterone은 B2+C가 비보정 시 높으나 다변량·FDR 보정 후 echocardiographic 지표와 연관 불확실 (단면 비교, n=84)
+- [[papers/2026-43044240-effusion-patterns-ph-right-heart-failure]] — PH 관련 right-sided CHF 개에서 pericardial effusion 동반 시 중앙 생존 7일로 가장 짧음 (후향적 연구, n=61)
+- [[papers/2026-43059157-beating-heart-heartworm-extraction-cpb]] — Caval syndrome 없는 heartworm 개 3마리 CPB 하 beating-heart pulmonary arteriotomy 제거, RPAD index 개선 (증례군, n=3)

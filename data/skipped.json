@@ -442,5 +442,59 @@
     "title": "Surgical resection and angularis oris axial pattern flap reconstruction with adjuvant radiation therapy for recurrent soft palate leiomyosarcoma in a dog.",
     "reason": "수술·방사선치료 증례, CT는 초기 평가에 한 줄 언급되는 부수적 역할",
     "date": "2026-11-16"
+  },
+  {
+    "pmid": "43057293",
+    "title": "Symptom-Based Clinical Deterioration as a Patient-Centred Endpoint in Canine Urothelial Carcinoma.",
+    "reason": "임상 증상 기반 endpoint 연구, 영상(초음파 PFS)은 비교 지표일 뿐 부수적(애매하여 제외)",
+    "date": "2026-11-23"
+  },
+  {
+    "pmid": "43057291",
+    "title": "Finite Element Comparison of Unilateral and Bilateral Polymethylmethacrylate Vertebral Fixation in the Canine Thoracolumbar Spine.",
+    "reason": "건강 Beagle CT 기반 이론적 finite element 생체역학 분석, 영상 진단 연구 아님(애매하여 제외)",
+    "date": "2026-11-23"
+  },
+  {
+    "pmid": "43046634",
+    "title": "Retrospective Description of the Outcomes of Dogs With Intraperitoneal Dissemination of Bladder Uroliths and Septic Uroabdomen: Eight Cases From Four Hospitals (2014-2024).",
+    "reason": "수술·응급 예후 중심 증례군, 영상은 부수적(애매하여 제외)",
+    "date": "2026-11-23"
+  },
+  {
+    "pmid": "43044532",
+    "title": "Corrigendum to Evaluation of a canine Coll2-1 ELISA kit for use in equine serum and its correlation with radiographic joint disease, Journal of Equine Veterinary Science 166 (2026) 106063.",
+    "reason": "정오표(Published Erratum), 말 대상으로 대상 종 아님",
+    "date": "2026-11-23"
+  },
+  {
+    "pmid": "43042548",
+    "title": "Transmural and Intraluminal Gallbladder Hemorrhage (Hemocholecyst) in a Dog Following Snakebite Envenomation.",
+    "reason": "응급·중환자 증례, 영상은 POCUS 담낭벽 비후 언급뿐이고 진단은 부검(애매하여 제외)",
+    "date": "2026-11-23"
+  },
+  {
+    "pmid": "43044230",
+    "title": "Artificial intelligence-based dental screening using a cellular phone in dogs: a practical tool for detecting visible calculus and gingivitis.",
+    "reason": "휴대폰 구강 사진 기반 AI로 방사선·CT·MRI·초음파 영상검사가 아님(애매하여 제외)",
+    "date": "2026-11-23"
+  },
+  {
+    "pmid": "43035099",
+    "title": "Experiences Using a 1.7 mm Locking Bone Plate System for Stabilization of Appendicular Fractures in Dogs and Cats.",
+    "reason": "임플란트 수술 성적 연구, 방사선은 치유 추적용으로 부수적",
+    "date": "2026-11-23"
+  },
+  {
+    "pmid": "43053572",
+    "title": "Intraoperative Extracorporeal Irradiation of Craniotomy Bone Flap for Skull Reconstruction Following Brain Meningioma Resection in a Cat.",
+    "reason": "수술·방사선치료 술기 증례, MRI/CT는 술후 추적용으로 부수적(애매하여 제외)",
+    "date": "2026-11-23"
+  },
+  {
+    "pmid": "43040289",
+    "title": "A comparative study of the numerical analysis of the performance of a new plate design for canine TPO procedures.",
+    "reason": "CT 기반 finite element 생체역학 분석, 영상 진단 연구 아님",
+    "date": "2026-11-23"
   }
 ]

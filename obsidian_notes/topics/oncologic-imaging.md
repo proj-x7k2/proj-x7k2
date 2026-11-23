@@ -1,7 +1,7 @@
 ---
 title: "종양 영상 원칙"
 scope: "병기 결정, 전이 평가 등 계통을 넘는 종양 영상"
-updated: 2026-11-16
+updated: 2026-11-23
 ---
 # 종양 영상 원칙
 
@@ -25,7 +25,11 @@ Apocrine gland anal sac adenocarcinoma(AGASACA) 개 1마리의 수술 전 PET/CT
 ### 18F-FDG PET/CT: 연조직 종양의 공격성 평가
 Biopsy에서 grade 2 soft tissue sarcoma였으나 임상 거동이 공격적이었던 개 1마리에서 18F-FDG PET/CT는 높은 대사 활성(SUVmax 10.1, SUVmean 4.6)과 원격 전이 없음을 보였고, 절제 후 최종 조직병리는 grade 3 subcutaneous leiomyosarcoma로 biopsy가 grade를 과소평가했으며 높은 FDG avidity가 최종 grade와 더 부합했다 ([[papers/2026-43032204-fdg-pet-ct-canine-leiomyosarcoma|Chae 2026]]; 증례보고, n=1 — 상세는 [[topics/nuclear-medicine-imaging]] 참고). 수술 3개월 후 국소 재발과 폐 전이 의심 병변이 확인되었다. 단일 증례에 근거한 제한적 근거이며 SUV cut-off는 제시되지 않았다.
 
+### CT lymphography: 고양이 superficial tumour의 sentinel lymph node(SLN) mapping
+Superficial tumour 고양이 17마리에서 staging CT 후 peritumoural subcutaneous 조영제 주입 indirect CT lymphography(1·3·5분)로 SLN이 15/17마리(88.2%)에서 총 26개 확인되었고 mandibular lymphocentre가 76.9%로 가장 많았다 ([[papers/2026-43039220-ct-lymphography-sentinel-lymph-node-cats|Ramos Pérez 2026]]; 전향적 연구, n=17). 모든 SLN이 3분까지 contrast uptake를 보였고, 15마리 중 5마리(33.3%)에서 bilateral·contralateral·비종양 연관 lymphocentre로의 atypical drainage가 있어 bilateral drainage는 rostral facial tumour에서만 관찰되었다. 26개 SLN 중 5개(19.2%)가 neoplastic이었다. 해부학적으로 추정한 regional lymph node에만 의존한 병기 결정의 한계를 시사하나, 조직학 기준 민감도·특이도가 제시되지 않은 단일 소규모 feasibility 연구 — 제한적 근거.
+
 ## 남은 질문
+- 고양이에서 CT lymphography로 확인한 SLN이 해부학적 추정 림프절보다 전이 검출·예후 예측에서 우수한지, 종양 유형·부위별 drainage 패턴은 어떠한지는 이 연구(n=17)로 알 수 없다.
 - 연조직 육종에서 FDG SUV가 biopsy grade 불일치를 보완하는 지표로 쓸 수 있는지, SUV와 예후의 관계는 증례 1예로 알 수 없다.
 - CT modified BI-RADS 점수의 외부 검증, 판독자 간 일치도, 그리고 초음파(Doppler·SWE)·CT 간 양성·악성 감별 성능 비교는 이 연구로 알 수 없다.
 - Doppler 지표와 SWE가 양성 mammary tumor나 염증성 병변과 악성 종양을 감별하는 데 실제로 유용한지, 임상에서 쓸 수 있는 cut-off와 관찰자 간 재현성은 어떠한지는 이 연구로 알 수 없다.
@@ -35,6 +39,7 @@ Biopsy에서 grade 2 soft tissue sarcoma였으나 임상 거동이 공격적이�
 - 견종·나이 등 다른 교란변수를 보정한 정상 참고치가 필요한지는 이 연구만으로는 알 수 없다.
 
 ## 관련 논문
+- [[papers/2026-43039220-ct-lymphography-sentinel-lymph-node-cats]] — 고양이 superficial tumour에서 indirect CT lymphography로 SLN 88.2% 확인, 33%에서 atypical drainage (전향적 연구, n=17)
 - [[papers/2026-42775486-ct-normal-iliosacral-lymph-nodes-dogs]] — 개 iliosacral lymph node 정상 CT 참고치, RECIST v1.1 적용 시 MinTD 권장 (후향적 연구, n=71)
 - [[papers/2026-42876319-64cucl2-pet-ct-feline-mammary-carcinoma]] — 고양이 mammary carcinoma에서 64CuCl2 PET/CT의 feasibility, 추가 병기 정보 제공 (전향적 연구, n=8)
 - [[papers/2026-42894990-spectral-doppler-swe-canine-mammary-tumors]] — 개 mammary tumor에서 Doppler 지표·SWE 상승과 Ki-67 연관, 정상 조직 대비 악성 구분 (전향적 연구, n=64)

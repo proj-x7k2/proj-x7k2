@@ -1,7 +1,7 @@
 ---
 title: "비뇨생식기 영상"
 scope: "신장, 요관, 방광, 전립선, 생식기"
-updated: 2026-11-16
+updated: 2026-11-23
 ---
 # 비뇨생식기 영상
 
@@ -31,7 +31,11 @@ Diestrus기 건강한 개 15마리(대조군)와 cystic endometrial hyperplasia-
 ### 고양이 CKD의 초음파 renal dimension
 건강 고양이 179마리, CKD 38마리, nonazotemic hyperthyroid 42마리의 후향적 연구에서, 나이·체중·성별이 건강 고양이 renal dimension의 변이를 설명했고 경미한 좌우 비대칭이 있었다 ([[papers/2026-43008072-ultrasound-renal-dimensions-ckd-cats|Brans 2026]]; 후향적 연구, n=259). CKD 고양이는 연령이 비슷한 건강 고양이보다 kidney가 짧고(-0.49 cm, -13.26%) cortex(dorsal -16.23%)·medulla(dorsal -26.25%)가 얇아 건강·hyperthyroid 고양이와 구분되었고, renal length와 medullary thickness의 진단 정확도가 가장 높았다. 그러나 어떤 지표도 CKD 중증도를 신뢰성 있게 반영하지 못했고 관찰자 간(novice vs expert) 변동이 컸다 — 단일 후향적 연구이며 CKD군이 작아(n=38) 제한적 근거.
 
+### 고양이 primary renal tumor의 ultrasound-guided microwave ablation
+IRIS stage 3 CKD와 paraneoplastic polycythemia를 가진 11세 고양이의 좌측 renal mass(cytology상 nephroblastoma·carcinoma·adenoma·papilloma 감별 불가)에서, nephrectomy가 고위험이라 nephron-sparing 대안으로 ultrasound-guided microwave ablation(MWA)을 시행했다 ([[papers/2026-43036475-microwave-ablation-renal-tumor-cat|Pope 2026]]; 증례보고, n=1 — 중재 측면은 [[topics/vascular-imaging]] 참고). 추적 중 renal value는 안정적이었고 polycythemia가 해소되었으며 follow-up ultrasound에서 mass가 거의 완전히 소실되어 462일째 재발·전이 증거가 없었으나, probe insertion site를 따라 recurrent abscess·fistula가 지연 합병증으로 발생해 debridement와 장기 항생제가 필요했다 — 단일 증례에 근거한 제한적 근거.
+
 ## 남은 질문
+- 고양이 renal tumor에서 MWA의 국소 종양 조절·생존 이득과 적절한 종양 크기·위치 기준, probe tract abscess 예방법은 단일 증례로는 알 수 없다.
 - 고양이 CKD에서 renal length·medullary thickness의 구체적 cut-off와 AUC, 숙련 관찰자 간 재현성, 연령·체중 보정 참고구간은 초록으로 알 수 없다.
 - 2D-SWE로 확인된 자궁벽 탄성도 상승의 구체적 cut-off 값과 진단 정확도(민감도·특이도)는 더 큰 코호트에서 검증이 필요하다.
 - 정상 주기(estrus/anestrus 등) 단계별 자궁벽 탄성도 기준값이 아직 확립되지 않아, diestrus 외 시기와의 비교는 이 연구만으로는 알 수 없다.
@@ -51,3 +55,4 @@ Diestrus기 건강한 개 15마리(대조군)와 cystic endometrial hyperplasia-
 - [[papers/2026-42866543-prostatic-artery-embolization-ct-us-followup]] — 개 prostatic carcinoma PAE 후 900일 CT·US 추적, ischemic·cavitary remodeling 확인 (증례보고, n=1)
 - [[papers/2026-42857113-ct-bilateral-uterine-horn-torsion]] — CT로 진단한 개 asymmetric bilateral uterine horn torsion, bilateral whirl sign 첫 보고 (증례보고, n=1)
 - [[papers/2026-43008072-ultrasound-renal-dimensions-ckd-cats]] — 고양이 CKD에서 renal length·medullary thickness가 진단 정확도 높으나 중증도 반영 못함, 관찰자 간 변동 큼 (후향적 연구, n=259)
+- [[papers/2026-43036475-microwave-ablation-renal-tumor-cat]] — 신기능 저하 고양이 renal tumor에 ultrasound-guided MWA, mass 거의 소실·polycythemia 해소, probe tract abscess 합병 (증례보고, n=1)

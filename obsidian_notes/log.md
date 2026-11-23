@@ -1,5 +1,35 @@
 # 변경 기록
 
+## 2026-11-23 수집 (3차)
+- `data/raw_papers.json` 1편: 1편 처리, 0편 건너뜀. `raw/pdf/`에 PDF가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
+- 신규 논문 페이지: `43036475`(고양이 primary renal tumor ultrasound-guided microwave ablation, 증례보고 n=1) → `urogenital-imaging`, `vascular-imaging` (각 소제목 신설).
+- 갱신된 주제: `urogenital-imaging` 8→9, `vascular-imaging` 5→6. 신설 주제 없음.
+
+## 2026-11-23 수집 (2차)
+- `data/raw_papers.json` 10편: 5편 처리, 5편 건너뜀. `raw/pdf/`에 PDF가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
+- 건너뜀 (`data/skipped.json`에 기록): `43042548`(snakebite hemocholecyst 증례, 영상 부수적; 애매), `43044230`(휴대폰 구강 사진 AI, 영상검사 아님; 애매), `43035099`(locking plate 골절 수술 성적), `43053572`(craniotomy flap 방사선 조사 증례, MRI/CT 추적용; 애매), `43040289`(TPO plate finite element 생체역학).
+- 신규 논문 페이지 5편 생성 및 주제 통합:
+  - `43041205`(hemophilia A 개 intramural tracheal hemorrhage, 증례보고 n=1) → `thoracic-imaging` (소제목 신설).
+  - `43040794`(chylothorax ICG NIRF thoracic duct, 증례군 n=6) → `thoracic-imaging` (소제목 신설).
+  - `43039220`(고양이 CT lymphography SLN mapping, 전향적 n=17) → `oncologic-imaging` (소제목 신설).
+  - `43061543`(개 L7 초음파 유도 perineural injection 사체, 실험 연구 n=14 injections) → `spinal-imaging` (소제목 신설).
+  - `43065036`(개 간 CT/US fusion, 실험 연구 n=10) → `abdominal-imaging` (소제목 신설).
+- 갱신된 주제: `thoracic-imaging` 4→6, `oncologic-imaging` 6→7, `spinal-imaging` 9→10, `abdominal-imaging` 10→11. 신설 주제 없음.
+- 참고: PubMed 원자료의 DOI가 논문과 맞지 않는 `43061543`, `43065036`은 논문 페이지의 `doi`를 `""`로 두었음(원자료는 수정하지 않음).
+
+## 2026-11-23 수집
+- `data/raw_papers.json` 10편: 6편 처리, 4편 건너뜀. `raw/pdf/`가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
+- 건너뜀 (`data/skipped.json`에 기록): `43057293`(개 UC 증상 기반 endpoint, 영상은 부수적; 애매), `43057291`(Beagle CT 기반 finite element 생체역학), `43046634`(uroabdomen 수술 예후 증례군, 영상 부수적; 애매), `43044532`(말 대상 정오표).
+- 신규 논문 페이지 6편 생성 및 주제 통합:
+  - `43067099`(개 urothelial·prostatic carcinoma intra-arterial vinblastine, 후향적 n=14) → `vascular-imaging` (소제목 신설).
+  - `43064105`(CKCS MMVD 혈청 aldosterone과 echocardiography, n=84) → `cardiac-imaging` (소제목 신설).
+  - `43044240`(PH 관련 right-sided CHF effusion 양상과 생존, 후향적 n=61) → `cardiac-imaging` (소제목 신설).
+  - `43059157`(heartworm CPB beating-heart 제거, 증례군 n=3) → `cardiac-imaging` (소제목 신설).
+  - `43057461`(개 간 fibrosis CT-ECV, 후향적 n=36) → `abdominal-imaging` (소제목 신설).
+  - `43063984`(LCPD FHNO 후 방사선 변화, n=16) → `musculoskeletal-imaging` (소제목 신설).
+- 갱신된 주제: `cardiac-imaging` 25→28, `abdominal-imaging` 9→10, `musculoskeletal-imaging` 16→17, `vascular-imaging` 4→5. 신설 주제 없음.
+- 참고: 초록만으로 설계를 판단하기 어려운 `43064105`, `43063984`의 `study_type`은 `기타`로 두었음.
+
 ## 2026-11-16 수집 (2차)
 - `data/raw_papers.json` 9편: 5편 처리, 4편 건너뜀. `raw/pdf/`에 PDF가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
 - 건너뜀 (`data/skipped.json`에 기록): `43027183`(Y-90 hydrogel 보조요법 증례, 영상 부수적; 애매), `43016731`(사체 슬관절 external fixator 생체역학), `43005072`(고양이 PSRF 수술 증례, 영상 부수적; 애매), `43015812`(soft palate leiomyosarcoma 수술·방사선치료 증례, CT 부수적).
