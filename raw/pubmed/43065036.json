@@ -1,0 +1,37 @@
+{
+  "pmid": "43065036",
+  "title": "Spatial accuracy and clinical feasibility of CT/US fusion imaging for hepatic interventions in dogs.",
+  "journal": "BMC veterinary research",
+  "year": "2026",
+  "authors": [
+    "Hye-Won Lee",
+    "Kija Lee",
+    "Sang-Kwon Lee"
+  ],
+  "doi": "10.1111/vsu.13775",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43065036/",
+  "abstract": "BACKGROUND: Computed tomography (CT)-ultrasound (US) fusion imaging is widely used for hepatic interventions in human medicine, but its technical performance has not been evaluated in dogs. This study assessed the spatial accuracy, fusion time, and image quality of CT/US fusion imaging in the canine liver.\n\nMETHODS: In this prospective experimental study, ten healthy Beagle dogs underwent contrast-enhanced abdominal CT followed immediately by CT/US fusion imaging under the same general anesthesia without repositioning. Fusion was performed at three scan sites (midline subcostal, right intercostal, and left intercostal) using plane registration and three-point manual landmark registration with the gallbladder (GB) as the target structure. Spatial accuracy was quantified as the positional discrepancy between the CT and US GB margins in transverse (left-right, ventral-dorsal) and sagittal (cranial-caudal) planes. Fusion quality was scored on a 5-point scale for the GB center, GB border, vessel alignment, and liver surface alignment. Statistical analyses were performed using nonparametric tests with a significance threshold.\n\nRESULTS: Fusion was successful in 58/60 planned image sets; two subcostal studies failed due to intragastric gas. The mean fusion time was 72.7 ± 30.2 s and did not differ significantly among scan sites. Across all sites and planes, the mean CT/US discrepancies were ≤ 2 mm. Qualitative scores were uniformly high (median 5 for all criteria) without relevant site- and plane-dependent degradation.\n\nCONCLUSIONS: CT/US fusion imaging provided rapid, accurate, and visually reliable co-registration of canine liver anatomy, supporting its potential clinical use for image-guided hepatic interventions in dogs.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Dogs",
+    "Tomography, X-Ray Computed",
+    "Ultrasonography",
+    "Liver",
+    "Male",
+    "Female",
+    "Prospective Studies",
+    "Feasibility Studies"
+  ],
+  "keywords": [
+    "Computed tomography",
+    "Dog",
+    "Image fusion",
+    "Interventional radiology",
+    "Liver",
+    "Ultrasound"
+  ],
+  "fetched_on": "2026-11-23"
+}

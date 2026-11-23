@@ -1,0 +1,31 @@
+{
+  "pmid": "43057293",
+  "title": "Symptom-Based Clinical Deterioration as a Patient-Centred Endpoint in Canine Urothelial Carcinoma.",
+  "journal": "Veterinary and comparative oncology",
+  "year": "2026",
+  "authors": [
+    "JiHyun Lim",
+    "Jin-Kyung Kim",
+    "Yeon-Jung Hong",
+    "Jung-Hoon Park",
+    "Se-Hoon Kim",
+    "Min-Ok Ryu",
+    "Kyoung-Won Seo"
+  ],
+  "doi": "10.1111/vco.70132",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43057293/",
+  "abstract": "This multicentre retrospective cohort study operationalized structured clinical deterioration endpoints in canine urothelial carcinoma (UC) and compared them with conventional outcomes. A total of 182 dogs with imaging-supported, cytologically and/or histopathologically confirmed UC from three referral institutions were included. Clinical signs were retrospectively mapped using prespecified grading rules anchored to VCOG-CTCAE v2 and symptom-based endpoints were defined from treatment initiation as time to lower urinary tract symptom progression (TTSP) and time to systemic deterioration (TTD), each assessed as initial (first grade ≥ 2 deterioration) and confirmed (grade ≥ 2 deterioration sustained at the next consecutive assessment) events. Imaging-based progression-free survival (PFS) was reconstructed from serial ultrasonography using VCOG cRECIST progression criteria (≥ 20% increase in longest tumour diameter or a new lesion). Confirmed TTSP and TTD were strongly associated with OS (rank correlations, 0.81 and 0.82, respectively) and remained prognostically informative in multivariable models and at most prespecified landmark times; the corresponding correlation for imaging-based PFS was 0.74. TTSP/TTD were not temporally interchangeable with imaging-based PFS or with acute kidney injury (AKI) and complete obstruction, showing broad individual-level discordance and limited overlap even within ±7- and ±14-day windows. In descriptive treatment-group comparisons, patterns differed across OS, PFS and deterioration endpoints and in the rescue-intervention subcohort, most dogs developed recurrent deterioration after decompression for malignant obstruction. These findings suggest that TTSP/TTD are feasible structured endpoints that capture clinically relevant and prognostically informative worsening not fully represented by imaging progression or catastrophic events alone.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "TCC",
+    "UC",
+    "lower urinary tract symptoms",
+    "prognosis",
+    "quality of life",
+    "urinary obstruction"
+  ],
+  "fetched_on": "2026-11-23"
+}

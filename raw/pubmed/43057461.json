@@ -1,0 +1,33 @@
+{
+  "pmid": "43057461",
+  "title": "Computed tomography extracellular volume fraction in canine hepatic fibrosis: a retrospective preliminary study.",
+  "journal": "Veterinary journal (London, England : 1997)",
+  "year": "2026",
+  "authors": [
+    "Yoshimichi Goda",
+    "Ayane Seki",
+    "Kiwamu Hanazono",
+    "Masahiro Tamura",
+    "Shushi Yamamoto",
+    "Toshikazu Sakai",
+    "Atsushi Sakatani",
+    "Shidow Torisu",
+    "Kenjiro Miyoshi"
+  ],
+  "doi": "10.1016/j.tvjl.2026.106975",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43057461/",
+  "abstract": "Liver biopsy remains the gold standard for diagnosing hepatic fibrosis in dogs; however, its invasive nature limits suitability for repeated assessment. Computed tomography-extracellular volume fraction (CT-ECV) has been investigated as a quantitative imaging measure associated with hepatic fibrosis in humans; however, its characteristics in dogs with spontaneous hepatic fibrosis remain incompletely understood. This retrospective study aimed to compare hepatic CT-ECV between dogs with only histopathologically normal biopsied hepatic lobes and dogs with at least one biopsied hepatic lobe showing clinically significant fibrosis, and to explore the ability of CT-ECV to discriminate between these groups. Thirty-six client-owned dogs that underwent triple-phase contrast-enhanced CT and liver biopsy were analyzed. Histopathologic examination identified 47 histopathologically normal hepatic lobes from 26 dogs and 27 hepatic lobes with fibrosis from 11 dogs; one dog contributed hepatic lobes to both categories. CT-ECV was calculated from changes in hepatic and aortic attenuation between pre-contrast and equilibrium phase images, with correction for hematocrit. For the principal doglevel analysis, 25 dogs were classified as normal and 11 as fibrotic, and dog-level CTECV was calculated as the mean across all biopsied hepatic lobes. Mean dog-level CT-ECV was 21.46 ± 3.02% in the normal group and 32.75 ± 10.67% in the fibrosis group. After adjustment for CT scanner, CT-ECV was significantly higher in the fibrosis group, with an estimated mean difference of 12.10 percentage points (robust 95% CI, 4.60-19.59; P =.002). Dog-level receiver operating characteristic analysis yielded an area under the curve of 0.865 (95% CI, 0.726-1.000). An exploratory candidate threshold of 29.56% provided a sensitivity of 63.6% (95% CI, 30.8-89.1%) and a specificity of 100% (95% CI, 86.3-100%). Intra-observer repeatability was high (intraclass correlation coefficient, 0.886). These findings provide preliminary evidence that CT-ECV is associated with clinically significant hepatic fibrosis in dogs. Further studies using standardized imaging protocols and independent clinical populations are required to validate its diagnostic performance and the proposed exploratory threshold.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "Computed tomography",
+    "Dogs",
+    "Liver",
+    "extracellular volume",
+    "fibrosis",
+    "histopathology"
+  ],
+  "fetched_on": "2026-11-23"
+}

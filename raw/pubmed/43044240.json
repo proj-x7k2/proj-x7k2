@@ -1,0 +1,28 @@
+{
+  "pmid": "43044240",
+  "title": "Cavitary effusion patterns are associated with different survival times in dogs with pulmonary hypertension and right-sided congestive heart failure.",
+  "journal": "American journal of veterinary research",
+  "year": "2026",
+  "authors": [
+    "Jaechun Cho",
+    "Minsuk Kim",
+    "Mihyun Choi",
+    "Jeongmin Lee",
+    "Chul Park"
+  ],
+  "doi": "10.2460/ajvr.26.08.0361",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43044240/",
+  "abstract": "OBJECTIVE: To describe and compare clinical characteristics and survival among dogs with pulmonary hypertension-associated right-sided congestive heart failure (RCHF) according to cavitary effusion pattern.\n\nMETHODS: This retrospective multicenter observational study included client-owned dogs with pulmonary hypertension-associated RCHF presented to 3 referral hospitals from February 2021 through April 2025. Pulmonary hypertension was assessed echocardiographically, and RCHF was defined by ascites with caudal vena cava dilation. Dogs were categorized as having ascites alone, ascites with pleural effusion, or ascites with pericardial effusion. Clinical and imaging characteristics were compared among groups, and survival was evaluated using Kaplan-Meier and exploratory Cox regression analyses.\n\nRESULTS: 61 dogs were included: 40 with ascites alone, 16 with pleural effusion, and 5 with pericardial effusion. Median survival was 157, 42.5, and 7 days, respectively. In an exploratory multivariable Cox model adjusted for age and grouped etiology, pericardial effusion was associated with a higher mortality hazard compared with ascites alone. Pleural effusion was not significantly associated with mortality.\n\nCONCLUSIONS: Survival differed according to cavitary effusion pattern in this retrospective cohort of dogs with RCHF. Dogs with concurrent pericardial effusion had the shortest observed survival and a higher adjusted mortality hazard, although this finding should be interpreted cautiously because only 5 dogs had pericardial effusion.\n\nCLINICAL RELEVANCE: Cavitary effusion pattern may provide additional descriptive information when assessing dogs with RCHF. Concurrent pericardial effusion may identify a subgroup with shorter observed survival, but its prognostic value requires confirmation in larger cohorts.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "ascites",
+    "pericardial effusion",
+    "pleural effusion",
+    "pulmonary hypertension",
+    "right-sided congestive heart failure"
+  ],
+  "fetched_on": "2026-11-23"
+}
