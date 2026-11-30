@@ -1,0 +1,27 @@
+{
+  "pmid": "43070025",
+  "title": "Retrospective Evaluation of Injury Severity, Use of Blood Products, and Surgical Intervention in 293 Dogs With Gunshot Wounds: A VetCOT Registry Study (2017-2024).",
+  "journal": "Journal of veterinary emergency and critical care (San Antonio, Tex. : 2001)",
+  "year": "2026",
+  "authors": [
+    "Jeanne V N Bleuet",
+    "Akaterina M Davros",
+    "Benjamin M Brainard"
+  ],
+  "doi": "10.1111/vec.70184",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43070025/",
+  "abstract": "OBJECTIVE: To evaluate injury severity scores and outcomes in dogs with gunshot wounds (GSWs) and to assess the use of blood products and surgical interventions in this population.\n\nDESIGN: Retrospective evaluation of veterinary trauma registry data.\n\nSETTING: Veterinary Committee on Trauma (VetCOT)-identified veterinary trauma centers.\n\nANIMALS: A total of 293 canine trauma patients suffering from GSWs with data entered in the VetCOT trauma registry from April 1, 2017, to October 1, 2024.\n\nMEASUREMENTS AND MAIN RESULTS: Variables evaluated included injury severity scores (Animal Trauma Triage [ATT], modified Glasgow Coma Scale [mGCS]), point-of-care ultrasound findings (pleural/abdominal effusion), surgical intervention and location of surgery (operating room vs. emergency room), blood products transfused, and survival outcome. Nonsurvivors had significantly higher ATT scores and lower mGCS scores. Surgery, performed in 51% of cases, was associated with improved survival and greater likelihood of transfusion. Presence of pleural effusion was associated with decreased survival and increased likelihood of transfusion, while abdominal effusion was not. In multivariable analysis, higher ATT scores and surgery independently predicted transfusion, although higher ATT scores were inversely associated with surgery.\n\nCONCLUSIONS: This is the largest multicenter study on canine GSWs to date, demonstrating that dogs with higher ATT scores and lower mGCS scores were less likely to survive and more likely to receive a blood transfusion. Surgical intervention was associated with improved survival and lower ATT scores, suggesting that dogs undergoing surgery may have had less severe injuries or injuries more amenable to anatomic correction. Transfusion and surgery were closely associated, likely as a result of greater injury severity. These findings underscore the need for future prospective studies to better understand the impact of transfusions and long-term outcomes in dogs with gunshot injuries.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "ATT",
+    "blood transfusion",
+    "canine",
+    "gunshot wound",
+    "penetrating",
+    "survival"
+  ],
+  "fetched_on": "2026-11-30"
+}

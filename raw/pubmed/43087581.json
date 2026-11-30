@@ -1,0 +1,30 @@
+{
+  "pmid": "43087581",
+  "title": "From Anatomical Representation to Quantitative Measurement: A Deep Learning-Based Multi-View Framework for Automated Cardiac Size Assessment in Canine Thoracic Radiographs.",
+  "journal": "Animals : an open access journal from MDPI",
+  "year": "2026",
+  "authors": [
+    "Rui Qin",
+    "Jing Chang",
+    "Xingye Ze",
+    "Huijie Jiang",
+    "Tianyi Wang",
+    "Xue Ding"
+  ],
+  "doi": "10.1016/j.jvc.2020.02.004",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43087581/",
+  "abstract": "Accurate and reproducible quantitative assessment of cardiac size from thoracic radiographs remains challenging because conventional measurements require manual identification of multiple anatomical structures and geometric relationships. This study develops an automated multi-view image analysis system for quantitative cardiac measurement in canine thoracic radiographs. The proposed system integrates anatomical segmentation, keypoint localization, geometric measurement, and quantitative agreement analysis into a unified computational workflow. For lateral radiographs, an RSMF-DeepLabV3+ network was developed to segment the cardiac silhouette and thoracic vertebral structures for automated Vertebral Heart Size (VHS) calculation. A cross-sectional search strategy was introduced to constrain cardiac short-axis determination according to the geometric requirements of VHS measurement. For ventrodorsal/dorsoventral radiographs, YOLOv11-Pose was employed to localize predefined anatomical landmarks for automated cardiothoracic ratio (CTR) estimation. On the independent test sets, the automated VHS measurement achieved a Pearson correlation coefficient of 0.8767 and an ICC of 0.8744 with manual reference measurements, while the corresponding values for CTR were 0.8557 and 0.7928, respectively. Bland-Altman analysis was additionally used to characterize the agreement and measurement differences between automated and manual results. These findings demonstrate the feasibility of integrating deep learning-based anatomical analysis and geometry-based measurement for automated cardiac size quantification from complementary radiographic views. The proposed framework provides a computer-aided approach for standardized multi-view quantitative assessment of cardiac size in veterinary thoracic radiography.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "automated measurement",
+    "cardiothoracic ratio",
+    "deep learning",
+    "multi-view imaging",
+    "thoracic radiography",
+    "vertebral heart size"
+  ],
+  "fetched_on": "2026-11-30"
+}

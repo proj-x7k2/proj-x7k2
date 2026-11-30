@@ -1,0 +1,28 @@
+{
+  "pmid": "43080578",
+  "title": "Effect of pimobendan on right-heart remodeling in dogs with tricuspid valve dysplasia: an exploratory study.",
+  "journal": "Frontiers in veterinary science",
+  "year": "2026",
+  "authors": [
+    "Katie Abbott-Johnson",
+    "Brianna Potter",
+    "Lance Visser",
+    "Brian A Scansen",
+    "Shiori Arai"
+  ],
+  "doi": "10.1111/jvim.16331",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43080578/",
+  "abstract": "INTRODUCTION: Tricuspid valve dysplasia (TVD) is a rare congenital heart defect in dogs often resulting in severe tricuspid valve regurgitation (TR). No guidelines for medical therapy have been established for dogs with severe TR. Tricuspid valve repair surgery is available for dogs but carries a moderate risk and high cost. This exploratory study evaluated the effect of oral pimobendan on chamber sizes and remodeling of the right side of the heart in dogs with TVD.\n\nMETHODS: Retrospective echocardiographic data from ten dogs with TVD and severe TR were retrieved. All dogs received oral pimobendan (range 0.21-0.31 mg/kg Q12h) for an average of 18 months (range 3-41). The right atrial (RA) diameter, RA area, right ventricular (RV) diameter, RV area and fractional area change, tricuspid annular plane systolic excursion (TAPSE), and dimension of the tricuspid valve annulus (TVA) were quantified, and compared before and at a median of 3 months after starting pimobendan therapy.\n\nRESULTS: All dogs had severe TR. The normalized RV diameter and TVA decreased after pimobendan administration [1.40 → 1.27 (SD 0.23), p = 0.027; 11.77 → 10.58 (SD 1.95), p = 0.01]. No significant changes in RA area, RA diameter, RV area, TAPSE, peak TR velocity, or RV fractional area change were present after pimobendan therapy (all p > 0.08). No dogs in this study population progressed to right-sided congestive heart failure during the follow-up period.\n\nCONCLUSIONS AND CLINICAL IMPORTANCE: Pimobendan reduced the size of the right ventricle and diameter of the tricuspid annulus compared to baseline, which may limit progression of disease in dogs with TVD with severe TR.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "canine",
+    "congenital heart disease",
+    "echocardiography",
+    "tricuspid regurgitation",
+    "tricuspid valve repair"
+  ],
+  "fetched_on": "2026-11-30"
+}

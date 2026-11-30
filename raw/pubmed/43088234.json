@@ -1,0 +1,42 @@
+{
+  "pmid": "43088234",
+  "title": "Single-Fraction Stereotactic Radiosurgery for Spontaneous Canine Brain Tumours Under Human Hospital Standards: A Feasibility Study.",
+  "journal": "Cancers",
+  "year": "2026",
+  "authors": [
+    "Laura Eling",
+    "Samy Kefs",
+    "Sarvenaz Keshmiri",
+    "Jacques Balosso",
+    "Mathilde Bigot",
+    "Susan Calvet",
+    "Gabriel Chamel",
+    "Renaud Drevron-Gaud",
+    "Isabelle Flandin",
+    "Maxime Gaudin",
+    "Jean-Yves Giraud",
+    "Lucile Giraud",
+    "Jean Albert Laissue",
+    "Camille Verry",
+    "Jean-Francois Adam",
+    "Raphael Serduc"
+  ],
+  "doi": "10.1088/1361-6560/aa910b",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43088234/",
+  "abstract": "Background/Objectives: Standard radiotherapy (RT) protocols for spontaneous canine brain tumours, consisting of multiple fractions delivered over several weeks, impose a considerable burden on patients and owners. Single-fraction stereotactic radiosurgery (SRS) represents an attractive alternative, but no study has previously reported this approach for canine glioma treatment conducted under human patient clinical and regulatory standards. Methods: Five pet dogs with presumptive glioma diagnosis based on MRI criteria were treated with a single fraction of linac-generated X-rays delivering 10 Gy to the planning target volume, using three to five non-coplanar arcs of a 6 MV beam at the Grenoble Alps University Hospital. Follow-up consisted of clinical exams, MRI and owner-estimated quality of life (QoL) assessment. Five further dogs were treated with a single 15 Gy RT fraction. Three non-irradiated dogs receiving medical management only served as controls. Results: During the first three months after 10 Gy exposure, QoL improved from 7.1 to 8.3 out of 10. Tumour volume reduced by 57% at one month and by 75% at three months post RT, with a reduction observed in all five dogs. Progressive disease was noted at six and nine months after treatment. Two dogs had no evidence of tumour progression at the time of death due to abdominal diseases. Median survival time of dogs receiving 10 or 15 Gy or without irradiation reached 281, 325, and 27 days, respectively (p < 0.005). A 15 Gy RT fraction led to imaging findings suggestive of radiation-induced injury in four of five dogs at the time of death. Conclusions: Single-fraction hospital SRS is technically feasible, safe, and effective for spontaneous canine glioma when conducted under human clinical and regulatory standards. A single 10 Gy fraction was well tolerated and associated with tumour response, whereas 15 Gy appeared to approach the tolerance limit of the normal brain. Preliminary clinical outcomes are encouraging, but further validation in larger cohorts is required. This canine model provides a reproducible linac-based reference arm for the optimisation and comparative validation of innovative RT modalities, bridging the gap between preclinical rodent studies and human clinical translation.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "clinical transfer",
+    "conventional radiotherapy",
+    "hospital radiotherapy standards",
+    "pet dogs",
+    "single fraction X-ray exposure",
+    "spatially fractionated radiotherapy",
+    "spontaneous canine brain tumours",
+    "veterinary trial"
+  ],
+  "fetched_on": "2026-11-30"
+}

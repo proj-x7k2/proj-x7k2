@@ -1,0 +1,28 @@
+{
+  "pmid": "43094008",
+  "title": "Correlation and Agreement Between Common Carotid Artery and Aortic Velocity-Time Integrals in Unsedated Dogs: A Prospective Pilot Study.",
+  "journal": "Veterinary sciences",
+  "year": "2026",
+  "authors": [
+    "Gyo-Bin Choo",
+    "Bum-Kyu Choi",
+    "Se-Jung Lee",
+    "Hyun-Min Park",
+    "Ju-Hyun An"
+  ],
+  "doi": "10.1053/j.jvca.2021.09.043",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43094008/",
+  "abstract": "Common carotid artery velocity-time integral (CCA-VTI) may offer an accessible peripheral measurement for hemodynamic assessment, but its relationship with aortic velocity-time integral (Ao-VTI) in dogs remains unclear. This prospective observational pilot study evaluated their association, agreement, technical feasibility, and acquisition times in 51 unsedated client-owned dogs. A single investigator sequentially obtained both measurements using pulsed-wave Doppler, averaging three consecutive cardiac cycles. No preload-modifying intervention was performed. Data were evaluated using Pearson correlation, linear regression, Bland-Altman analysis, and the Wilcoxon matched-pairs signed-rank test. Technically adequate CCA-VTI measurements were obtained in 48 dogs (94.1%), which were included in the paired analyses. CCA-VTI was positively correlated with Ao-VTI (r = 0.7021, p < 0.001; R2 = 0.4929). There was no statistically significant difference in acquisition time between CCA-VTI and Ao-VTI. CCA-VTI acquisition was feasible in most unsedated dogs and showed a significant positive association with Ao-VTI. However, variability between individual measurements precludes assuming interchangeability. Further validation against independent blood-flow measurements and during controlled preload interventions is needed before clinical use for systemic flow estimation or fluid-responsiveness assessment.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "aortic velocity–time integral",
+    "canine",
+    "common carotid artery",
+    "doppler ultrasonography",
+    "hemodynamic monitoring"
+  ],
+  "fetched_on": "2026-11-30"
+}

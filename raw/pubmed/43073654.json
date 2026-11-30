@@ -1,0 +1,45 @@
+{
+  "pmid": "43073654",
+  "title": "Canine Chorioretinopathy-Multimodal Imaging of Fundic Lesions and Possible Association With Toxocara canis.",
+  "journal": "Veterinary ophthalmology",
+  "year": "2027",
+  "authors": [
+    "Daniel Gonçalves",
+    "Tomas F Bergström",
+    "Magnus Åbrink",
+    "Björn Ekesten"
+  ],
+  "doi": "10.1111/vop.13153",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43073654/",
+  "abstract": "OBJECTIVE: To characterize multimodal imaging features of canine chorioretinal lesions commonly attributed to aberrant nematode migration and to evaluate associations with Toxocara canis exposure.\n\nANIMALS STUDIED: 154 client-owned dogs: 84 affected (64 males, 20 females; median age 5.2 years) and 70 ophthalmoscopically normal controls (41 males, 29 females; median age 7.0 years). Five additional dogs served as imaging references.\n\nPROCEDURES: Mixed retrospective-prospective observational study comprising (1) a descriptive case series using confocal scanning laser ophthalmoscopy, spectral-domain optical coherence tomography (SD-OCT), fundus autofluorescence, fluorescein angiography (FA), and indocyanine green angiography (ICGA), and (2) a case-control comparison of T. canis serology. Dogs had focal chorioretinal lesions with or without diffuse degeneration. Fecal flotation was performed to assess parasite shedding.\n\nRESULTS: Focal chorioretinal lesions showed outer retinal loss and, under tapetal lesions, reduced choroidal thickness and choroidal vascularity. On FA, lesions were hypofluorescent early and developed a centripetally spreading, late hyperfluorescent rim, while ICGA demonstrated hypocyanescent lesions with distinct borders. Affected dogs had higher T. canis antibody index values and higher odds of seropositivity than controls. This association was strong in males, but absent in females. T. canis eggs were detected in 5/27 (18.5%) affected dogs. Archival data (COPLOW) showed overrepresentation of intact males among affected dogs.\n\nCONCLUSIONS: Focal chorioretinal lesions show multimodal imaging features consistent with focal impairment of choriocapillaris perfusion. Serology and fecal testing support an association with T. canis exposure. Males were overrepresented and had stronger serological associations. Archival data raise the possibility of a role for sex hormones.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Dogs",
+    "Female",
+    "Male",
+    "Dog Diseases",
+    "Toxocara canis",
+    "Toxocariasis",
+    "Fluorescein Angiography",
+    "Retrospective Studies",
+    "Multimodal Imaging",
+    "Case-Control Studies",
+    "Retinal Diseases",
+    "Tomography, Optical Coherence",
+    "Prospective Studies",
+    "Ophthalmoscopy"
+  ],
+  "keywords": [
+    "Toxocara canis",
+    "Chorioretinopathy",
+    "fluorescein angiography",
+    "indocyanine green angiography",
+    "ocular larva migrans",
+    "optical coherence tomography",
+    "working dog retinopathy"
+  ],
+  "fetched_on": "2026-11-30"
+}

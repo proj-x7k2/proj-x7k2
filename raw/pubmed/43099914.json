@@ -1,0 +1,20 @@
+{
+  "pmid": "43099914",
+  "title": "Development and preliminary in silico and three-dimensional model assessment of a feline universal sacroiliac guide (FUSIG): An exploratory morphometric study.",
+  "journal": "Veterinary surgery : VS",
+  "year": "2026",
+  "authors": [
+    "Ignacio Quinonero Reinaldos",
+    "Alan Danielski",
+    "Miguel Angel Solano"
+  ],
+  "doi": "10.1111/vsu.70197",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43099914/",
+  "abstract": "OBJECTIVE: To characterize feline sacral morphometry and to develop and perform a preliminary internal assessment of a feline universal sacroiliac guide (FUSIG) intended to assist screw placement within the feline sacral safe corridor.\n\nSTUDY DESIGN: Retrospective, exploratory morphometric study with in silico and three-dimensional (3D)-printed model assessment.\n\nANIMALS: A total of 34 client-owned cats.\n\nMETHODS: Computed tomography studies of the sacrum were segmented, and multiplanar morphometric analysis identified a corridor-derived geometric reference point (B) at the center of the predefined sacral safe corridor. Linear distances of the sacral articular surface and angular inclinations were measured. A population-based guide was subsequently designed, mirrored for laterality, and assessed virtually using a simulated 2.7-mm screw path. Physical assessment used 3D-printed sacra and guides. The primary outcome was the proportion of screw paths fully contained within the sacral safe corridor; secondary outcomes were the direction of cortical breach and descriptive morphometric variability.\n\nRESULTS: A total of 61 hemisacra were analyzed. Sacral articular surface width and length were 12.9 ± 0.6 mm and 14.1 ± 0.7 mm, respectively, with a safe-corridor length of 23.6 ± 1.8 mm. Linear measurements showed low interindividual variability (%CV 4.9%-7.8%). Mean dorsoventral and craniocaudal inclinations were 19.0 ± 2.2° and 20.1 ± 2.4°. In silico and 3D-model assessment each achieved 98% screw containment, with one minor deviation per phase.\n\nCONCLUSION: Feline sacral morphometry showed relatively low variability across this study population, supporting the development of a single population-based guide. Under idealized conditions, the FUSIG produced screw trajectories contained within the sacral corridor in in silico simulations and 3D-printed feline sacral models.\n\nCLINICAL SIGNIFICANCE: The FUSIG may represent a reusable, anatomy-driven method for accurate sacroiliac stabilization in cats. Cadaveric studies are required before clinical application.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [],
+  "fetched_on": "2026-11-30"
+}
