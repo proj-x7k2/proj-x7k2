@@ -1,7 +1,7 @@
 ---
 title: "근골격 영상"
 scope: "관절, 골, 근육, 골종양"
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 # 근골격 영상
 
@@ -38,10 +38,23 @@ Tibial tuberosity avulsion fracture 수술 후 23-28일에 implant를 제거한 
 ### Legg-Calvé-Perthes disease(LCPD) 개의 FHNO 후 proximal femur 방사선 변화
 LCPD 개 7마리와 non-LCPD hip luxation/subluxation 개 9마리의 FHNO 전·직후·1개월 hip-extended VD 방사선 측정에서, 수술 limb의 proximal diaphyseal bone thickness와 mid-diaphyseal soft tissue thickness는 LCPD군에서 모든 시점에 더 낮았고, proximal diaphyseal cortical thickness index는 수술 전 차이가 없다가 1개월째 LCPD군에서 더 컸다 ([[papers/2026-43063984-femoral-bone-changes-fhno-lcpd|Nam 2026]]; 군 간 비교 방사선 측정 연구, n=16). 저자들은 FHNO 후 방사선 변화가 femoral head를 넘어 proximal femur로 확장될 수 있다고 시사했으나, 추적이 1개월이고 임상 기능과의 연관은 제시되지 않아 — 제한적 근거.
 
+### TPLO 후 지속·재발성 파행의 초음파 평가
+TPLO 후 원인 불명의 파행으로 초음파검사를 받은 개 30마리(34 stifle)에서 가장 흔한 합병증은 long digital extensor(LDE) tenosynovitis(14/34)와 meniscal lesion(13/34)이었다. LDE tenosynovitis는 주로 proximal screw와의 mechanical conflict로 중앙값 2개월에, meniscal lesion은 중앙값 6개월에 나타나 발생 시기가 유의하게 달랐으며(p<0.05), 초음파 소견에 따라 수술한 19/19 stifle에서 파행이 호전 또는 해소되었다 ([[papers/2026-43107667-ultrasound-lameness-post-tplo|Coquet 2026]]; 증례군, n=30/34 stifle). 대조군과 기준표준 대비 진단 성능 수치가 없고 수술한 stifle만 결과가 보고된 제한적 근거다. 앞의 TPLO 방사선 연구들이 골유합 평가에 초점을 둔 것과 달리 이 연구는 연부조직 합병증에서 초음파의 역할을 제시한다.
+
+### 감염성·면역매개 관절병증의 영상 소견
+Maltese 4마리의 후향적 증례군에서 idiopathic immune-mediated polyarthritis 14마리 중 4마리(28.6%)가 방사선상 bone lytic lesion을 보이는 erosive polyarthritis였고, 모두 carpal joint 침범과 suppurative non-septic 관절액을 보였다. Combination immunosuppression 후 complete remission은 1마리였고 joint deformation은 호전되지 않았다 ([[papers/2026-43101797-erosive-polyarthritis-maltese-dogs|Kouklaki 2026]]; 증례군, n=4). 품종 소인은 가설 수준인 제한적 근거다. 한편 3세 믹스견 1마리에서 radiography·CT로 양측 coxofemoral arthritis와 discospondylitis가 확인되고 혈청검사로 Brucella canis가 확진되었으며, 장기 항생제 후 양측 femoral head and neck excision으로 파행이 해소되었다 ([[papers/2026-43101536-brucella-septic-hip-arthritis-dog|Mays 2026]]; 증례보고, n=1). 저자들은 hip 침범이 수의학 문헌에 처음 보고된다고 했으며, 단일 증례에 근거한 제한적 근거다.
+
+### Iliopsoas muscle의 morphometric 초음파 프로토콜
+만성 양측 iliopsoas 통증이 있는 소·중형견 17마리에서 muscle origin·belly·lesser trochanter insertion을 3회 반복 측정한 초음파 프로토콜은 ICC 95% CI 하한 ≥0.75, Bland-Altman 일치도 양호로 repeatability가 적절했다 ([[papers/2026-43104872-ultrasound-iliopsoas-photobiomodulation-dogs|Dos Santos 2026]]; 전향적 연구, n=17). 3개월간 photobiomodulation 후 origin·belly의 직교 직경이 유의하게 감소했고(보정 후에도 유지) 통증 점수·ultrasonographic injury grade가 호전되고 hip extension이 증가했으나, 대조군이 없고 rehabilitation 병용 효과를 분리할 수 없으며 inflammation·edema 호전이라는 해석은 추정이다 — 단일군 소규모 연구로 제한적 근거. 저자들은 개에서 iliopsoas의 표준화된 연속 morphometry를 기술한 첫 연구라고 밝혔다.
+
 ## 상충되는 근거
 (아직 없음)
 
 ## 남은 질문
+- 정상 개의 iliopsoas 초음파 참고치와, 측정값 감소가 photobiomodulation 효과인지 자연 경과·rehabilitation 효과인지는 대조군 없는 n=17 연구로 알 수 없다.
+- TPLO 후 파행에서 초음파 소견(LDE tenosynovitis, meniscal lesion)의 민감도·특이도와, 무증상 TPLO 개에서의 소견 빈도는 대조군이 없는 증례군(n=30)으로는 알 수 없다.
+- Erosive polyarthritis의 방사선 소견이 치료 반응·예후를 예측하는지, Maltese 품종 소인이 더 큰 코호트에서 재현되는지는 n=4로 알 수 없다.
+- Brucella canis 감염견에서 hip 침범의 빈도와 영상 소견 특징은 증례 1예로 알 수 없다.
 - 3D 초음파의 CrCL rupture 실제 진단 성능(민감도·특이도)은 생체 개 대상 연구로 검증되어야 한다.
 - TPLO 술후 방사선 골유합 점수 차이(popliteus-sparing 등)가 실제 임상 기능 회복과 상관관계가 있는지는 아직 불명확하다.
 - 정기 TPLO 술후 방사선검사가 관리계획을 바꾸는 빈도가 낮다는 결과를 바탕으로, 어떤 임상·영상 소견 조합에서 방사선검사가 실제로 유용한지 규명할 전향적 연구가 필요하다.
@@ -56,6 +69,10 @@ LCPD 개 7마리와 non-LCPD hip luxation/subluxation 개 9마리의 FHNO 전·�
 - LCPD 개의 FHNO 후 proximal femur cortical 변화가 1개월 이후에도 지속·진행하는지, 임상 기능 회복과 관련 있는지는 n=16·1개월 추적으로는 알 수 없다.
 
 ## 관련 논문
+- [[papers/2026-43104872-ultrasound-iliopsoas-photobiomodulation-dogs]] — iliopsoas 초음파 morphometry 프로토콜 repeatability 양호, photobiomodulation 후 근육 직경·통증 점수 감소 (전향적 연구, n=17)
+- [[papers/2026-43107667-ultrasound-lameness-post-tplo]] — TPLO 후 지속 파행에서 초음파로 LDE tenosynovitis·meniscal lesion 확인, 발생 시기 상이 (증례군, n=30)
+- [[papers/2026-43101797-erosive-polyarthritis-maltese-dogs]] — Maltese의 erosive immune-mediated polyarthritis, carpal bone lysis, 치료 반응 제한적 (증례군, n=4)
+- [[papers/2026-43101536-brucella-septic-hip-arthritis-dog]] — Brucella canis에 의한 양측 septic hip arthritis와 discospondylitis (증례보고, n=1)
 - [[papers/2026-43063984-femoral-bone-changes-fhno-lcpd]] — LCPD 개의 FHNO 후 1개월 proximal diaphyseal cortical thickness index가 non-LCPD보다 큼 (군 간 비교 연구, n=16)
 - [[papers/2026-42763011-us-vs-radiography-leishmaniasis-joints]] — leishmaniasis 관절병변 검출에서 초음파가 방사선보다 우수 (전향적 연구, n=43)
 - [[papers/2026-42760893-tplo-popliteus-sparing-radiographic-healing]] — popliteus-sparing TPLO가 45일차 방사선 골유합 점수 개선 (무작위대조군연구, n=100)

@@ -496,5 +496,89 @@
     "title": "A comparative study of the numerical analysis of the performance of a new plate design for canine TPO procedures.",
     "reason": "CT 기반 finite element 생체역학 분석, 영상 진단 연구 아님",
     "date": "2026-11-23"
+  },
+  {
+    "pmid": "43099868",
+    "title": "Rapid Bilateral Ocular Metastasis of Feline Injection-Site Sarcoma Despite Early Radical Therapeutic Intervention.",
+    "reason": "흉부 방사선·복부 초음파는 전이 확인에만 부수적 사용; 증례 핵심은 안과·병리 소견(애매하여 제외)",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43094107",
+    "title": "Cranial Nerve Passageways of the African (Loxodonta africana) and Asian (Elephas maximus) Elephant in Comparison to the Dog, Horse, Cow and Pig.",
+    "reason": "연구 대상 종이 코끼리이며 개는 비교 기준일 뿐(애매하여 제외)",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43073654",
+    "title": "Canine Chorioretinopathy-Multimodal Imaging of Fundic Lesions and Possible Association With Toxocara canis.",
+    "reason": "안과 OCT·형광안저조영 영상 — modality가 통제 어휘와 주제 체계(안과 주제 없음) 범위 밖",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43099914",
+    "title": "Development and preliminary in silico and three-dimensional model assessment of a feline universal sacroiliac guide (FUSIG): An exploratory morphometric study.",
+    "reason": "CT는 형태계측 도구이며 연구 핵심은 수술 가이드 설계·3D 프린팅 모델 평가(애매하여 제외)",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43099831",
+    "title": "Do canine elbow arthroplasty implants demonstrate morphological conformity for use in companion pigs with osteoarthritis?",
+    "reason": "대상 종이 companion pig으로 개·고양이·토끼가 아님",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43098316",
+    "title": "Urinary extracellular vesicle microRNA profile in dogs with visceral leishmaniasis: differential expression and exploratory associations with renal Doppler indices and proteinuria.",
+    "reason": "연구 핵심은 소변 miRNA biomarker이며 renal Doppler는 상관 지표로만 부수적 사용(애매하여 제외)",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43084916",
+    "title": "Prospective clinical evaluation of an impaction interference bolt design for intramedullary nail fracture fixation in dogs.",
+    "reason": "임플란트(IID bolt) 수술 성적 연구, 방사선은 골유합·bolt seating 추적용으로 부수적",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43073020",
+    "title": "Description of a transtemporal surgical approach to the mandibular coronoid process region in two dogs with oral pain.",
+    "reason": "수술 접근법 증례, CT는 병변 확인용으로 한 줄 언급되는 부수적 역할(애매하여 제외)",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43070025",
+    "title": "Retrospective Evaluation of Injury Severity, Use of Blood Products, and Surgical Intervention in 293 Dogs With Gunshot Wounds: A VetCOT Registry Study (2017-2024).",
+    "reason": "외상 registry 기반 중증도·수혈·수술 연구, POCUS 삼출 소견은 여러 변수 중 하나로 부수적(애매하여 제외)",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43088234",
+    "title": "Single-Fraction Stereotactic Radiosurgery for Spontaneous Canine Brain Tumours Under Human Hospital Standards: A Feasibility Study.",
+    "reason": "방사선치료(SRS) 실행가능성·생존 연구, MRI는 진단·종양 부피 추적용으로 부수적(애매하여 제외)",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43104920",
+    "title": "Restoration of sinus rhythm after mitral valve plasty with concomitant left atrial appendage excision in four small-breed dogs with myxomatous mitral valve disease and atrial fibrillation: a case series.",
+    "reason": "심장 수술·부정맥(ECG) 결과 중심 증례군, echocardiography는 부수적 추적 수단(애매하여 제외)",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43087563",
+    "title": "Physiologic Effects of Assisted Ventilation with Preserved Spontaneous Breathing Versus Controlled Ventilation in Anesthetized Dogs.",
+    "reason": "마취 중 환기 모드의 생리학 비교(건강한 Beagle 5마리), CT는 폐 통기 평가용 부수적 결과 지표(애매하여 제외)",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43094654",
+    "title": "Case Report: Interlaminar approach for unilateral biportal endoscopy of a thoracolumbar intervertebral disc extrusion in a dog.",
+    "reason": "내시경 수술 술기 증례, CT/MRI는 진단 확인용으로 부수적(애매하여 제외)",
+    "date": "2026-11-30"
+  },
+  {
+    "pmid": "43093972",
+    "title": "Non-Generalized Paroxysmal Motor Events Associated with Toceranib Phosphate in a Dog.",
+    "reason": "약물 부작용 증례, CT는 이상 없음으로 배제 목적의 부수적 검사(애매하여 제외)",
+    "date": "2026-11-30"
   }
 ]

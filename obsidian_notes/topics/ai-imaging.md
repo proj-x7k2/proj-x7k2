@@ -1,7 +1,7 @@
 ---
 title: "AI·정량 영상"
 scope: "AI 판독, 정량 분석, 영상 기반 모델"
-updated: 2026-11-09
+updated: 2026-11-30
 ---
 # AI·정량 영상
 
@@ -25,7 +25,11 @@ TPLO 후 8주 방사선 사진 100건(개 100마리)을 modified RUST로 채점�
 ### 개·고양이 딥러닝 연구의 체계적 문헌 검토
 2021-2026년 개·고양이 대상 CNN·LSTM 기반 진단 지원 연구 57편을 PRISMA 2020 틀로 검토한 systematic review에서 근거는 oncology(28.1%), cardiology(15.8%), pulmonology(12.3%)에 집중되었고, CNN은 radiograph·초음파 등 영상에, LSTM은 시계열 신호에 쓰였다 ([[papers/2026-42991619-deep-learning-cnn-lstm-systematic-review|Guevara-Flores 2026]]; 종설, n=57편). Binary classification은 accuracy 최대 99%였으나 multi-class는 데이터 불균형으로 변동이 컸고, 데이터셋·평가지표·검증 프로토콜의 이질성과 고성능 연산 인프라 의존이 임상 적용 장벽으로 지목되었다. 위의 서지계량 연구(데이터셋 이질성)와 같은 문제를 지적하며, 전향적 외부 검증·공개 데이터셋·경량 모델이 필요하다는 결론이다. 영상 외 연구가 섞여 있고 초록에 영상 modality별 성능이 없어 영상의학 단독 결론으로 보기는 어렵다.
 
+### 흉부 방사선 심장 크기 자동 측정
+Lateral radiograph에서 RSMF-DeepLabV3+ segmentation으로 VHS를, VD/DV radiograph에서 YOLOv11-Pose landmark 검출로 CTR을 자동 산출하는 multi-view 시스템이 독립 test set에서 수동 측정 대비 VHS Pearson 0.8767·ICC 0.8744, CTR 0.8557·ICC 0.7928을 보였다 ([[papers/2026-43087581-deep-learning-vhs-ctr-canine-radiographs|Qin 2026]]; 모델 개발 연구, n=초록에 없음 — 심장 맥락은 [[topics/cardiac-imaging]] 참고). 앞선 문헌 검토들이 지적한 대로 외부 검증과 데이터셋 구성이 초록에 없어 임상 도입 전 검증이 필요하다 — 제한적 근거.
+
 ## 남은 질문
+- 자동 VHS·CTR 모델이 다른 기관 장비·촬영 자세·견종·심장병 환자에서도 수동 측정과의 일치도를 유지하는지는 알 수 없다.
 - 실제 임상에서 사용 가능한 개별 AI 판독 도구의 민감도·특이도를 종·품종별로 검증한 원저 연구는 이 위키에 아직 없다.
 - AI 보조진단 도구의 quality assurance 체계를 실제 2차 동물병원 워크플로우에 어떻게 통합할지에 대한 구체적 지침은 부족하다.
 - CT-FEA-ML 기반 골절 하중 예측, radiomics 기반 종양 판별 모두 proof-of-concept 단계로, 전향적·다기관 임상 검증이 아직 없다.
@@ -36,6 +40,7 @@ TPLO 후 8주 방사선 사진 100건(개 100마리)을 modified RUST로 채점�
 - 범용 LLM으로 방사선 사진을 채점할 때 어떤 모델·프롬프트가 인간 평가자와 얼마나 일치하는지, 명확한 reference standard 대비 정확도는 어떤지는 알 수 없다.
 
 ## 관련 논문
+- [[papers/2026-43087581-deep-learning-vhs-ctr-canine-radiographs]] — Multi-view 딥러닝 자동 VHS·CTR 측정, 수동 대비 ICC 0.874·0.793 (모델 개발 연구)
 - [[papers/2026-42593822-ai-bibliometric-thoracic-radiography]] — 2018-2025년 소동물 흉부 radiography AI 문헌 27편 서지계량 분석, CNN 기반 자동탐지가 주요 초점 (기타/서지계량분석, n=27편)
 - [[papers/2026-42150942-ai-assisted-radiograph-interpretation]] — AI는 의사결정 보조도구이며 최종 책임은 수의사에게 있다는 임상 관점의 모범사례 (종설)
 - [[papers/2026-42705596-ml-fracture-load-prediction-osteosarcoma-ct]] — CT-FEA-ML로 osteosarcoma 골절 하중 예측, proof-of-concept (실험 연구, n=16)

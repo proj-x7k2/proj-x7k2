@@ -1,5 +1,658 @@
 [
   {
+    "pmid": "43107667",
+    "title": "Usefulness of Ultrasound for Persistent or Recurrent Lameness Exploration Following Tibial Plateau Levelling Osteotomy Surgery.",
+    "journal": "Veterinary and Comparative Orthopaedics and Traumatology",
+    "year": "2026",
+    "authors": [
+      "Alexis Coquet",
+      "Laurent Blond",
+      "Emilien Griffeuille",
+      "Sophie Gibert",
+      "Clément Baudin-Tréhiou"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107667/",
+    "doi": "10.1055/a-3010-5351",
+    "study_type": "증례군",
+    "sample_size": "30",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43107667-ultrasound-lameness-post-tplo",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "ultrasound"
+    ],
+    "system": [
+      "musculoskeletal"
+    ],
+    "topics": [
+      "musculoskeletal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "ultrasound",
+      "musculoskeletal"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "TPLO 후 원인 불명의 지속·재발성 파행으로 초음파검사를 받은 개 30마리(34 stifle)의 후향적 증례군이다. 가장 흔한 합병증은 long digital extensor(LDE) tenosynovitis(14/34)와 meniscal lesion(13/34)이었다. LDE tenosynovitis는 주로 proximal screw와의 mechanical conflict로 중앙값 2개월(0.5-15)에 발생해, 중앙값 6개월(1.5-12)에 나타난 meniscal lesion보다 유의하게 일렀다(p<0.05). 초음파 소견에 따라 수술한 19/19 stifle에서 파행이 호전되거나 완전히 해소되었다.",
+    "summary_en": "In a retrospective case series of 30 dogs (34 stifles) with unexplained lameness after TPLO, ultrasonography most often showed long digital extensor tenosynovitis (14/34) and meniscal lesions (13/34). Tenosynovitis appeared earlier (median 2 months), mainly from conflict with the proximal screw, than meniscal lesions (median 6 months; p<0.05). Ultrasound-guided surgery improved or resolved lameness in 19/19 operated stifles.",
+    "clinical_takeaway_ko": "TPLO 후 파행이 지속될 때 방사선만으로 원인을 못 찾으면 stifle 초음파로 LDE tendon sheath(특히 proximal screw 주변)와 meniscus를 확인한다. 술후 2개월 전후의 이른 파행은 LDE tenosynovitis, 6개월 전후의 늦은 파행은 meniscal tear를 우선 의심할 수 있다."
+  },
+  {
+    "pmid": "43106145",
+    "title": "Retrospective Comparison of Computed Tomographic and Surgical Findings in Cats With Pyothorax: 37 Cases (2010-2021).",
+    "journal": "Journal of Veterinary Emergency and Critical Care",
+    "year": "2026",
+    "authors": [
+      "Anais G Allen-Deal",
+      "Joanna Lodzinska",
+      "Olivia X Walesby",
+      "Kathryn M A Pratschke",
+      "Daria Starybrat"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106145/",
+    "doi": "10.1111/vec.70180",
+    "study_type": "후향적 연구",
+    "sample_size": "37",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43106145-ct-surgical-findings-feline-pyothorax",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "thorax"
+    ],
+    "topics": [
+      "thoracic-imaging"
+    ],
+    "tags": [
+      "cat",
+      "CT",
+      "thorax"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "CT와 exploratory thoracotomy를 모두 받은 pyothorax 고양이 37마리(3개 기관)에서 CT와 수술 중 확인된 병변을 비교했다. 수술로 절제된 parenchymal lesion에 대한 CT의 민감도는 41.7%(95% CI 23.4-63.0), 특이도는 69.2%(41.3-88.7)였고, 전신마취 하에 촬영한 경우 민감도 50%, 특이도 100%로 향상되었다. Mediastinal lesion은 특이도 88.2%였으나 민감도가 5.9%(0.3-28.2)에 그쳤다. CT에서 보이지 않았던 소견으로 pericardial effusion, grass seed, 반대쪽의 두 번째 abscess가 있었고 퇴원 생존율은 56.8%(21/37)였다.",
+    "summary_en": "In 37 cats with pyothorax that underwent CT and exploratory thoracotomy at three centers, CT sensitivity and specificity for surgically resected parenchymal lesions were 41.7% and 69.2%; with CT under general anesthesia they were 50% and 100%. For mediastinal lesions, sensitivity was only 5.9% (specificity 88.2%). CT missed pericardial effusion, a grass seed, and a contralateral abscess. 56.8% survived to discharge. The authors advise against using CT alone to choose between surgical and medical treatment.",
+    "clinical_takeaway_ko": "Pyothorax 고양이에서 CT에 병변이 안 보인다고 해서 수술 대상이 아니라고 판단하지 말고, 내과·외과 치료 결정은 임상 경과 등 다른 정보와 함께 내린다. 가능하면 CT를 전신마취 하에 촬영하고(움직임·호흡 인공물 감소 가능성), 음성 소견은 특히 mediastinal lesion에서 신뢰하기 어렵다는 점을 염두에 둔다."
+  },
+  {
+    "pmid": "43105759",
+    "title": "Magnetic resonance imaging findings in dogs presenting with paroxysmal dyskinesia and a normal neurological examination.",
+    "journal": "Frontiers in veterinary science",
+    "year": "2026",
+    "authors": [
+      "Freya Townsend",
+      "Rory Fentem",
+      "Camilla Cooper",
+      "Neringa Alisauskaite",
+      "Luca Motta"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105759/",
+    "doi": "",
+    "study_type": "후향적 연구",
+    "sample_size": "104",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43105759-mri-paroxysmal-dyskinesia-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "MRI"
+    ],
+    "system": [
+      "neuro"
+    ],
+    "topics": [
+      "neuro-imaging"
+    ],
+    "tags": [
+      "dog",
+      "MRI",
+      "neuro"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "Paroxysmal dyskinesia(PD)로 진단된 개 104마리의 의무기록을 후향적으로 검토했다. 포함 기준은 PD 발작이 24시간 이상 간격으로 2회 이상, 발작 간기(inter-ictal) 신경학적 검사 정상, brain MRI 시행, 대사성·독성 원인 배제였다. 35마리(33.7%)에서 MRI 이상이 있었으나 그중 34마리(97.2%)는 incidental finding이었고, structurally significant 소견은 1마리(1.0%)의 국소 meningeal thickening과 abnormal enhancement뿐이었다. 저자들은 신경학적 검사가 정상인 PD 개에서는 advanced imaging을 선택적으로 시행하는 접근을 지지한다고 결론지었다.",
+    "summary_en": "This retrospective study reviewed 104 dogs with paroxysmal dyskinesia, a normal inter-ictal neurological examination and brain MRI. MRI abnormalities were found in 35 dogs (33.7%), but 34 of these (97.2%) were incidental. Only one dog (1.0%) had a structurally significant finding (focal meningeal thickening with abnormal enhancement). The authors support a selective approach to advanced imaging in this population.",
+    "clinical_takeaway_ko": "발작 간기 신경학적 검사가 정상이고 대사·독성 원인이 배제된 전형적 PD 개에서는 MRI에서 의미 있는 구조적 병변이 나올 가능성이 매우 낮으므로, 비용·마취 부담을 고려해 MRI 시행 여부를 선택적으로 결정할 수 있다. 다만 MRI에서 나온 이상 소견 대부분이 incidental이므로 해석 시 임상 증상과 단순 연결하지 않도록 주의한다."
+  },
+  {
+    "pmid": "43104872",
+    "title": "Establishment of an ultrasound protocol for monitoring the morphometric and analgesic effects of photobiomodulation on the iliopsoas muscle of dogs undergoing rehabilitation.",
+    "journal": "Frontiers in veterinary science",
+    "year": "2026",
+    "authors": [
+      "José Diogo Dos Santos",
+      "Lúcia Pinto",
+      "Cristina Oliveira",
+      "Sofia Alves-Pimenta"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104872/",
+    "doi": "",
+    "study_type": "전향적 연구",
+    "sample_size": "17",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43104872-ultrasound-iliopsoas-photobiomodulation-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "ultrasound"
+    ],
+    "system": [
+      "musculoskeletal"
+    ],
+    "topics": [
+      "musculoskeletal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "ultrasound",
+      "musculoskeletal"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "만성 양측 iliopsoas 통증이 있는 소·중형 client-owned 개 17마리(Dachshund 8마리)에서 iliopsoas muscle의 morphometric 초음파 측정 프로토콜을 기술하고, 3개월간 photobiomodulation(Class IV laser) 전후를 비교했다. 측정은 muscle origin, belly, lesser trochanter insertion에서 3회 반복했고 ICC 95% CI 하한이 모두 0.75 이상이며 Bland-Altman 일치도도 양호했다. 치료 후 origin·belly의 두 직교 방향 직경이 유의하게 감소했고(origin p≤0.003, belly p≤0.014; iliac wings distance·thigh girth 보정 후에도 p≤0.041), 통증 점수와 origin·insertion의 ultrasonographic injury grade가 호전되고 hip extension이 증가했다.",
+    "summary_en": "The authors describe a repeatable ultrasonographic protocol for morphometry of the canine iliopsoas muscle and applied it to 17 dogs with chronic bilateral muscle pain before and after 3 months of photobiomodulation. Repeatability was good (lower 95% CI of ICC ≥0.75). Muscle dimensions at the origin and belly, pain scores and ultrasonographic injury grades decreased, and hip extension increased after treatment.",
+    "clinical_takeaway_ko": "Iliopsoas 근육 통증이 의심되는 개(특히 Dachshund 등 neuro·ortho 동반 환자)에서 origin–belly–insertion 3개 level을 표준화해 측정하면 초음파로 반복 추적이 가능하다. 다만 치료 효과를 입증한 것은 아니므로, 이 프로토콜은 우선 기저 소견 기록과 경과 관찰 도구로 활용하는 것이 적절하다."
+  },
+  {
+    "pmid": "43101797",
+    "title": "Erosive immune-mediated polyarthritis in 4 Maltese dogs.",
+    "journal": "The Canadian Veterinary Journal",
+    "year": "2026",
+    "authors": [
+      "Eleni Kouklaki",
+      "Alexandra Daravigka",
+      "Mathios Mylonakis",
+      "Thodoris S Christoforidis",
+      "Dimitra Pardali",
+      "Argyrios Ginoudis",
+      "Michail Patsikas",
+      "Nektarios Soubasis"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101797/",
+    "doi": "",
+    "study_type": "증례군",
+    "sample_size": "4",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43101797-erosive-polyarthritis-maltese-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "radiography"
+    ],
+    "system": [
+      "musculoskeletal"
+    ],
+    "topics": [
+      "musculoskeletal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "radiography",
+      "musculoskeletal"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "교육병원 의무기록(2021-2024)을 후향적으로 검토해, idiopathic immune-mediated polyarthritis로 진단된 14마리 중 방사선상 erosive arthritis 기준(Board-certified radiologist 판정)을 충족한 4마리(28.6%)를 확인했고 4마리 모두 Maltese였다. 내원 시 carpal joint의 lameness·deformation·swelling이 있었고 방사선에서 bone lytic lesion이, 관절액 분석에서 suppurative non-septic polyarthritis가 확인되었다. 3마리가 combination immunosuppressive therapy를 받아 1마리는 complete remission, 2마리는 partial remission이었고 joint deformation은 어느 개에서도 호전되지 않았다.",
+    "summary_en": "In a retrospective review of a teaching hospital (2021-2024), 4 of 14 dogs with idiopathic immune-mediated polyarthritis (28.6%) met radiographic criteria for erosive disease, and all 4 were Maltese. They presented with carpal lameness, deformation and swelling; radiographs showed bone lytic lesions and synovial fluid was suppurative and non-septic. Three dogs received combination immunosuppression, with complete remission in one and partial remission in two; joint deformation did not improve in any dog.",
+    "clinical_takeaway_ko": "Maltese에서 carpal swelling·파행이 있고 관절액이 non-septic suppurative라면 erosive 변화 확인을 위해 carpal radiograph를 반드시 찍고, 이미 deformation이 있는 경우 치료로 형태가 회복되지 않을 수 있음을 보호자에게 미리 설명하는 것이 좋다."
+  },
+  {
+    "pmid": "43101536",
+    "title": "Bilateral Brucella-associated septic hip arthritis in a dog.",
+    "journal": "The Canadian Veterinary Journal",
+    "year": "2026",
+    "authors": [
+      "Marshall N Mays",
+      "Steven W Frederick",
+      "Alan R Cross"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101536/",
+    "doi": "",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43101536-brucella-septic-hip-arthritis-dog",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "radiography",
+      "CT"
+    ],
+    "system": [
+      "musculoskeletal",
+      "spine"
+    ],
+    "topics": [
+      "musculoskeletal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "radiography",
+      "CT",
+      "musculoskeletal",
+      "spine"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "양측 pelvic-limb lameness와 abnormal gait를 보인 3세 중성화 암컷 믹스견에서 radiography와 CT로 양측 coxofemoral joint arthritis와 discospondylitis가 확인되었다. IFA와 agar gel immunodiffusion 혈청검사로 Brucella canis 감염이 확진되었다. Doxycycline과 enrofloxacin을 1년간(Brucella PCR 음성이 될 때까지) 투여했고, 이후 양측 femoral head and neck excision(palliative)으로 파행이 해소되었다. 저자들은 canine brucellosis에서 vertebral 침범은 알려져 있으나 hip joint 침범은 수의학 문헌에 처음 보고된다고 밝혔다.",
+    "summary_en": "A 3-year-old spayed mixed-breed dog with bilateral pelvic-limb lameness had bilateral coxofemoral arthritis and discospondylitis on radiography and CT. Brucella canis infection was confirmed serologically (IFA and AGID). After one year of doxycycline and enrofloxacin until PCR negativity, palliative bilateral femoral head and neck excisions resolved the lameness. The authors state that hip involvement had not previously been reported in dogs.",
+    "clinical_takeaway_ko": "Discospondylitis와 다발성 관절(특히 양측 hip) 침범이 함께 보이면 Brucella canis를 감별 목록에 올리고, 영상 소견 확인 후 배양 전에 혈청검사를 의뢰하며 취급 시 인수공통감염 주의가 필요하다."
+  },
+  {
+    "pmid": "43101046",
+    "title": "Case Report: Poorly differentiated malignant mesenchymal neoplasm presenting as a thoracolumbar spinal mass in a pet rabbit (Oryctolagus cuniculus).",
+    "journal": "Frontiers in veterinary science",
+    "year": "2026",
+    "authors": [
+      "Orsolya Sarpataki",
+      "Maria-Carmen Turcu",
+      "Marcus Ofrim",
+      "Alexandra Cret",
+      "Iulia Melega",
+      "Romelia Pop",
+      "Dragos Hodor",
+      "Sorana Cătoi",
+      "Robert Purdoiu",
+      "Felix Lucaci",
+      "Stefania Dandea",
+      "Lucia Victoria Bel"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101046/",
+    "doi": "",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43101046-thoracolumbar-spinal-mass-rabbit",
+    "species": [
+      "rabbit"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "spine",
+      "neuro",
+      "oncology"
+    ],
+    "topics": [
+      "spinal-imaging"
+    ],
+    "tags": [
+      "rabbit",
+      "CT",
+      "spine",
+      "neuro",
+      "oncology"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "진행성 pelvic limb paraplegia를 보인 7세 수컷 pet rabbit에서 CT로 T11-T12 level의 compressive thoracolumbar lesion과 T11의 perifocal osteolysis가 확인되었다. Prednisone 투여에 반응하지 않아 T11-T12 mini hemilaminectomy로 mass를 제거했고, 수술 중 T11 osteolysis와 T11-T12 annulus fibrosus·articular facet의 marked lysis가 관찰되었으나 pathological fracture는 없었다. 수술 후 tetraparesis로 악화되고 myelomalacia 소견이 있어 4일째 안락사했으며, 조직병리는 poorly differentiated malignant mesenchymal neoplasm(meningioma가 감별진단 중 하나)이었으나 조직량과 면역표현형 검사가 제한적이어서 확정 분류는 어려웠다. 발병부터 안락사까지 42일이었고 부검은 보호자가 거부했다.",
+    "summary_en": "A 7-year-old rabbit with progressive pelvic limb paraplegia had a compressive T11-T12 lesion with perifocal osteolysis of T11 on CT. After failure of prednisone, a mini hemilaminectomy was performed, but the rabbit deteriorated with progressive myelomalacia and was euthanized 4 days later. Histopathology showed a poorly differentiated malignant mesenchymal neoplasm, with meningioma as one possible differential; definitive classification was limited by scant tissue. Necropsy was declined, so metastasis could not be assessed.",
+    "clinical_takeaway_ko": "토끼의 진행성 후지 마비에서 척추 이상이 의심되면 CT에서 osteolysis 동반 여부가 종양성 병변을 시사하는 단서가 될 수 있으며, 수술 전 보호자에게 예후 불량과 myelomalacia 위험을 설명할 근거가 된다. 다만 MRI가 시행되지 않아 병변의 척수 내외 위치 구분 정보가 없다는 점을 감안해야 한다."
+  },
+  {
+    "pmid": "43094008",
+    "title": "Correlation and Agreement Between Common Carotid Artery and Aortic Velocity-Time Integrals in Unsedated Dogs: A Prospective Pilot Study.",
+    "journal": "Veterinary Sciences",
+    "year": "2026",
+    "authors": [
+      "Gyo-Bin Choo",
+      "Bum-Kyu Choi",
+      "Se-Jung Lee",
+      "Hyun-Min Park",
+      "Ju-Hyun An"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43094008/",
+    "doi": "",
+    "study_type": "전향적 연구",
+    "sample_size": "51",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43094008-carotid-aortic-vti-unsedated-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "ultrasound",
+      "echocardiography"
+    ],
+    "system": [
+      "cardiovascular"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "dog",
+      "ultrasound",
+      "echocardiography",
+      "cardiovascular"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "무진정 client-owned 개 51마리에서 한 명의 검사자가 pulsed-wave Doppler로 common carotid artery VTI(CCA-VTI)와 aortic VTI(Ao-VTI)를 연속 3 cardiac cycle 평균으로 측정했다. 48마리(94.1%)에서 CCA-VTI가 기술적으로 적절했다. CCA-VTI는 Ao-VTI와 양의 상관을 보였으나(r=0.7021, p<0.001; R²=0.4929) 개체별 변동이 커서 서로 대체해 쓸 수는 없다고 저자들은 결론지었다. 두 측정의 획득 시간은 유의한 차이가 없었다. Preload 조작이나 독립적 blood-flow 기준과의 비교가 이루어지지 않아 임상 사용 전 추가 검증이 필요하다.",
+    "summary_en": "In 51 unsedated dogs, CCA-VTI was obtainable in 94.1% and correlated positively with Ao-VTI (r = 0.7021; R² = 0.4929), with no significant difference in acquisition time. However, individual variability precludes interchangeability, and validation against independent flow measurements and during preload interventions is needed before clinical use for flow estimation or fluid responsiveness.",
+    "clinical_takeaway_ko": "CCA-VTI는 무진정 개에서 대부분 얻을 수 있어 접근성이 좋지만, 현재로서는 Ao-VTI를 대체하거나 fluid responsiveness 판단에 쓸 근거가 아니다. 내일 진료에서 달라질 점은 없고 추후 검증 연구를 지켜볼 단계다."
+  },
+  {
+    "pmid": "43087581",
+    "title": "From Anatomical Representation to Quantitative Measurement: A Deep Learning-Based Multi-View Framework for Automated Cardiac Size Assessment in Canine Thoracic Radiographs.",
+    "journal": "Animals",
+    "year": "2026",
+    "authors": [
+      "Rui Qin",
+      "Jing Chang",
+      "Xingye Ze",
+      "Huijie Jiang",
+      "Tianyi Wang",
+      "Xue Ding"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43087581/",
+    "doi": "",
+    "study_type": "기타",
+    "sample_size": "",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43087581-deep-learning-vhs-ctr-canine-radiographs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "radiography"
+    ],
+    "system": [
+      "thorax",
+      "cardiovascular",
+      "AI"
+    ],
+    "topics": [
+      "ai-imaging",
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "dog",
+      "radiography",
+      "thorax",
+      "cardiovascular",
+      "AI"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "개 thoracic radiograph에서 심장 크기를 자동 정량하는 multi-view 딥러닝 시스템을 개발했다. Lateral radiograph에서는 RSMF-DeepLabV3+로 cardiac silhouette와 thoracic vertebra를 segmentation해 Vertebral Heart Size(VHS)를 자동 계산하며, VHS의 기하학적 요건에 맞춰 cardiac short axis를 정하는 cross-sectional search 전략을 도입했다. VD/DV radiograph에서는 YOLOv11-Pose로 landmark를 찾아 cardiothoracic ratio(CTR)를 추정했다. 독립 test set에서 수동 측정 대비 VHS는 Pearson 0.8767·ICC 0.8744, CTR은 0.8557·ICC 0.7928이었다.",
+    "summary_en": "The authors developed a multi-view deep learning pipeline for canine thoracic radiographs: RSMF-DeepLabV3+ segmentation for automated VHS on lateral views and YOLOv11-Pose landmark detection for CTR on VD/DV views. On independent test sets, agreement with manual measurement was Pearson 0.8767/ICC 0.8744 for VHS and 0.8557/0.7928 for CTR, supporting feasibility of automated cardiac size quantification.",
+    "clinical_takeaway_ko": "자동 VHS·CTR 측정은 판독 표준화에 도움이 될 수 있으나, ICC 0.79~0.87 수준이라 수동 측정을 대체하기보다 참고용 보조로 보는 것이 적절하다. 현재 진료에서 바로 쓸 수 있는 공개 도구인지는 초록에서 알 수 없다."
+  },
+  {
+    "pmid": "43086096",
+    "title": "Cone Beam Computed Tomography in Veterinary Medicine: Comparison to Conventional Cross-Sectional Imaging and a Look at Current Applications.",
+    "journal": "The Veterinary Clinics of North America. Small Animal Practice",
+    "year": "2026",
+    "authors": [
+      "Sara E Tolliver",
+      "Nathaniel Van Asselt"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43086096/",
+    "doi": "10.1016/j.cvsm.2026.10.002",
+    "study_type": "종설",
+    "sample_size": "",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43086096-cbct-veterinary-comparison-applications",
+    "species": [
+      "dog",
+      "cat",
+      "rabbit"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "dental",
+      "head-neck",
+      "technique"
+    ],
+    "topics": [
+      "imaging-technique-safety"
+    ],
+    "tags": [
+      "dog",
+      "cat",
+      "rabbit",
+      "CT",
+      "dental",
+      "head-neck",
+      "technique"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "Cone beam computed tomography(CBCT)의 수의 영역 보급과 활용 현황을 정리한 종설이다. CBCT는 소동물·말·토끼 같은 special species의 veterinary dentistry에서 큰 장점이 있으며, 시간이 오래 걸리고 촬영이 어려운 intraoral radiography를 보완하거나 때로는 대체할 수 있다. 작은 field of view에서 mineralized structure의 spatial resolution이 conventional multidetector CT보다 우수하다. 반면 환자 움직임에 의한 motion artifact에 매우 취약하고 soft tissue 평가는 불량하다.",
+    "summary_en": "This review covers the growing availability and use of CBCT in veterinary medicine. CBCT offers major advantages in dentistry for small animals, equids, and rabbits, complementing and sometimes replacing intraoral radiography. It provides better spatial resolution for mineralized structures over a small field of view than conventional multidetector CT, but is highly susceptible to motion artifact and poor for soft tissue evaluation.",
+    "clinical_takeaway_ko": "치아·턱뼈 등 mineralized structure 평가가 목적이고 환자 움직임을 통제할 수 있을 때 CBCT가 intraoral radiography의 대안이 될 수 있으나, soft tissue 평가가 필요하거나 움직임 통제가 어려우면 conventional multidetector CT가 적합하다. 초록만으로는 구체적 촬영 조건이나 진단 성능 수치를 알 수 없다."
+  },
+  {
+    "pmid": "43081715",
+    "title": "Presumed Leflunomide-Induced Lung Injury in a Dog.",
+    "journal": "Journal of Veterinary Emergency and Critical Care",
+    "year": "2026",
+    "authors": [
+      "Michael Verschoor-Kirss",
+      "Christopher Rampersad"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43081715/",
+    "doi": "10.1111/vec.70181",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43081715-leflunomide-induced-lung-injury-dog",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "radiography",
+      "CT"
+    ],
+    "system": [
+      "thorax"
+    ],
+    "topics": [
+      "thoracic-imaging"
+    ],
+    "tags": [
+      "dog",
+      "radiography",
+      "CT",
+      "thorax"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "Steroid-responsive meningitis-arteritis로 prednisone, leflunomide, cyclosporine을 투여 중이던 1세 수컷 믹스견이 2일간의 기침·구토·무기력·식욕부진으로 내원했다. Thoracic radiograph에서 interstitial pulmonary pattern이, CT에서 diffuse pulmonary infiltrate와 severe tracheobronchial lymphadenomegaly가 확인되었다. Fungal serology와 airway cytology/culture로 감염성 원인은 배제되었고, leflunomide 중단과 anti-inflammatory 용량 corticosteroid에 완전히 반응하여 drug-induced lung disease(DILD)로 추정했다. 저자들은 수의학에서 leflunomide 유발 폐질환의 첫 보고라고 밝혔다.",
+    "summary_en": "A 1-year-old dog receiving prednisone, leflunomide, and cyclosporine for steroid-responsive meningitis-arteritis presented with cough, vomiting, and lethargy. Radiographs showed an interstitial pattern and CT showed diffuse pulmonary infiltrates with severe tracheobronchial lymphadenomegaly. Infectious causes were ruled out, and complete response to leflunomide withdrawal plus corticosteroids supported presumed drug-induced lung disease. The authors describe this as the first such report in veterinary medicine.",
+    "clinical_takeaway_ko": "면역억제제(특히 leflunomide)를 쓰는 개에서 새로 생긴 기침과 interstitial pattern·diffuse infiltrate가 보이면 감염과 함께 약물 유발 폐질환도 감별에 넣고, 약물력을 영상 판독 전에 확인하는 것이 좋다. CT 소견은 비특이적이므로 영상만으로 DILD를 진단할 수는 없다."
+  },
+  {
+    "pmid": "43080578",
+    "title": "Effect of pimobendan on right-heart remodeling in dogs with tricuspid valve dysplasia: an exploratory study.",
+    "journal": "Frontiers in veterinary science",
+    "year": "2026",
+    "authors": [
+      "Katie Abbott-Johnson",
+      "Brianna Potter",
+      "Lance Visser",
+      "Brian A Scansen",
+      "Shiori Arai"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43080578/",
+    "doi": "",
+    "study_type": "후향적 연구",
+    "sample_size": "10",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43080578-pimobendan-tricuspid-valve-dysplasia",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "echocardiography"
+    ],
+    "system": [
+      "cardiovascular"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "dog",
+      "echocardiography",
+      "cardiovascular"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "Tricuspid valve dysplasia(TVD)와 severe tricuspid regurgitation(TR)이 있는 개 10마리의 echocardiography 자료를 후향적으로 분석했다. 모든 개가 pimobendan(0.21-0.31 mg/kg q12h)을 평균 18개월(3-41개월) 투여받았고, 투여 전과 중앙값 3개월 후를 비교했다. Normalized RV diameter(1.40→1.27, p=0.027)와 tricuspid valve annulus(TVA) 크기(11.77→10.58, p=0.01)가 감소했으나 RA area·diameter, RV area, TAPSE, peak TR velocity, RV fractional area change에는 유의한 변화가 없었다. 추적 기간 중 right-sided congestive heart failure로 진행한 개는 없었다.",
+    "summary_en": "In this retrospective exploratory study of 10 dogs with tricuspid valve dysplasia and severe TR treated with pimobendan, normalized right ventricular diameter and tricuspid annulus dimension decreased at a median of 3 months compared with baseline. Other right-heart measures (RA size, RV area, TAPSE, peak TR velocity, FAC) did not change significantly. None progressed to right-sided heart failure during follow-up.",
+    "clinical_takeaway_ko": "TVD로 severe TR이 있는 개에서 pimobendan 투여 후 normalized RV diameter와 TVA를 같은 view에서 반복 측정해 추적하면 right-heart remodeling 경과를 객관적으로 기록할 수 있다. 다만 대조군이 없는 소수 예의 결과이므로 pimobendan을 근거 있는 표준 치료로 권하기는 어렵다."
+  },
+  {
+    "pmid": "43080212",
+    "title": "Concurrent Pericardial Effusion Leading to Cardiac Tamponade as the Initial Manifestation of Multicentric Lymphoma in a Dog.",
+    "journal": "Veterinary medicine and science",
+    "year": "2026",
+    "authors": [
+      "Denise Sousa Pereira",
+      "Gisele Araújo Paé Bezerra",
+      "Diego Carvalho Viana",
+      "Dennis Leite Dos Santos"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43080212/",
+    "doi": "",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43080212-pericardial-effusion-tamponade-multicentric-lymphoma",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "radiography",
+      "ultrasound",
+      "echocardiography"
+    ],
+    "system": [
+      "cardiovascular",
+      "thorax",
+      "abdomen",
+      "oncology"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "dog",
+      "radiography",
+      "ultrasound",
+      "echocardiography",
+      "cardiovascular",
+      "thorax",
+      "abdomen",
+      "oncology"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "심한 호흡곤란을 보인 8세 mixed-breed 개에서 pleural·pericardial effusion이 동반되어 cardiac tamponade가 발생했다. Thoracic radiography, abdominal ultrasonography, echocardiography에서 marked cardiomegaly, hepatomegaly, splenic mass, 유의한 thoracic effusion이 확인되었다. Pericardiocentesis로 일시적 hemodynamic 안정화를 얻었고 심낭액 cytology에서 malignant lymphoid proliferation(multicentric lymphoma에 합당)이 확인되었으나, 지지 치료에도 호흡기 증상이 빠르게 재발해 사망했다.",
+    "summary_en": "An 8-year-old mixed-breed dog presented with severe respiratory distress due to concurrent pleural and pericardial effusion causing cardiac tamponade. Radiography, abdominal ultrasonography and echocardiography showed marked cardiomegaly, hepatomegaly, a splenic mass and thoracic effusions. Pericardiocentesis gave transient stabilization, and fluid cytology identified malignant lymphoid cells consistent with multicentric lymphoma; the dog died after rapid recurrence.",
+    "clinical_takeaway_ko": "호흡곤란 개에서 pleural·pericardial effusion이 함께 보이면 심장 질환만이 아니라 systemic neoplasia(lymphoma 포함)를 염두에 두고, 흉부 POCUS/echocardiography와 함께 abdominal ultrasonography(간·비장)를 같은 날 시행하면 진단·병기 단서를 빨리 얻을 수 있다. 체강액 cytology를 반드시 병행한다."
+  },
+  {
+    "pmid": "43072603",
+    "title": "Evaluation of the association of serum paraoxonase-1 and butyrylcholinesterase activities with ultrasonographic gastrointestinal changes in dogs with acute pancreatitis.",
+    "journal": "The Veterinary Journal",
+    "year": "2026",
+    "authors": [
+      "Beatriz Cordon",
+      "Asta Tvarijonaviciute",
+      "Marta Soler",
+      "Amalia Agut"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43072603/",
+    "doi": "10.1016/j.tvjl.2026.106974",
+    "study_type": "후향적 연구",
+    "sample_size": "57",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43072603-pon1-bche-ultrasound-pancreatitis-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "ultrasound"
+    ],
+    "system": [
+      "abdomen",
+      "gastrointestinal"
+    ],
+    "topics": [
+      "abdominal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "ultrasound",
+      "abdomen",
+      "gastrointestinal"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "급성 췌장염(AP) 개 57마리(2017-2026년 기록, 임상검사·검사실검사·복부 초음파가 6시간 이내 시행된 개체)에서 gastrointestinal ultrasonographic(USGI) 소견을 본 연구용 점수 UGASS로 등급화하고 혈청 paraoxonase-1(PON1)·butyrylcholinesterase(BChE) 활성과 비교했다. 35마리(61.4%)에서 USGI 이상이 있었고 stomach이 가장 흔한 부위였다. USGI 이상이 있는 개는 PON1·BChE 활성이 유의하게 낮았으나(p<0.05) 개체 간 값의 겹침이 컸다. UGASS와는 BChE만 중등도의 음의 상관(r=-0.460, p=0.005)을 보였고 PON1은 유의하지 않았다.",
+    "summary_en": "In 57 dogs with acute pancreatitis, 61.4% had gastrointestinal ultrasonographic abnormalities, most often in the stomach. These dogs had significantly lower serum PON1 and BChE activities, with considerable overlap between groups. Only BChE correlated with the UGASS severity score (r = -0.460, p = 0.005).",
+    "clinical_takeaway_ko": "급성 췌장염 개의 복부 초음파에서는 췌장뿐 아니라 stomach 등 위장관 벽 변화를 함께 기록하는 것이 좋다(이 연구에서 약 6할에서 이상). BChE는 보조 지표 후보이지만 개체 간 겹침이 커서 영상 소견을 대체할 수는 없다."
+  },
+  {
+    "pmid": "43070051",
+    "title": "Suspected Incidental Release of Cardiac Tamponade From Chest Compressions in a Dog.",
+    "journal": "Journal of Veterinary Emergency and Critical Care",
+    "year": "2026",
+    "authors": [
+      "Adriana Alfonso Castro",
+      "Riley Shugg"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43070051/",
+    "doi": "10.1111/vec.70182",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43070051-cardiac-tamponade-release-chest-compressions-dog",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "radiography",
+      "echocardiography"
+    ],
+    "system": [
+      "cardiovascular",
+      "thorax"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "dog",
+      "radiography",
+      "echocardiography",
+      "cardiovascular",
+      "thorax"
+    ],
+    "added_on": "2026-11-30",
+    "summary_ko": "호흡곤란으로 1차 병원을 찾은 개의 thoracic radiograph에서 globoid cardiac silhouette가 보였고 pleural effusion은 없었다. 2차 병원 도착 시 무반응·무맥 상태여서 CPR을 시행했고 ROSC를 얻었다. ROSC 후 radiograph에서는 cardiac silhouette가 더 정상에 가까워졌고 새로운 pleural effusion이 나타났다. Echocardiography에서 right auricular mass가 확인되었으며 개는 약 48시간 후 자택에서 사망했다. 저자들은 흉부압박 중 pericardial effusion에 의한 cardiac tamponade가 우연히 해소되었을 가능성을 제시했다.",
+    "summary_en": "A dog with dyspnea had a globoid cardiac silhouette without pleural effusion on radiographs, then arrived pulseless and received CPR with return of spontaneous circulation. Post-ROSC radiographs showed a more normal cardiac silhouette and new pleural effusion, and echocardiography revealed a right auricular mass. The dog died about 48 hours later. This is described as the first suspected case of tamponade released incidentally by chest compressions.",
+    "clinical_takeaway_ko": "Globoid cardiac silhouette가 보이는 호흡곤란 개에서는 pericardial effusion·tamponade를 의심하고 가능하면 POCUS/echocardiography로 right auricular mass를 포함해 확인하는 것이 좋다. CPR 후 silhouette 변화와 새 pleural effusion은 심낭 출혈이 흉강으로 새어 나온 결과일 수 있다는 점을 염두에 둘 수 있으나 이는 추정이다."
+  },
+  {
     "pmid": "43067099",
     "title": "Intra-arterial vinblastine is well tolerated for the treatment of urothelial cell carcinomas and prostatic carcinomas in dogs.",
     "journal": "American Journal of Veterinary Research",

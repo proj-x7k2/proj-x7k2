@@ -1,7 +1,7 @@
 ---
 title: "복부·소화기 영상"
 scope: "위장관, 간담도, 췌장, 비장, 복강"
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 # 복부·소화기 영상
 
@@ -24,6 +24,9 @@ Triple-phase CT와 liver biopsy를 받은 개 36마리에서 hematocrit 보정 C
 
 토끼에서는 barium sulphate contrast radiography로 isoflurane 마취(15·30·60분) 후 위장관 통과를 평가한 반복측정 실험에서 gastric transit과 hard feces 형성 시간에 차이가 없었고, small intestinal transit time은 조건 간 전반적 차이(p=0.015)가 있었으나 대조군 대비 pairwise 차이는 유의하지 않았다 ([[papers/2026-42963938-isoflurane-gi-transit-rabbits|Zarein 2026]]; 실험 연구, n=5 — 마취 측면은 [[topics/sedation-restraint-imaging]] 참고). 표본이 매우 작아 제한적 근거다.
 
+### 급성 췌장염 개의 위장관 초음파 소견
+급성 췌장염(AP) 개 57마리의 후향적 연구에서 35마리(61.4%)가 USGI 이상을 보였고 stomach이 가장 흔히 침범되었다 ([[papers/2026-43072603-pon1-bche-ultrasound-pancreatitis-dogs|Cordon 2026]]; 후향적 연구, n=57). USGI 이상이 있는 개는 혈청 PON1·BChE 활성이 낮았으나 개체 간 겹침이 컸고, 연구용 UGASS 점수와는 BChE만 중등도 음의 상관을 보였다(r=-0.460). UGASS가 이 연구에서 개발된 미검증 점수이고 대조군 정보가 없어 — 제한적 근거.
+
 ### 삼킴·식도 videofluoroscopy의 종간 차이
 임상 증상이 없는 건강한 고양이 13마리와 개 12마리의 표준화된 VFSS 비교에서, 고양이는 inter-swallow interval이 길고 pharyngeal transit time이 짧으며 primary peristalsis에 필요한 pharyngeal swallow 횟수가 많았고, esophageal volume accumulation과 distal esophageal transit 지연도 더 흔했다(P<.05) ([[papers/2026-42955828-videofluoroscopic-swallowing-dogs-cats|Grobman 2026]]; 전향적 연구, n=25). Physiologic reflux는 고양이 15.4%, 개 50%였고, 무증상 고양이 1마리에서 기침 없는 aspiration(P-A score 7)이 관찰되었다. 개 기준으로 고양이 VFSS를 판독하면 과대·과소 해석할 수 있다는 점을 시사하나, 건강한 동물 소규모 단일 연구라 질환 동물에서의 진단 기준으로는 제한적 근거다.
 
@@ -39,11 +42,13 @@ Triple-phase CT와 liver biopsy를 받은 개 36마리에서 hematocrit 보정 C
 - 장관 lymphoma의 MRI 감별 소견(hypointense 조영증강, 낮은 ADC)이 더 큰 코호트에서도 재현되는지 검증이 필요하다.
 - BIPS 통과시간의 enema 유무 차이가 통계적으로 유의하지 않았던 것이 표본 크기(n=6) 때문인지, 실제 효과가 없는 것인지는 더 큰 코호트에서 검증이 필요하다. 위장관 질환이 있는 환자에서도 동일한 패턴이 나타나는지도 알 수 없다.
 - 고양이 VFSS 정상 범위(특히 esophageal transit·volume accumulation)를 질환 동물과 구분하는 cut-off, 그리고 무증상 고양이에서 silent aspiration의 실제 빈도는 이 소규모 연구(n=25)로는 알 수 없다.
+- 급성 췌장염에서 위장관 초음파 이상(UGASS)이 예후나 입원 기간과 연관되는지, BChE가 영상 소견 없이도 위장관 침범을 시사하는 지표가 되는지는 알 수 없다.
 
 - CT/US fusion의 정합 정확도가 실제 간 병변(특히 호흡 움직임이 있는 비마취 상태, 다른 자세)에서 유지되는지, 생검·ablation 같은 실제 중재의 표적 적중률을 개선하는지는 건강한 Beagle 연구로 알 수 없다.
 - CT-ECV의 fibrosis 판별 threshold(29.56%)가 다른 scanner·조영 프로토콜·독립 코호트에서도 유지되는지, 낮은 민감도(63.6%)를 어떻게 개선할지는 알 수 없다. Fibrosis 단계별 구분 능력도 평가되지 않았다.
 
 ## 관련 논문
+- [[papers/2026-43072603-pon1-bche-ultrasound-pancreatitis-dogs]] — 급성 췌장염 개의 61.4%에서 위장관 초음파 이상, BChE만 UGASS와 중등도 음의 상관 (후향적 연구, n=57)
 - [[papers/2026-43065036-ct-us-fusion-hepatic-interventions-dogs]] — 건강한 개에서 간 CT/US fusion이 약 73초, 오차 2 mm 이하로 정합 (실험 연구, n=10)
 - [[papers/2026-43057461-ct-ecv-canine-hepatic-fibrosis]] — CT-ECV가 개 clinically significant hepatic fibrosis와 연관, 탐색적 threshold 특이도 100%·민감도 63.6% (후향적 연구, n=36)
 - [[papers/2026-42717636-intraoperative-cholangiography-cholecystectomy]] — IOC가 담도 잔류 debris·폐쇄를 상당 빈도로 추가 검출 (후향적 연구, n=73)

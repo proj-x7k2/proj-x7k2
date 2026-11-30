@@ -1,7 +1,7 @@
 ---
 title: "뇌·두개내 영상"
 scope: "뇌, 뇌신경, 두개내 병변"
-updated: 2026-11-16
+updated: 2026-11-30
 ---
 # 뇌·두개내 영상
 
@@ -52,6 +52,9 @@ Meningioma 개 6마리에서 수술 6~24시간 전 ICG(중앙값 4.5 mg/kg)를 �
 ### Spontaneous intra-parenchymal hemorrhagic stroke(sIHS)의 MRI 소견과 예후
 2010-2024년 sIHS 개 25마리의 후향적 연구에서 환자는 고령의 소·중형견이 많았고 prosencephalic 증상(19/25) 또는 new-onset seizure(13/25)로 내원했으며, MRI상 prosencephalon의 단일하고 경계가 분명한 hemorrhage가 흔했다 ([[papers/2026-43013978-spontaneous-intracranial-hemorrhagic-stroke-dogs|Thibodeaux 2026]]; 후향적 연구, n=25). 6세 이상에서 brain MRI를 받은 개 427마리 중 6%(25마리)가 sIHS였고, 예후는 대체로 excellent이며 seizure 완전 관해가 흔했으나 병변 용적이 클수록 poor outcome과 연관되었다. Secondary IHS를 배제한 뒤의 소견이라는 전제가 필요하고, 앞서 보고된 ICVA의 "malignant" 아형(mass effect 동반 시 조기 사망)이나 ITP 동반 subdural hemorrhage 증례처럼 두개내 출혈·허혈의 예후가 병변 크기·원인에 따라 갈린다는 점과 같은 방향이다 — 단일기관 후향적 연구(n=25)로 제한적 근거.
 
+### Paroxysmal dyskinesia(PD)에서 MRI의 역할
+발작 간기 신경학적 검사가 정상이고 대사·독성 원인이 배제된 PD 개 104마리의 후향적 연구에서 MRI 이상은 35마리(33.7%)에 있었으나 34/35(97.2%)가 incidental finding이었고, structurally significant 소견은 1마리(1.0%, cerebellum·falx cerebri·left occipital cortex 인접 국소 meningeal thickening과 abnormal enhancement)뿐이었다 ([[papers/2026-43105759-mri-paroxysmal-dyskinesia-dogs|Townsend 2026]]; 후향적 연구, n=104). 저자들은 이 집단에서 advanced imaging을 선택적으로 시행하는 접근을 지지했다. MRI를 시행한 개만 포함되어 선택 편향 가능성이 있고 추적 결과가 초록에 없어 — 단일 연구에 근거한 제한적 근거. 앞의 항목들(sIHS, ICVA 등)이 MRI 소견이 예후를 가르는 질환이라면, PD는 정상 신경학적 검사에서 MRI의 진단 수율이 낮다는 점에서 대조된다.
+
 ## 상충되는 근거
 (아직 없음)
 
@@ -73,6 +76,7 @@ Meningioma 개 6마리에서 수술 6~24시간 전 ICG(중앙값 4.5 mg/kg)를 �
 - ICG fluorescence-guided surgery가 meningioma 절제 정도·재발·생존을 non-FGS 수술 대비 개선하는지, 술후 MRI의 reactive rim과 잔존 종양을 구분하는 기준은 6예 증례군으로는 알 수 없다.
 
 - sIHS에서 MRI 병변 용적의 구체적 cut-off와 소견(시퀀스별 신호, 원인 감별)이 예후를 예측하는지, 재출혈 위험은 25마리 후향적 연구로는 알 수 없다.
+- PD 개에서 MRI를 생략했을 때 놓칠 수 있는 구조적 병변의 빈도, 그리고 MRI가 필요한 환자를 가려낼 위험인자(연령, 발작 양상 등)는 MRI를 시행한 104마리 후향적 연구로는 알 수 없다.
 
 ## 관련 논문
 - [[papers/2026-42786736-meningioma-pseudocyst-cats]] — 고양이 meningioma 4예에서 pseudocystic fluid accumulation 동반, microcystic형 1예 최초 보고 (증례군, n=4)
@@ -91,3 +95,4 @@ Meningioma 개 6마리에서 수술 6~24시간 전 ICG(중앙값 4.5 mg/kg)를 �
 - [[papers/2026-42952495-subdural-hemorrhage-immune-thrombocytopenia-dog]] — Primary ITP 개에서 MRI(T2*-GRE 포함)로 late subacute subdural hemorrhage 진단, 급성 악화로 사망 (증례보고, n=1)
 - [[papers/2026-42968180-indocyanine-green-fluorescence-canine-meningioma]] — 개 meningioma 6예에서 ICG fluorescence와 술후 즉시 MRI가 100% 일치(얇은 rim 제외), 부작용 없음 (증례군, n=6)
 - [[papers/2026-43013978-spontaneous-intracranial-hemorrhagic-stroke-dogs]] — 고령견 sIHS 25예, MRI상 단일 prosencephalic hemorrhage가 흔하고 예후 양호, 병변 용적이 클수록 불량 (후향적 연구, n=25)
+- [[papers/2026-43105759-mri-paroxysmal-dyskinesia-dogs]] — 신경학적 검사 정상 PD 개 104마리 중 structurally significant MRI 이상은 1.0%, 대부분 incidental (후향적 연구, n=104)

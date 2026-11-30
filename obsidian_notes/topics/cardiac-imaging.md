@@ -1,7 +1,7 @@
 ---
 title: "심장·대혈관 영상"
 scope: "심초음파, 심장 CT, 대혈관"
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 # 심장·대혈관 영상
 
@@ -84,7 +84,27 @@ Pulmonary hypertension 관련 right-sided CHF 개 61마리(ascites 단독 40, pl
 ### Beating-heart 하 pulmonary arteriotomy를 통한 heartworm 외과적 제거
 Caval syndrome가 없고 한 pulmonary arterial branch에 adult heartworm이 5마리 이상 보인 개 3마리에서 CPB 하에 cardioplegic arrest 없이 pulmonary artery를 열어 heartworm을 제거했고, 모두 생존·퇴원했다 ([[papers/2026-43059157-beating-heart-heartworm-extraction-cpb|Vurucu 2026]]; 증례군, n=3). 6~22개월 추적에서 echocardiography상 잔존 worm이 없었고 방사선 이상과 pulmonary arterial dilation이 호전되었으며 RPAD index가 27.7/28.0/22.5%에서 38.8/35.6/35.4%로 증가했다. 위의 echocardiography 연구(8마리에서 제거 후 right atrial size 감소)와 함께 제거 후 영상 반응 추적 지표로 RPAD가 쓰였다는 점은 참고할 만하나 3마리 증례군이라 — 제한적 근거.
 
+### Common carotid artery VTI와 aortic VTI의 상관·일치도
+무진정 개 51마리의 전향적 pilot study에서 CCA-VTI는 94.1%(48마리)에서 기술적으로 적절히 측정되었고 Ao-VTI와 양의 상관을 보였으나(r=0.7021; R²=0.4929), 개체별 변동 때문에 서로 대체할 수 없다고 평가되었다 ([[papers/2026-43094008-carotid-aortic-vti-unsedated-dogs|Choo 2026]]; 전향적 연구, n=51). Preload 조작이나 독립적 혈류 기준과의 비교가 없어 systemic flow 추정·fluid responsiveness 평가에는 추가 검증이 필요하다 — 단일 검사자 pilot study로 제한적 근거.
+
+### 심낭삼출 의심 환자의 CPR 후 silhouette 변화
+호흡곤란으로 내원해 radiograph에서 globoid cardiac silhouette를 보이던 개 1마리가 CPR 중 ROSC를 얻은 뒤 silhouette가 더 정상에 가까워지고 새 pleural effusion이 나타났으며, echocardiography에서 right auricular mass가 확인되었다 ([[papers/2026-43070051-cardiac-tamponade-release-chest-compressions-dog|Alfonso Castro 2026]]; 증례보고, n=1). 저자들은 흉부압박으로 cardiac tamponade가 우연히 해소되었을 가능성을 제시했으나 CPR 전 pericardial effusion이 영상으로 확인되지는 않았고 기전은 추정이다 — 단일 증례에 근거한 제한적 근거. (위의 cholesterol pericarditis 증례처럼 원인 감별에는 echocardiography가 핵심이다.)
+
+### 자동 VHS·CTR 측정 (AI 모델)
+Multi-view 딥러닝으로 lateral radiograph의 VHS와 VD/DV radiograph의 CTR을 자동 측정한 모델이 독립 test set에서 수동 측정과 VHS Pearson 0.8767·ICC 0.8744, CTR 0.8557·ICC 0.7928의 일치도를 보였다 ([[papers/2026-43087581-deep-learning-vhs-ctr-canine-radiographs|Qin 2026]]; 모델 개발 연구, n=초록에 없음 — 모델 측면은 [[topics/ai-imaging]] 참고). 외부 검증과 견종·질환별 성능이 초록에 없어 — 제한적 근거. 흉부 방사선의 심장 크기 지표를 쓰는 MMVD 형태·VRHi 연구와 같은 흐름에서 측정 표준화 수단으로 볼 수 있다.
+
+### Tricuspid valve dysplasia(TVD)에서 pimobendan 투여 후 우심 remodeling
+TVD와 severe TR이 있는 개 10마리에서 pimobendan 투여 전과 중앙값 3개월 후 echocardiography를 비교한 후향적 탐색 연구에서 normalized RV diameter(1.40→1.27, p=0.027)와 tricuspid valve annulus 크기(11.77→10.58, p=0.01)가 감소했으나 RA area·diameter, RV area, TAPSE, peak TR velocity, RV fractional area change는 변하지 않았고, 추적 중 right-sided CHF로 진행한 개는 없었다 ([[papers/2026-43080578-pimobendan-tricuspid-valve-dysplasia|Abbott-Johnson 2026]]; 후향적 연구, n=10). 대조군이 없고 투여 기간이 3-41개월로 다양해 자연 경과와 약물 효과를 구분할 수 없는 — 제한적 근거.
+
+### 복합 체강삼출과 tamponade로 발현한 multicentric lymphoma
+8세 mixed-breed 개에서 radiography·abdominal ultrasonography·echocardiography로 marked cardiomegaly, hepatomegaly, splenic mass, 흉강·심낭 삼출이 확인되었고, pericardiocentesis 후 심낭액 cytology로 malignant lymphoid proliferation(multicentric lymphoma에 합당)이 확인되었다 ([[papers/2026-43080212-pericardial-effusion-tamponade-multicentric-lymphoma|Pereira 2026]]; 증례보고, n=1). 일시적 안정화 후 빠르게 재발해 사망했다 — 단일 증례에 근거한 제한적 근거로, echocardiography의 구체적 소견은 초록에 제시되지 않았다. 원인불명 pericardial effusion에서 영상과 fluid 분석으로 원인을 가린 위의 cholesterol pericarditis 증례와 같이, 삼출의 원인 감별에 multimodal 영상과 cytology가 함께 쓰인 사례다.
+
 ## 남은 질문
+- TVD에서 pimobendan이 RV·TVA 축소를 넘어 right-sided CHF 발생·생존을 늦추는지는 대조군 없는 10마리 후향적 연구로는 알 수 없다.
+- 체강삼출이 동반된 multicentric lymphoma에서 echocardiography상 심낭 내 종괴·침윤 소견의 빈도와 영상 소견이 예후에 미치는 영향은 증례 1예로 알 수 없다.
+- CCA-VTI가 preload 변화 상황이나 심질환 개체에서도 Ao-VTI와 비슷하게 변하는지, 독립적 혈류 기준 대비 정확도는 알 수 없다.
+- 심낭삼출·cardiac tamponade 환자에서 CPR 전후 radiograph 변화가 출혈의 흉강 내 유출을 반영하는지는 증례 1예로 알 수 없다.
+- 자동 VHS·CTR 모델이 외부 병원 영상·다양한 견종·심장병 환자에서도 수동 측정 수준의 일치도를 유지하는지는 알 수 없다.
 - CKCS MMVD에서 aldosterone과 echocardiographic remodeling의 관계는 B2·C군 표본이 작아(7·8마리) 알 수 없고, 더 큰 코호트에서의 검증이 필요하다.
 - PH 관련 RCHF에서 pericardial effusion 동반이 독립적 예후 인자인지는 5마리 근거로는 알 수 없다.
 - Heartworm 외과적 제거(CPB, beating-heart)와 기존 경피적 제거·약물 치료의 장기 성적 비교는 증례 3예로 알 수 없다.
@@ -117,6 +137,11 @@ Caval syndrome가 없고 한 pulmonary arterial branch에 adult heartworm이 5�
 - C-Echo로 얻은 LVWT가 S-Echo보다 작게 측정되는 경향이 있어 HCM 진단 cut-off를 그대로 쓸 수 있는지, C-Echo 전용 기준값이 필요한지, C-Echo가 HCM 분류를 실제로 바꾸는지는 알 수 없다. 조영제 안전성도 초록에 제시되지 않았다.
 
 ## 관련 논문
+- [[papers/2026-43080578-pimobendan-tricuspid-valve-dysplasia]] — TVD 개에서 pimobendan 투여 후 normalized RV diameter·tricuspid annulus 감소, 다른 우심 지표는 불변 (후향적 연구, n=10)
+- [[papers/2026-43080212-pericardial-effusion-tamponade-multicentric-lymphoma]] — 흉강·심낭 삼출과 tamponade로 발현한 multicentric lymphoma, pericardiocentesis cytology로 진단 (증례보고, n=1)
+- [[papers/2026-43094008-carotid-aortic-vti-unsedated-dogs]] — 무진정 개에서 CCA-VTI가 Ao-VTI와 상관(r=0.70)하나 개체 변동으로 대체 불가 (전향적 연구, n=51)
+- [[papers/2026-43070051-cardiac-tamponade-release-chest-compressions-dog]] — CPR 후 globoid silhouette가 정상에 가까워지고 right auricular mass 확인, tamponade 해소 의심 (증례보고, n=1)
+- [[papers/2026-43087581-deep-learning-vhs-ctr-canine-radiographs]] — 딥러닝 자동 VHS(ICC 0.874)·CTR(ICC 0.793) 측정 (모델 개발 연구)
 - [[papers/2026-42803120-left-ventricular-bands-cats]] — 고양이 200마리 중 99.5%에서 LVB 확인, HCM 표현형과 무관 (전향적 연구, n=200)
 - [[papers/2026-42735743-echocardiography-reference-intervals-growing-dogs]] — 소형 성장기 강아지 전용 심초음파 allometric 참고치 제시 (전향적 연구, n=13)
 - [[papers/2026-42722611-mitral-aortic-vti-ratio-mmvd]] — mitral-to-aortic VTI ratio가 MMVD 중증도·RF≥50% 식별에서 높은 정확도 (후향적 연구, n=188)

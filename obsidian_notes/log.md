@@ -1,5 +1,33 @@
 # 변경 기록
 
+## 2026-11-30 수집 (3차)
+- `data/raw_papers.json` 9편: 5편 처리, 4편 건너뜀. `raw/pdf/`가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
+- 건너뜀 (`data/skipped.json`에 기록, 모두 영상이 부수적이라 애매하여 제외): `43104920`(MVP+LAA excision 증례군, ECG·수술 결과 중심), `43087563`(마취 중 PSV vs PCV 생리 비교, CT는 보조 지표), `43094654`(UBE 내시경 수술 술기), `43093972`(toceranib 부작용 증례).
+- 신규 논문 페이지 5편 생성 및 주제 통합:
+  - `43105759`(PD 개 MRI, 후향적 n=104) → `neuro-imaging` (소제목 신설).
+  - `43101046`(토끼 thoracolumbar 척추 종양 CT, 증례보고 n=1) → `spinal-imaging` (소제목 신설).
+  - `43104872`(iliopsoas 초음파 프로토콜·photobiomodulation, 전향적 n=17) → `musculoskeletal-imaging` (소제목 신설).
+  - `43080578`(TVD pimobendan 우심 remodeling, 후향적 n=10), `43080212`(multicentric lymphoma tamponade, 증례보고 n=1) → `cardiac-imaging` (소제목 각 신설).
+- 갱신된 주제: `neuro-imaging` 16→17, `spinal-imaging` 10→11, `musculoskeletal-imaging` 20→21, `cardiac-imaging` 31→33. 신설 주제 없음.
+- 참고: PubMed 원자료의 DOI가 논문과 맞지 않아 처리한 5편 모두 `doi`를 `""`로 두었음(원자료는 수정하지 않음).
+
+## 2026-11-30 수집 (2차)
+- `data/raw_papers.json` 10편: 6편 처리, 4편 건너뜀. `raw/pdf/`에 PDF가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
+- 건너뜀 (`data/skipped.json`에 기록, 모두 영상이 부수적이거나 애매): `43084916`(IID bolt intramedullary nail 수술 성적), `43073020`(transtemporal 수술 접근 증례), `43070025`(총상 registry), `43088234`(SRS 치료 실행가능성).
+- 신규 논문 페이지 6편 생성 및 주제 통합:
+  - `43086096`(CBCT 종설) → `imaging-technique-safety`; `43081715`(leflunomide DILD 증례, n=1) → `thoracic-imaging`; `43072603`(급성 췌장염 위장관 초음파, 후향적 n=57) → `abdominal-imaging`.
+  - `43070051`(CPR 후 tamponade 해소 의심, n=1), `43094008`(CCA-VTI vs Ao-VTI, 전향적 n=51) → `cardiac-imaging`; `43087581`(딥러닝 VHS·CTR 자동 측정) → `ai-imaging`, `cardiac-imaging`.
+- 갱신된 주제: `imaging-technique-safety` 7→8, `thoracic-imaging` 7→8, `abdominal-imaging` 11→12, `cardiac-imaging` 28→31, `ai-imaging` 8→9. 신설 주제 없음.
+- 참고: PubMed 원자료 DOI가 논문과 맞지 않는 `43094008`, `43087581`은 `doi`를 `""`로 두었음(원자료는 수정하지 않음).
+
+## 2026-11-30 수집
+- `data/raw_papers.json` 10편: 4편 처리, 6편 건너뜀. `raw/pdf/`가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
+- 건너뜀 (`data/skipped.json`에 기록): `43099868`(FISS 안구 전이 증례, 영상 부수적), `43094107`(코끼리 두개 해부, 대상 종 아님), `43073654`(안과 OCT·FA, 범위 밖), `43099914`(feline sacroiliac guide, CT는 계측 도구), `43099831`(companion pig elbow, 대상 종 아님), `43098316`(소변 miRNA, Doppler 부수적). 대부분 애매하여 제외.
+- 신규 논문 페이지 4편 생성 및 주제 통합:
+  - `43107667`(TPLO 후 파행 초음파, 증례군 n=30), `43101797`(Maltese erosive polyarthritis, 증례군 n=4), `43101536`(Brucella septic hip arthritis, 증례보고 n=1) → `musculoskeletal-imaging` (소제목 2개 신설).
+  - `43106145`(고양이 pyothorax CT vs 수술 소견, 후향적 n=37) → `thoracic-imaging` (소제목 신설).
+- 갱신된 주제: `musculoskeletal-imaging` 17→20, `thoracic-imaging` 6→7. 신설 주제 없음.
+
 ## 2026-11-23 수집 (3차)
 - `data/raw_papers.json` 1편: 1편 처리, 0편 건너뜀. `raw/pdf/`에 PDF가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
 - 신규 논문 페이지: `43036475`(고양이 primary renal tumor ultrasound-guided microwave ablation, 증례보고 n=1) → `urogenital-imaging`, `vascular-imaging` (각 소제목 신설).

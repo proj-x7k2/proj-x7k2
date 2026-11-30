@@ -1,7 +1,7 @@
 ---
 title: "촬영 기법·안전"
 scope: "프로토콜, 조영제, 방사선 선량, 영상 품질"
-updated: 2026-10-19
+updated: 2026-11-30
 ---
 # 촬영 기법·안전
 
@@ -27,7 +27,11 @@ CTA(CT angiography)의 bolus tracking은 학습 곡선이 가파르고 시간 �
 ### Extended reality(XR)를 이용한 image-guided surgery
 CT, MRI, ultrasonography, fluoroscopy를 수술 계획·navigation에 결합하는 XR(augmented·virtual·mixed reality)에 대한 narrative review에서, XR 연구는 교육·해부 학습에 집중되어 있고 실제 임상 수술에 대한 직접 평가는 드물며, peer-reviewed 근거는 개에 국한되고 고양이 연구는 확인되지 않았다 ([[papers/2026-42883089-extended-reality-image-guided-small-animal-surgery|Caivano 2026]]; 종설, n=해당 없음, 초록 기반). 정형·종양·신경·심혈관·최소침습 시술에서 적용 가능성이 기술되었으나 임상 효과와 비용 효과는 입증되지 않았다 — 제한적 근거.
 
+### Cone beam CT(CBCT)의 적용과 한계
+CBCT에 대한 종설에서, CBCT는 소동물·말·토끼 같은 special species의 dentistry에서 intraoral radiography를 보완하거나 때로는 대체할 수 있고, 작은 field of view에서 mineralized structure의 spatial resolution이 conventional multidetector CT보다 우수하다고 정리했다. 반면 motion artifact에 매우 취약하고 soft tissue 평가는 불량하다 ([[papers/2026-43086096-cbct-veterinary-comparison-applications|Tolliver 2026]]; 종설, 초록 기반). 정량 성능 자료는 초록에 없어 — 제한적 근거. 움직임 통제 방법은 [[topics/sedation-restraint-imaging]]의 토끼 CT 보정 근거와 함께 볼 수 있다.
+
 ## 남은 질문
+- CBCT가 intraoral radiography·multidetector CT 대비 치과·턱 병변 진단 정확도를 실제로 얼마나 개선하는지, 소동물에서 motion artifact를 줄이는 진정·보정 조건은 초록만으로는 알 수 없다.
 - XR 기반 수술 계획·navigation이 수술 결과를 실제로 개선하는지, 고양이에서도 적용 가능한지는 전향적 임상 연구가 없어 알 수 없다.
 - 조영 CT 중 관찰된 순차적 CT 소견(esophageal wall edema, 장점막 과다조영증강, renal excretory phase 소실 등)이 실제로 조영제 과민반응을 예측하는 민감도·특이도는 단일 증례로는 알 수 없다.
 - DV+LAT 기반 SSDE 추정법이 흉부 CT, 다중기 조영 프로토콜, 다른 제조사 스캐너에도 동일하게 성립하는지 확인이 필요하다.
@@ -38,6 +42,7 @@ CT, MRI, ultrasonography, fluoroscopy를 수술 계획·navigation에 결합하�
 - Modified Calgary PLUS 기법의 효용이 양압 환기 사체가 아닌 자연호흡 임상 환자에서도 동일하게 재현되는지는 아직 확인되지 않았다.
 
 ## 관련 논문
+- [[papers/2026-43086096-cbct-veterinary-comparison-applications]] — CBCT는 치과 mineralized structure 해상도가 우수하나 motion artifact에 취약하고 soft tissue 평가는 불량 (종설)
 - [[papers/2026-42738496-ct-contrast-hypersensitivity-dog]] — 조영 CT 후 순차적 지연영상에서 중증 과민반응 진행 과정 서술 (증례보고, n=1)
 - [[papers/2026-42522404-ssde-canine-abdominal-ct]] — 단일 CT 영상의 DV+LAT 치수만으로 개 abdominal CT의 SSDE를 실용적이고 정확하게 추정 (후향적 연구, n=30)
 - [[papers/2026-42761083-recumbency-tube-current-canine-elbow-ct]] — lateral recumbency가 elbow CT 영상 품질에서 dorsal recumbency·tube current 증가보다 우수 (실험 연구, n=20/40 elbow)
