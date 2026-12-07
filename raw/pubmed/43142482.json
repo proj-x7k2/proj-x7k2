@@ -1,0 +1,34 @@
+{
+  "pmid": "43142482",
+  "title": "Evaluation of testicular fine-needle aspiration cytology in domestic and wild animals: a review.",
+  "journal": "Veterinary research communications",
+  "year": "2026",
+  "authors": [
+    "Durgesh Murhari Golher",
+    "Vilas B Dongre"
+  ],
+  "doi": "10.1016/j.smallrumres.2014.05.005",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43142482/",
+  "abstract": "Male fertility is a primary determinant of reproductive sustainability, herd economics and genetic preservation across animal species. Conventional breeding soundness evaluations encompassing scrotal biometry, endocrinological profiles, trans-scrotal ultrasonography and routine spermiograms frequently fail to identify specific cellular lesions responsible for testicular degeneration, spermatogenic arrestor non-obstructive azoospermia. Testicular fine-needle aspiration cytology (TFNAC) has emerged as a valuable, minimally invasive diagnostic adjunct capable of providing direct morphological access to the seminiferous epithelium. This review compiles and critically evaluates current clinical evidence regarding procedural protocols, diagnostic utility, cytometric reference indices (SEI, SPI) and the biosafety profile of TFNAC across domestic livestock, companion animals and wildlife species, while highlighting the relative levels of evidence and procedural distinctions from invasive biopsy techniques. Standard clinical sampling typically utilizes fine-gauge needles (20-24 G) under local or regional analgesia, with smears stained via May-Grünwald-Giemsa or rapid Romanowsky methods to quantify Sertoli cell and spermatic indices. Contemporary ultrasonography, microvascular blood flow assessments and histopathological investigations demonstrate that mechanical tissue disruption is localized to transient interstitial micro-hematomas that reabsorb spontaneously within 4-14 days without inducing chronic parenchymal fibrosis or disruption of the blood-testis barrier. Longitudinal assessments in multiple species confirm that properly executed fine-needle aspirations (typically 1-3 punctures per testis in ruminants and dogs and up to 8 punctures in cats) exert no adverse effects on scrotal thermoregulation, testicular volume, endocrine output, sperm kinematic parameters or downstream cryotolerance and field conception rates. Consequently, TFNAC constitutes a practical, field-adaptable diagnostic adjunct for the comprehensive investigation of sub-fertility and the clinical management of breeding males, although its routine diagnostic adoption varies depending on species-specific anatomical characteristics and the available clinical evidence.",
+  "publication_types": [
+    "Journal Article",
+    "Review"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Male",
+    "Testis",
+    "Biopsy, Fine-Needle",
+    "Animals, Domestic",
+    "Animals, Wild"
+  ],
+  "keywords": [
+    "Animal reproduction",
+    "Breeding soundness evaluation",
+    "Fine-needle aspiration",
+    "Male infertility",
+    "Spermatogenesis",
+    "Testicular cytology"
+  ],
+  "fetched_on": "2026-12-07"
+}

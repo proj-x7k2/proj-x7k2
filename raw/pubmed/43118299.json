@@ -1,0 +1,45 @@
+{
+  "pmid": "43118299",
+  "title": "A Bayesian survival analysis of variables causally associated with the outcome of medical or interventional management of pulmonic stenosis in UK French Bulldogs.",
+  "journal": "Journal of veterinary internal medicine",
+  "year": "2026",
+  "authors": [
+    "Mario Vastano",
+    "Alexander J German",
+    "Joanna Dukes-McEwan",
+    "Alexander Brown",
+    "Siddharth Sudunagunta",
+    "Christopher Linney"
+  ],
+  "doi": "10.1177/02537176251343289",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43118299/",
+  "abstract": "BACKGROUND: French bulldogs (FBDs) are disproportionately affected by congenital pulmonic stenosis (PS), yet breed-related prognostic factors remain poorly defined.\n\nHYPOTHESIS/OBJECTIVES: To identify variables causally associated with survival in FBDs with PS.\n\nANIMALS: One hundred thirteen client-owned FBDs diagnosed with PS.\n\nMETHODS: Electronic records were retrospectively reviewed. Clinical, echocardiographic, and treatment variables were analyzed using Bayesian multilevel time-to-event models, with variable selection guided by directed acyclic graph. Posterior probability distributions of hazard ratios (HR) were estimated by Hamiltonian Monte Carlo, with an informed prior probability distribution incorporated when prior knowledge was available.\n\nRESULTS: Of 113 dogs, 81 underwent intervention (59 balloon pulmonary valvuloplasty [BPV], 18 transpulmonary stent angioplasty, 4 both) and 99 received atenolol. Concurrent congenital disease (HR 3.14; 89% highest density interval 1.59, 4.99), clinical signs (HR 3.01; 1.10, 5.36) and right-sided congestive heart failure (HR 3.37; 0.83, 7.15) were associated with greater hazard of death. Higher normalized end-diastolic right ventricular free-wall diameter (RVFWd; HR 1.82; 1.32, 2.37) and right atrial diastolic diameter (RAD; HR 1.36; 0.98, 1.78), and were associated with greater hazard of death, whereas greater tricuspid annular plane systolic excursion was protective (HR 0.69; 0.43, 0.97). Intervention did not improve survival (HR 0.90; 0.37, 01.58), but high-pressure BPV (28 dogs) potentially conveyed a survival advantage (HR 0.43; 0.09, 0.89) over low-pressure BPV (35 dogs). Atenolol therapy, after intervention, was protective (HR 0.26; 0.08, 0.50).\n\nCONCLUSIONS AND CLINICAL IMPORTANCE: Survival in FBDs with PS is negatively associated with clinical status, RAD, and RVFWd, but positively associated with atenolol therapy.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Dogs",
+    "Dog Diseases",
+    "Pulmonary Valve Stenosis",
+    "Female",
+    "Retrospective Studies",
+    "Bayes Theorem",
+    "Male",
+    "Survival Analysis",
+    "Balloon Valvuloplasty",
+    "United Kingdom",
+    "Treatment Outcome",
+    "Echocardiography",
+    "Stents"
+  ],
+  "keywords": [
+    "balloon valvuloplasty",
+    "canine",
+    "causal analysis",
+    "congenital heart disease",
+    "pulmonary stenosis",
+    "transvalvular pulmonic stent angioplasty"
+  ],
+  "fetched_on": "2026-12-07"
+}

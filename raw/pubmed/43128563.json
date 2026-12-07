@@ -1,0 +1,37 @@
+{
+  "pmid": "43128563",
+  "title": "Clinical differentiation of histopathological subtypes of non-infectious meningoencephalitis in dogs.",
+  "journal": "Frontiers in veterinary science",
+  "year": "2026",
+  "authors": [
+    "Jasmin N Nessler",
+    "Karen M Vernau",
+    "Franziska Spohn",
+    "Julia D Kschonek",
+    "Christine M Toedebusch",
+    "Kerstin V Pückler",
+    "Ehren McLarty",
+    "William Vernau",
+    "Adrien M Dupanloup",
+    "Marguerite F Knipe",
+    "Kevin D Woolard",
+    "Andreas Beineke",
+    "Peter J Dickinson"
+  ],
+  "doi": "10.1111/j.1552-6569.2009.00449.x",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43128563/",
+  "abstract": "BACKGROUND: Non-infectious meningoencephalitis or meningoencephalomyelitis (NIME) comprises a heterogeneous group of inflammatory central nervous system (CNS) diseases in dogs. Its two most common histopathological subtypes, granulomatous meningoencephalitis (GME) and necrotizing encephalitis (NE), may differ clinically but are difficult to distinguish ante mortem. Identifying clinical markers of subtypes may improve case classification for studies.\n\nMETHODS: In this multicenter retrospective study, 196 dogs with histopathologically confirmed NIME, magnetic resonance imaging (MRI) of the CNS, and neurological examination were included. Signalment, history, clinical findings, MRI characteristics, and cerebrospinal fluid (CSF) parameters were analyzed for dogs with GME, NE, and other NIME.\n\nRESULTS: Of all dogs included, 37% of dogs had GME, 34% of dogs had NE, 29% of dogs had other NIME (25/57 nonspecific lymphoplasmacytic meningoencephalomyelitis, 8/57 sterile neutrophilic meningoencephalitis, 7/57 vasculitis-associated meningoencephalitis, 1/57 eosinophilic meningoencephalitis, 10/57 undetermined on histopathology, 6/57 other sterile meningoencephalitis). CSF leukocyte counts were higher in dogs with GME. A cut-off of 208 leukocytes/μl for detecting GME yields a sensitivity of 46.4% and a specificity of 78.5%. Several breeds were associated with NE. Discrimination of dogs with NE from dogs with GME or other NIME significantly improved (p = 0.024) by using a combination of body weight, clinical signs of forebrain disease and MRI findings (hypointense lesions on fluid-attenuated inversion recovery images and involvement of the cerebellum, brainstem and/or spinal cord; AUC 0.823; 95% CI 0.746-0.900) compared to using body weight alone (AUC 0.710; 95% CI 0.616-0.804). No dog in which CSF was analyzed had concurrently normal MRI and CSF findings. Predominant CSF cell type did not reliably correspond to the histopathological inflammatory subtype.\n\nCONCLUSION: NE appears mainly distinguishable from GME and other NIME by signalment, clinical signs, and MRI lesion characteristics. Although overlap remains, combinations of signalment, routine clinical, and MRI parameters may help estimate the underlying NIME subtype when histopathology is unavailable. As no NIME cases had both normal MRI and CSF findings, their concurrence should prompt reconsideration of the diagnosis.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "CSF",
+    "MRI",
+    "autoimmune meningoencephalitis",
+    "canine",
+    "histopathology",
+    "meningoencephalitis of unknown origin (MUO)"
+  ],
+  "fetched_on": "2026-12-07"
+}

@@ -1,0 +1,46 @@
+{
+  "pmid": "43118298",
+  "title": "Safety and efficacy of coadministration of omecamtiv mecarbil and pimobendan to healthy dogs.",
+  "journal": "Journal of veterinary internal medicine",
+  "year": "2026",
+  "authors": [
+    "P Brent Lawson",
+    "Victor N Rivas",
+    "Kentaro Kurogochi",
+    "Caitlin N Hardgrove",
+    "Sandra M Losa",
+    "Aida S Gonzalez",
+    "Meghan Leber",
+    "Sarah L Holdt",
+    "William D Tyrrell",
+    "Joshua A Stern"
+  ],
+  "doi": "10.1111/jvim.15331",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43118298/",
+  "abstract": "BACKGROUND: Inotropic support is a mainstay of congestive heart failure therapy and an area of novel drug discovery. Pimobendan and omecamtiv mecarbil (OM) support systolic function through 2 unique mechanisms, yet their possible additive action is unknown.\n\nHYPOTHESIS/OBJECTIVES: We hypothesize that combination therapy of OM and pimobendan will be safe and effective in increasing systolic function in dogs.\n\nANIMALS: Six healthy research colony adult beagle dogs.\n\nMATERIALS AND METHODS: A single-blinded, placebo-controlled, fixed-sequence, pharmacodynamic study was performed comparing 7 echocardiographic timepoints. Dogs received pimobendan (0.15 mg/kg IV) followed by a 30-day washout period and then OM [0.25 mg/kg IV bolus and 0.25 mg/kg/hr IV constant-rate infusion (CRI) ×15 minutes] followed by dual therapy (OM 0.25 mg/kg/hr IV CRI given concurrently with pimobendan at 0.15 mg/kg IV). The change from vehicle control for select echocardiographic values, electrocardiographic measurements, blood pressure, and safety assessments were compared between each treatment group.\n\nRESULTS: Dual therapy increased left ventricular ejection fraction by 14% when compared to pimobendan alone (95% CI, 1.2-25.9, P = .04), and 13% when compared to OM alone (95% CI, 1.2-23.7, P = .03). PQ interval decreased after dual therapy by 9.53 msec when compared to pimobendan alone (95% CI, -0.9 to -18.2, P = .04) and 15 msec when compared to OM alone (95% CI, -3.2 to -27.4, P = .02). No adverse events were noted with intravenous administration of pimobendan, OM, or dual therapy in this study.\n\nCONCLUSIONS AND CLINICAL IMPORTANCE: Dual therapy was well-tolerated and improved systolic function compared to pimobendan or OM alone.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Dogs",
+    "Pyridazines",
+    "Cardiotonic Agents",
+    "Female",
+    "Urea",
+    "Male",
+    "Drug Therapy, Combination",
+    "Single-Blind Method",
+    "Blood Pressure",
+    "Echocardiography"
+  ],
+  "keywords": [
+    "congestive heart failure",
+    "ejection fraction",
+    "myocardial dysfunction",
+    "myosin activator",
+    "pharmacodynamic",
+    "sarcomere"
+  ],
+  "fetched_on": "2026-12-07"
+}

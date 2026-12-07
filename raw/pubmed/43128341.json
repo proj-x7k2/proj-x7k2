@@ -1,0 +1,29 @@
+{
+  "pmid": "43128341",
+  "title": "Computed tomography findings in dogs with acute oropharyngeal stick injuries: 30 cases (2010-2020).",
+  "journal": "Frontiers in veterinary science",
+  "year": "2026",
+  "authors": [
+    "April W Y Cheung",
+    "Andrea Kilduff-Taylor",
+    "Elizabeth Baines",
+    "Stephen J Baines"
+  ],
+  "doi": "10.2460/javma.256.6.696",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43128341/",
+  "abstract": "INTRODUCTION: Oropharyngeal stick injuries (OSI) occur when dogs retrieve, carry, or chew wooden sticks, frequently leading to oropharyngeal, cervical, and less commonly thoracic and abdominal lesions. Accurately identifying diagnostic imaging features associated with acute stick injuries is crucial for guiding clinical treatment plans and improving patient outcomes. This study aimed to describe the computed tomography (CT) imaging features of acute OSIs in a cohort of dogs.\n\nMETHODS: A retrospective study including the medical records and CT studies of 30 dogs presenting with acute stick injuries of less than 7 days' duration. The CT imaging findings were documented descriptively, and the identification of stick foreign material was compared to subsequent intraoral exploration, endoscopic or surgical findings. Unclear CT findings were classified as CT-negative when calculating diagnostic performance.\n\nRESULTS: CT identified wooden foreign material in 9 of 30 dogs (30.0%). The most common associated secondary imaging features included lymph node enlargement (n = 27, 90.0%), cervical emphysema (n = 26, 86.7%), pneumomediastinum (n = 14, 46.7%), and contrast enhancement of the penetrating injury tract (n = 13, 43.3%). Three dogs (10.0%) with no distinct wooden foreign material fragments visible on CT displayed mineral-attenuating foci along the tract. Intraoral exploration, endoscopy or surgery subsequently confirmed these as retained wooden fragments. One further dog with a 15 mm length stick was CT-negative. These four dogs were classified as \"false negatives.\" Post-contrast images improved detection of stick material when compared to pre-contrast images only. Overall, CT sensitivity and specificity for detecting wooden foreign bodies in acute cases were 69.2% (95% CI 38.6-90.9%) and 100.0% (95% CI 80.5-100.0%), respectively; positive and negative predictive values were 100.0% and 81.0%. A positive Hounsfield unit (HU) attenuation value (>0 HU) along a suspected injury tract was associated with small stick fragments (< 20 mm) or mineral-attenuating foci (n = 12; Fisher's exact test, p = 0.015).\n\nCONCLUSION: CT had moderate sensitivity (69.2%) and high specificity (100.0%) for wooden foreign material in acute OSI, so a negative or unclear CT does not exclude retained wood. Acquiring pre- and post-contrast series and reviewing images with wide lung and standard bone windows may improve detection and provide anatomical mapping to aid endoscopic or surgical retrieval.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "CT",
+    "acute",
+    "computed tomography",
+    "dog",
+    "oropharyngeal",
+    "stick injuries",
+    "wood"
+  ],
+  "fetched_on": "2026-12-07"
+}

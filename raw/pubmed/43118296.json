@@ -1,0 +1,38 @@
+{
+  "pmid": "43118296",
+  "title": "Evaluation of venous blood electrolytes in cats before and after transsphenoidal hypophysectomy to treat hypersomatotropism and diabetes mellitus.",
+  "journal": "Journal of veterinary internal medicine",
+  "year": "2026",
+  "authors": [
+    "Mathis Drapeau",
+    "Christopher J Scudder",
+    "David Church",
+    "Joe Fenn"
+  ],
+  "doi": "10.1053/jfms.2001.0138",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43118296/",
+  "abstract": "BACKGROUND: Hypersomatotropism (HST) in cats can be treated with transsphenoidal hypophysectomy which causes transient or long-term diabetes insipidus (DI), increasing the risk of postoperative electrolyte derangements.\n\nHYPOTHESIS/OBJECTIVES: To describe plasma electrolyte concentrations in cats after hypophysectomy and investigate associations with clinical variables, mass size, or outcome.\n\nANIMALS: Ninety cats with HST and diabetes mellitus (DM) treated by transsphenoidal hypophysectomy (2012-2023).\n\nMETHODS: Retrospective cohort study. Preoperative descriptive variables, pituitary:brain (P:B) ratio on computed tomography and venous blood electrolyte concentrations (preoperatively and + 6, +12, +24, and +48 h postoperatively) were recorded. Short-term (postoperative death) and long-term outcome (persistent DI, desmopressin treatment duration, DM remission, DM recurrence, and survival time) were recorded. Statistical tests were performed to evaluate changes in postoperative blood variables and associations with clinical variables, mass size, or outcome.\n\nRESULTS: Postoperative venous blood sodium, calcium, chloride, and glucose values varied from preoperative values (P < .001). Hypernatremia (>153 mmol/L) developed postoperatively in 83% (n = 67/81) cats and ionized hypocalcemia (<1.26 mmol/L) in 77% (n = 39/51). No significant association was found between preoperative or 48-h postoperative blood sodium or ionized calcium concentrations and preoperative variables or P:B ratio. Persistent DI occurred in 84% (n = 52/62) cats with no association with 48-h postoperative blood variables. Diabetes mellitus remission occurred in 74% (n = 58/78) cats and neither postoperative hypernatremia nor hypocalcemia was associated with postoperative death or DM remission.\n\nCONCLUSIONS AND CLINICAL IMPORTANCE: Hypernatremia, hypocalcemia, and fluctuations in blood chloride develop frequently after hypophysectomy in cats with HST and DM. These were not associated with persistent DI, survival, or DM remission.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Cats",
+    "Cat Diseases",
+    "Hypophysectomy",
+    "Male",
+    "Retrospective Studies",
+    "Female",
+    "Electrolytes",
+    "Diabetes Mellitus",
+    "Postoperative Complications"
+  ],
+  "keywords": [
+    "acromegaly",
+    "endocrine",
+    "feline",
+    "growth hormone",
+    "surgery"
+  ],
+  "fetched_on": "2026-12-07"
+}

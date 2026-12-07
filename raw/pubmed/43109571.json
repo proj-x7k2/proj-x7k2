@@ -1,0 +1,40 @@
+{
+  "pmid": "43109571",
+  "title": "Radiation Therapy Planning and Delivery Following Permanent Tracheostomy in a Cat With Adenocarcinoma of the Laryngotracheal Junction.",
+  "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
+  "year": "2027",
+  "authors": [
+    "Akihiro Ohnishi",
+    "Shoma Mikawa",
+    "Shinya Mizutani",
+    "Yasuhiko Okamura",
+    "Taketoshi Asanuma"
+  ],
+  "doi": "10.1111/vru.70266",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43109571/",
+  "abstract": "Neoplastic lesions involving the laryngotracheal junction are rarely described in cats and present substantial therapeutic challenges due to the high risk of airway obstruction and anatomical constraints. Permanent tracheostomy may be required to maintain airway patency in severe cases, although this intervention does not address local disease progression and is associated with recognized long-term complications. Radiation therapy represents a potential modality for local tumor control; however, treatment planning in patients with surgically altered airway anatomy is technically complex and has been only rarely described in veterinary medicine. This report describes radiation therapy planning and clinical management in a cat with low-grade adenocarcinoma involving the laryngotracheal junction following permanent tracheostomy. Treatment planning was performed using non-contrast computed tomography (CT) under clinically constrained conditions, requiring anatomical target approximation based on prior contrast imaging. Hypofractionated intensity-modulated radiation therapy (IMRT) was delivered with attention to positional reproducibility, airway management, and dose distribution near the tracheostomy site. Dose-volume histogram (DVH) analysis confirmed appropriate target coverage and sparing of adjacent organs at risk. Sustained local control and prolonged clinical stability were observed. No major acute radiation-associated adverse effects occurred, and acceptable respiratory function was maintained for more than 1 year following treatment. No clinical evidence of local tumor progression was identified during the observation period. This case highlights practical considerations relevant to radiation therapy planning and delivery in cats with altered airway anatomy and suggests that hypofractionated IMRT is a feasible approach for achieving local tumor control in similar clinical scenarios.",
+  "publication_types": [
+    "Case Reports",
+    "Journal Article"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Cats",
+    "Cat Diseases",
+    "Tracheostomy",
+    "Adenocarcinoma",
+    "Tracheal Neoplasms",
+    "Laryngeal Neoplasms",
+    "Tomography, X-Ray Computed",
+    "Radiotherapy, Intensity-Modulated",
+    "Male"
+  ],
+  "keywords": [
+    "adenocarcinoma",
+    "cat",
+    "hypofractionated radiotherapy",
+    "laryngotracheal junction",
+    "permanent tracheostomy"
+  ],
+  "fetched_on": "2026-12-07"
+}
