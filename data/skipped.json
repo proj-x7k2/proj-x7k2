@@ -580,5 +580,47 @@
     "title": "Non-Generalized Paroxysmal Motor Events Associated with Toceranib Phosphate in a Dog.",
     "reason": "약물 부작용 증례, CT는 이상 없음으로 배제 목적의 부수적 검사(애매하여 제외)",
     "date": "2026-11-30"
+  },
+  {
+    "pmid": "43142482",
+    "title": "Evaluation of testicular fine-needle aspiration cytology in domestic and wild animals: a review.",
+    "reason": "가축·야생동물 번식 평가용 세포검사 종설, 영상 주제 아님(애매하여 제외)",
+    "date": "2026-12-07"
+  },
+  {
+    "pmid": "43110215",
+    "title": "Cerebral and systemic phaeohyphomycosis in a dog with presumed concurrent necrotizing meningoencephalitis.",
+    "reason": "부검·배양 기반 진단 증례, 영상 소견이 초록에 없음(애매하여 제외)",
+    "date": "2026-12-07"
+  },
+  {
+    "pmid": "43131663",
+    "title": "Canine hindlimb function and perfusion following femoral arterial ligation versus repair for transcatheter patent ductus arteriosus occlusion.",
+    "reason": "수술 술기(ligation vs repair)의 기능 비교, vascular ultrasound는 보조 평가 지표(애매하여 제외)",
+    "date": "2026-12-07"
+  },
+  {
+    "pmid": "43129281",
+    "title": "Modified ultrasound-guided transversus thoracic plane block: cadaveric study and preliminary clinical results in dogs undergoing median sternotomy for thoracic surgery.",
+    "reason": "마취·진통 기법 연구, CT는 사체 주입액 분포 확인용으로 부수적(애매하여 제외)",
+    "date": "2026-12-07"
+  },
+  {
+    "pmid": "43118298",
+    "title": "Safety and efficacy of coadministration of omecamtiv mecarbil and pimobendan to healthy dogs.",
+    "reason": "약리 연구, echocardiography는 약효 평가 지표로 부수적(애매하여 제외)",
+    "date": "2026-12-07"
+  },
+  {
+    "pmid": "43118296",
+    "title": "Evaluation of venous blood electrolytes in cats before and after transsphenoidal hypophysectomy to treat hypersomatotropism and diabetes mellitus.",
+    "reason": "수술 전후 전해질 연구, CT는 P:B ratio 기록 정도로 영상 주제 아님(애매하여 제외)",
+    "date": "2026-12-07"
+  },
+  {
+    "pmid": "43127455",
+    "title": "SD-OCT diagnosis of optic nerve head drusen and pseudopapilledema associated with advanced chorioretinopathy in a dog: case report.",
+    "reason": "안과 SD-OCT 중심 증례, 기존 안과 OCT 논문(43073654)과 같이 범위 밖으로 판단(애매하여 제외)",
+    "date": "2026-12-07"
   }
 ]

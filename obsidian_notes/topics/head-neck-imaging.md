@@ -1,7 +1,7 @@
 ---
 title: "두경부 영상"
 scope: "비강, 중이, 안와, 후두, 침샘, 치아·턱"
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 # 두경부 영상
 
@@ -25,7 +25,19 @@ Phacoemulsification을 받은 개 23 eyes(16마리)의 전향적 관찰 연구�
 ### Sinonasal aspergillosis의 두개내 합병(pneumocephalus)
 2주 전 CT에서 turbinate destruction과 frontal sinus mucosal thickening으로 sinonasal aspergillosis(SNA)가 의심되었던 16세 Border Collie에서, 신경 증상 발현 시 MRI로 intrameningeal pneumocephalus, meningitis, frontal sinusitis와 frontal bone focal lysis가 확인되었다 ([[papers/2026-42932827-sinonasal-aspergillosis-pneumocephalus-dog|Costes 2026]]; 증례보고, n=1 — 두개내 소견은 [[topics/neuro-imaging]]에도 해당). 전신 항진균제, endoscopic debridement, topical 항진균 치료 후 3주 추적 MRI에서 pneumocephalus가 완전히 소실되어 저자들은 이것이 reversible하며 항진균 치료를 배제할 사유가 아니라고 보았다 — 단일 증례에 근거한 제한적 근거.
 
+### Vital pulp therapy(VPT) 후 dental radiograph 추적
+Resin-modified calcium silicate(TheraCal LC)로 VPT를 받은 개 68마리의 107개 치아를 치료 시점과 마취 하 recheck(중앙값 248일)의 dental radiograph·임상 소견으로 평가한 후향적 연구에서 전체 성공률은 91.6%(98/107)였다 ([[papers/2026-43140425-vital-pulp-therapy-resin-calcium-silicate-dogs|Richman 2026]]; 후향적 연구, n=68두·107 teeth). Traumatic malocclusion 치아는 96%(96/100)가 성공했으나 fracture 치아는 28.6%(2/7)에 그쳤고, 치료 적응증과 pulp 노출 24시간 초과가 실패 odds 증가와 유의하게 연관되었다(p<0.05). Fracture군이 7개뿐이고 군 간 불균형이 커서 저자들도 해석이 제한적이라고 보았다 — 단일 재료 후향적 연구로 제한적 근거이며, 방사선 판독 기준은 초록에 제시되지 않았다. 앞의 근관 치료 항목이 ex vivo에서 CBCT artifact를 다뤘다면, 이 연구는 2D dental radiograph 기반 생체 추적이다.
+
+### 기도 해부가 바뀐 고양이의 radiation therapy 계획 CT
+Laryngotracheal junction의 low-grade adenocarcinoma로 permanent tracheostomy를 받은 고양이 1마리에서, 임상적 제약으로 non-contrast CT로 planning을 하고 이전 contrast 영상을 참고해 target을 근사한 뒤 hypofractionated IMRT를 시행했다 ([[papers/2027-43109571-rt-planning-tracheostomy-cat-laryngotracheal|Ohnishi 2027]]; 증례보고, n=1). DVH에서 target coverage와 organ-at-risk sparing이 적절했고, major acute 부작용 없이 1년 이상 local control과 허용 가능한 호흡 기능이 유지되었다 — 단일 증례에 근거한 제한적 근거이며, 근사한 target과 실제 종양 범위의 오차는 평가되지 않았다.
+
+### 급성 oropharyngeal stick injury의 CT
+발생 7일 미만의 acute oropharyngeal stick injury 개 30마리의 후향적 연구에서 CT는 wooden foreign material을 9/30마리(30.0%)에서만 직접 확인했고, 이후 intraoral exploration·endoscopy·수술 기준 민감도 69.2%(95% CI 38.6-90.9%), 특이도 100%(95% CI 80.5-100.0%), NPV 81.0%였다 ([[papers/2026-43128341-ct-oropharyngeal-stick-injuries-dogs|Cheung 2026]]; 후향적 연구, n=30). 이차 소견으로 lymph node enlargement(90.0%), cervical emphysema(86.7%), pneumomediastinum(46.7%), injury tract의 contrast enhancement(43.3%)가 흔했고, 목재 조각이 직접 보이지 않아도 tract를 따른 mineral-attenuating foci 3마리가 이후 retained wood로 확인되었다. Post-contrast 영상이 pre-contrast만보다 검출을 개선했고 저자들은 wide lung window와 standard bone window 판독을 권했다. 음성·불분명 CT가 retained wood를 배제하지 못한다는 점이 핵심이나, n=30 단일 후향적 연구이고 민감도 신뢰구간이 넓어 — 제한적 근거.
+
 ## 남은 질문
+- Stick injury에서 CT 음성·불분명 시 재촬영·내시경·탐색술 중 어떤 후속 전략이 retained wood를 가장 잘 찾는지, 작은 조각(<20 mm)의 검출 한계는 n=30 연구로 알 수 없다.
+- 기도 해부가 바뀐 고양이에서 non-contrast CT 기반 target 근사가 실제 종양 범위를 얼마나 반영하는지, 처방 선량·분할과 장기 local control은 증례 1예로 알 수 없다.
+- VPT의 fracture 치아(특히 pulp 노출 24시간 초과)에서 이 재료가 얼마나 효과적인지는 7개 치아로는 알 수 없고, 대조 재료(calcium hydroxide, MTA)와의 직접 비교도 없다.
 - SNA에서 frontal bone lysis·pneumocephalus가 있을 때 topical 항진균 치료의 안전성과 두개내 합병 위험 인자는 단일 증례(n=1)로는 알 수 없다.
 - UBM에서 보인 CTR 관련 ciliary body 변화가 더 긴 추적에서 녹내장 등 IOP 문제로 이어지는지는 알 수 없다.
 - 저자기장 kMRI의 화질 저하가 고자기장(1.5T 등) MRI에서도 동일하게 나타나는지는 확인되지 않았다.
@@ -35,9 +47,12 @@ Phacoemulsification을 받은 개 23 eyes(16마리)의 전향적 관찰 연구�
 - CEUS의 enhancement pattern·wash-in/wash-out 지표가 안와·안구내 종양과 염증, 양성과 악성을 감별하는 데 어느 정도의 민감도·특이도를 갖는지는 조직병리 기준의 전향적 연구가 필요하다.
 
 ## 관련 논문
+- [[papers/2026-43128341-ct-oropharyngeal-stick-injuries-dogs]] — 급성 stick injury 개에서 CT 민감도 69.2%·특이도 100%, 음성 CT가 retained wood를 배제하지 못함, post-contrast가 검출 개선 (후향적 연구, n=30)
 - [[papers/2026-42797990-feline-tmj-kinematic-mri]] — 고양이 TMJ static vs kinematic MRI 비교, dislocation 시 inclination angle 유의하게 변화 (실험 연구)
 - [[papers/2026-42807202-micro-ct-cbct-canine-endodontics]] — machine-driven Ni-Ti가 manual보다 균질한 obturation, CBCT radiolucent zone은 artifact로 확인 (실험 연구, n=30)
 - [[papers/2026-42853250-cbct-root-surface-area-brachycephalic]] — brachycephalic 개 CBCT로 상악 canine·PM4·M1 RSA 비율 정량, PM4+M1 결합 anchorage 지지 (후향적 연구, n=68)
 - [[papers/2026-42897728-ceus-orbital-intraocular-pathologies]] — 안와·안구내 종양성 병변과 retinal detachment에서 CEUS가 B-mode에 추가 정보 제공, 염증성 병변은 제한적 (후향적 연구, n=30)
 - [[papers/2026-42928047-ubm-capsular-tension-ring-dogs]] — CTR 삽입 후 UBM상 ciliary cleft 감소·ciliary body 압박, IOP 영향 없음 (전향적 연구, n=23 eyes)
 - [[papers/2026-42932827-sinonasal-aspergillosis-pneumocephalus-dog]] — SNA 합병 intrameningeal pneumocephalus가 endoscopic debridement·항진균 치료 후 MRI상 완전 소실 (증례보고, n=1)
+- [[papers/2026-43140425-vital-pulp-therapy-resin-calcium-silicate-dogs]] — TheraCal LC VPT 성공률 91.6%, malocclusion 96% vs fracture 28.6%, pulp 노출 24시간 초과는 실패와 연관 (후향적 연구, n=68두·107 teeth)
+- [[papers/2027-43109571-rt-planning-tracheostomy-cat-laryngotracheal]] — permanent tracheostomy 고양이의 laryngotracheal adenocarcinoma에 non-contrast CT 계획 hypofractionated IMRT, 1년 이상 local control (증례보고, n=1)

@@ -1,7 +1,7 @@
 ---
 title: "뇌·두개내 영상"
 scope: "뇌, 뇌신경, 두개내 병변"
-updated: 2026-11-30
+updated: 2026-12-07
 ---
 # 뇌·두개내 영상
 
@@ -55,10 +55,14 @@ Meningioma 개 6마리에서 수술 6~24시간 전 ICG(중앙값 4.5 mg/kg)를 �
 ### Paroxysmal dyskinesia(PD)에서 MRI의 역할
 발작 간기 신경학적 검사가 정상이고 대사·독성 원인이 배제된 PD 개 104마리의 후향적 연구에서 MRI 이상은 35마리(33.7%)에 있었으나 34/35(97.2%)가 incidental finding이었고, structurally significant 소견은 1마리(1.0%, cerebellum·falx cerebri·left occipital cortex 인접 국소 meningeal thickening과 abnormal enhancement)뿐이었다 ([[papers/2026-43105759-mri-paroxysmal-dyskinesia-dogs|Townsend 2026]]; 후향적 연구, n=104). 저자들은 이 집단에서 advanced imaging을 선택적으로 시행하는 접근을 지지했다. MRI를 시행한 개만 포함되어 선택 편향 가능성이 있고 추적 결과가 초록에 없어 — 단일 연구에 근거한 제한적 근거. 앞의 항목들(sIHS, ICVA 등)이 MRI 소견이 예후를 가르는 질환이라면, PD는 정상 신경학적 검사에서 MRI의 진단 수율이 낮다는 점에서 대조된다.
 
+### Non-infectious meningoencephalitis(NIME) 아형 감별
+조직병리로 확진된 NIME 개 196마리(GME 37%, necrotizing encephalitis(NE) 34%, 기타 29%)의 다기관 후향적 연구에서 CSF leukocyte count는 GME에서 높았으나 208/μl cut-off의 GME 검출은 민감도 46.4%·특이도 78.5%에 그쳤고 우세 세포종은 아형과 일치하지 않았다 ([[papers/2026-43128563-nime-subtypes-clinical-differentiation-dogs|Nessler 2026]]; 후향적 연구, n=196). NE 감별은 체중에 forebrain 증상과 MRI 소견(FLAIR hypointense lesion, cerebellum·brainstem·spinal cord 침범)을 더하면 AUC 0.710에서 0.823으로 유의하게 향상되었다(p=0.024). CSF를 분석한 개 중 MRI와 CSF가 모두 정상인 경우는 없어, 두 검사가 동시에 정상이면 NIME 진단을 재고하라는 것이 저자들의 결론이다 — 조직병리 확진례만 포함한 단일 후향적 연구로 외부 검증이 없어 제한적 근거. MRI 소견이 구조적 병변 확인에 기여하는 PD(위 항목)와 달리, NIME에서는 MRI가 아형 추정의 한 요소로 쓰인다.
+
 ## 상충되는 근거
 (아직 없음)
 
 ## 남은 질문
+- NIME 아형(GME vs NE) 추정 모델(체중·forebrain 증상·MRI, AUC 0.823)이 외부 코호트와 조직병리 확진이 없는 임상 환자에서도 유지되는지, FLAIR hypointense lesion 등 개별 MRI 소견의 관찰자 간 일치도는 알 수 없다.
 - 0.05T 저자장 MRI의 hydrocephalus 외 뇌 병변(종양, 염증, 외상 등) 검출 성능은 아직 평가되지 않았고, 생체 내(in vivo) 연구가 필요하다.
 - ICVA에서 ASL perfusion을 이용해 실제로 치료 가능한 penumbra를 임상적으로 구별해 낼 수 있는지는 표본이 작아 결론 내리기 어렵다.
 - Canine glioma radiomics가 실제 임상 진단·예후 예측에 사용될 수 있는 정량 기준(cut-off)은 아직 제시되지 않았다.
@@ -79,6 +83,7 @@ Meningioma 개 6마리에서 수술 6~24시간 전 ICG(중앙값 4.5 mg/kg)를 �
 - PD 개에서 MRI를 생략했을 때 놓칠 수 있는 구조적 병변의 빈도, 그리고 MRI가 필요한 환자를 가려낼 위험인자(연령, 발작 양상 등)는 MRI를 시행한 104마리 후향적 연구로는 알 수 없다.
 
 ## 관련 논문
+- [[papers/2026-43128563-nime-subtypes-clinical-differentiation-dogs]] — NIME 196예에서 체중·forebrain 증상·MRI 조합이 NE 감별 향상(AUC 0.823), CSF 세포 수는 아형 구분에 불충분 (후향적 연구, n=196)
 - [[papers/2026-42786736-meningioma-pseudocyst-cats]] — 고양이 meningioma 4예에서 pseudocystic fluid accumulation 동반, microcystic형 1예 최초 보고 (증례군, n=4)
 - [[papers/2026-42730678-low-field-mri-canine-brain]] — 0.05T 저자장 MRI, hydrocephalus 평가 가능성 (실험 연구, n=23)
 - [[papers/2026-42727605-mri-prognostic-features-ischemic-stroke]] — malignant ICVA(complete territorial + mass effect)가 조기 사망과 강하게 연관 (후향적 연구, n=63)

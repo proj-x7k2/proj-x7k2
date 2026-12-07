@@ -1,5 +1,576 @@
 [
   {
+    "pmid": "43144579",
+    "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
+    "journal": "Journal of Veterinary Internal Medicine",
+    "year": "2026",
+    "authors": [
+      "Miyu Hiramoto",
+      "Naoko Shiozawa",
+      "Chieko Ishikawa",
+      "Kazuto Tanaka",
+      "Naoki Sekiguchi",
+      "Seijirow Goya"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144579/",
+    "doi": "",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43144579-mirror-image-cctga-cat",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "echocardiography",
+      "CT"
+    ],
+    "system": [
+      "cardiovascular"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "cat",
+      "echocardiography",
+      "CT",
+      "cardiovascular"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "호흡곤란과 regurgitation으로 의뢰된 7개월령 American shorthair 고양이에서 echocardiography와 ECG-gated cardiac CT로 atrial situs inversus를 확인했다. Left-sided atrium이 vena cava를, right-sided atrium이 pulmonary vein을 받았고, morphologic right atrium–morphologic LV, morphologic left atrium–morphologic RV 연결(atrioventricular discordance)과 pulmonary artery가 morphologic LV에서, aorta가 morphologic RV에서 기시하는 ventriculoarterial discordance가 확인되었다. Pulmonary stenosis가 동반되어 mirror-image congenitally corrected transposition of the great arteries(ccTGA)로 진단했다. CT에서는 aberrant right subclavian artery에 의한 esophageal stenosis, asplenia, heterotaxy도 확인되었다.",
+    "summary_en": "A 7-month-old cat with dyspnea and regurgitation underwent echocardiography and ECG-gated cardiac CT, showing atrial situs inversus with atrioventricular and ventriculoarterial discordance plus pulmonary stenosis, diagnosed as mirror-image ccTGA. CT also showed esophageal stenosis from an aberrant right subclavian artery, asplenia and heterotaxy. Multimodal imaging enabled antemortem diagnosis.",
+    "clinical_takeaway_ko": "복잡한 선천성 심기형이 의심되는 어린 고양이에서는 echocardiography만으로 연결 관계 파악이 어려울 수 있어 ECG-gated cardiac CT를 병행하면 situs·연결 관계와 심외 기형(vascular ring 유사 소견에 의한 esophageal stenosis, asplenia)까지 한 번에 평가할 수 있다."
+  },
+  {
+    "pmid": "43140425",
+    "title": "Radiographic and clinical outcome of vital pulp therapy using a resin-modified calcium silicate material: a retrospective study of 107 teeth in 68 dogs (2013-2025).",
+    "journal": "Frontiers in Veterinary Science",
+    "year": "2026",
+    "authors": [
+      "Lauren Woolf Richman",
+      "Eric Song",
+      "Donald Beebe"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140425/",
+    "doi": "",
+    "study_type": "후향적 연구",
+    "sample_size": "68",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43140425-vital-pulp-therapy-resin-calcium-silicate-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "radiography"
+    ],
+    "system": [
+      "dental",
+      "head-neck"
+    ],
+    "topics": [
+      "head-neck-imaging"
+    ],
+    "tags": [
+      "dog",
+      "radiography",
+      "dental",
+      "head-neck"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "2013-2025년 resin-modified calcium silicate(TheraCal LC)를 pulp dressing으로 사용한 vital pulp therapy(VPT) 개 68마리, 107개 치아를 후향적으로 분석했다. 치료 시점과 마취 하 recheck(중앙값 248일)에서의 dental radiograph와 임상 평가로 결과를 분류했다. 전체 성공률은 91.6%(98/107)였고, traumatic malocclusion 100개 치아는 96%, 치아 fracture 7개는 28.6%(2/7)였다. 치료 적응증과 pulp 노출 24시간 초과가 실패 odds 증가와 유의하게 연관되었다.",
+    "summary_en": "This retrospective study reviewed 107 teeth in 68 dogs treated with vital pulp therapy using a resin-modified calcium silicate (TheraCal LC), with outcomes judged from clinical and radiographic rechecks (median 248 days). Overall success was 91.6%: 96% for traumatic malocclusion (100 teeth) versus 28.6% for fractured teeth (7 teeth). Indication and pulp exposure longer than 24 h were associated with higher odds of failure.",
+    "clinical_takeaway_ko": "Malocclusion 치료처럼 pulp를 의도적으로 노출시키고 바로 VPT를 하는 상황에서는 이 재료로 방사선학적·임상적 성공률이 높았다. 반면 이미 fracture된 치아는 노출 후 24시간이 지난 경우가 많아 성공률이 낮았으므로, 치료 시점에 찍은 baseline dental radiograph와 마취 하 recheck radiograph를 같은 기준으로 남겨 추적하는 것이 중요하다."
+  },
+  {
+    "pmid": "43129702",
+    "title": "Effect of a core conditioning program on lumbar paraspinal muscle area, density, pain and functional scores in Military Working Dogs with lumbosacral pain.",
+    "journal": "Frontiers in Veterinary Science",
+    "year": "2026",
+    "authors": [
+      "Andrea Henderson",
+      "Silke Hecht",
+      "Darryl Millis",
+      "Eric Best",
+      "Sean Majoy",
+      "Marti Drum"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129702/",
+    "doi": "",
+    "study_type": "전향적 연구",
+    "sample_size": "16",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43129702-core-conditioning-paraspinal-muscle-military-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "spine",
+      "musculoskeletal"
+    ],
+    "topics": [
+      "spinal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "CT",
+      "spine",
+      "musculoskeletal"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "경미한 lumbosacral pain이 있는 Military Working Dog(MWD) 8마리와 대조견 8마리를 대상으로 VAS 통증 점수, 기능 설문, CT를 평가했다. L5, L6, L7 caudal endplate에서 5개 lumbar paraspinal muscle의 muscle-to-vertebral ratio CSA, symmetry, density를 측정했다. 통증견은 대조견보다 multifidus lumborum의 CSA(p=.016), symmetry(p=.00047), density(p=.03)가 유의하게 낮았다. 통증견 4마리가 8주 core stabilizing exercise를 한 뒤 multifidus CSA(p=0.047), symmetry(p=0.003), density(p=0.048)가 개선되었고 기능 점수가 57% 향상되었으나(휴식군 6%), 두 군 간 통증·기능 변화 차이는 통계적으로 유의하지 않았다.",
+    "summary_en": "Eight Military Working Dogs with mild lumbosacral pain and eight controls underwent CT, pain VAS and functional scoring. The affected dogs had significantly smaller, less symmetric and less dense multifidus lumborum muscles. After an 8-week core stabilizing exercise program (4 dogs; 4 rested), multifidus CSA, symmetry and density improved and functional scores rose 57% versus 6% with rest, but between-group differences in pain and function were not significant.",
+    "clinical_takeaway_ko": "Lumbosacral pain이 있는 작업견에서는 CT에서 multifidus lumborum의 위축·비대칭·density 저하를 확인하는 것이 평가 항목이 될 수 있다. 다만 운동군이 4마리뿐이라 core exercise의 효과는 예비 수준이므로, 재활 권고의 근거로는 약하다."
+  },
+  {
+    "pmid": "43129643",
+    "title": "Time to onset differs according to the cause of neurological deterioration after thoracolumbar hemilaminectomy for intervertebral disc extrusion in dogs (65 dogs).",
+    "journal": "Frontiers in Veterinary Science",
+    "year": "2026",
+    "authors": [
+      "Aashni R Patel",
+      "Abbe H Crawford",
+      "Thomas J A Cardy"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129643/",
+    "doi": "",
+    "study_type": "후향적 연구",
+    "sample_size": "65",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43129643-neurological-deterioration-hemilaminectomy-ivdd-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "MRI"
+    ],
+    "system": [
+      "spine",
+      "neuro"
+    ],
+    "topics": [
+      "spinal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "MRI",
+      "spine",
+      "neuro"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "2007-2024년 두 referral hospital에서 thoracolumbar intervertebral disc extrusion으로 hemilaminectomy를 받은 뒤 90일 이내 신경학적 악화가 생겨 repeat MRI 후 재수술을 받은 개 65마리를 분석했다. 원인은 원래 disc 부위의 nucleus pulposus 재extrusion(n=24), 인접 disc extrusion(n=20), 비인접 disc extrusion(n=11), 원래 수술 부위 haematoma(n=10)였다. 악화까지의 중앙 시간은 haematoma 2일, 원래 disc 8일, 비인접 disc 31일, 인접 disc 55일로 원인별로 유의하게 달랐다(p<0.0001). 재수술 후 92%가 퇴원 시 신경학적 grade가 안정·개선되었고 48%가 보행 가능했다.",
+    "summary_en": "In 65 dogs with neurological deterioration within 90 days of thoracolumbar hemilaminectomy that underwent repeat MRI and second surgery, causes were re-extrusion at the original site (24), adjacent disc (20), non-adjacent disc (11) and haematoma (10). Median time to deterioration differed by cause: 2 days for haematoma, 8 for original disc, 31 for non-adjacent disc and 55 for adjacent disc (p<0.0001). After the second surgery, 92% were stable or improved and 48% were ambulatory.",
+    "clinical_takeaway_ko": "Hemilaminectomy 후 신경학적 악화가 오면 시점이 원인 추정의 단서가 된다: 수술 직후 며칠 내면 haematoma, 1-2주면 같은 disc 재extrusion, 한 달 이후면 인접·비인접 disc extrusion 가능성이 높다. 어느 경우든 repeat MRI로 원인과 위치를 확인한 뒤 재수술하는 경로가 대부분 안정·개선으로 이어졌다."
+  },
+  {
+    "pmid": "43128563",
+    "title": "Clinical differentiation of histopathological subtypes of non-infectious meningoencephalitis in dogs.",
+    "journal": "Frontiers in Veterinary Science",
+    "year": "2026",
+    "authors": [
+      "Jasmin N Nessler",
+      "Karen M Vernau",
+      "Franziska Spohn",
+      "Julia D Kschonek",
+      "Christine M Toedebusch",
+      "Kerstin V Pückler",
+      "Ehren McLarty",
+      "William Vernau",
+      "Adrien M Dupanloup",
+      "Marguerite F Knipe",
+      "Kevin D Woolard",
+      "Andreas Beineke",
+      "Peter J Dickinson"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128563/",
+    "doi": "",
+    "study_type": "후향적 연구",
+    "sample_size": "196",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43128563-nime-subtypes-clinical-differentiation-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "MRI"
+    ],
+    "system": [
+      "neuro"
+    ],
+    "topics": [
+      "neuro-imaging"
+    ],
+    "tags": [
+      "dog",
+      "MRI",
+      "neuro"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "조직병리로 확진된 non-infectious meningoencephalitis(NIME) 개 196마리(MRI와 신경학적 검사 보유)를 다기관 후향적으로 분석했다. granulomatous meningoencephalitis(GME) 37%, necrotizing encephalitis(NE) 34%, 기타 NIME 29%였다. CSF leukocyte count는 GME에서 높았고 208 leukocytes/μl cut-off의 GME 검출 민감도는 46.4%, 특이도는 78.5%였다. NE는 체중, forebrain 증상, MRI 소견(FLAIR hypointense lesion, cerebellum·brainstem·spinal cord 침범)을 합치면 AUC 0.823으로 체중 단독(0.710)보다 유의하게 향상되었다(p=0.024). CSF를 분석한 개 중 MRI와 CSF가 모두 정상인 개는 없었다.",
+    "summary_en": "In 196 dogs with histopathologically confirmed NIME (37% GME, 34% NE, 29% other), CSF leukocyte count was higher in GME; a cut-off of 208/μl gave sensitivity 46.4% and specificity 78.5%. Distinguishing NE from GME/other NIME improved significantly (AUC 0.823 vs 0.710 for body weight alone) when body weight, forebrain signs and MRI findings (FLAIR hypointense lesions, cerebellar/brainstem/spinal cord involvement) were combined. No dog had both normal MRI and normal CSF.",
+    "clinical_takeaway_ko": "조직병리 없이 NIME 아형을 추정할 때 MRI 소견은 단독 근거가 아니라 체중·forebrain 증상과 묶어 NE 가능성을 가늠하는 용도로 쓴다: FLAIR hypointense lesion이나 cerebellum·brainstem·spinal cord 침범이 보이면 NE 쪽에 무게를 둔다. CSF 세포 수·우세 세포종은 아형을 가르기에 불충분하며, MRI와 CSF가 모두 정상이면 NIME 진단을 다시 의심한다."
+  },
+  {
+    "pmid": "43128470",
+    "title": "Diagnostic accuracy and inter-observer variability of cardiac and left atrial radiographic measurements in cats with and without cardiomyopathies.",
+    "journal": "Frontiers in Veterinary Science",
+    "year": "2026",
+    "authors": [
+      "Carlotta Valente",
+      "Nicolò Mastromattei",
+      "Carlo Guglielmini",
+      "Helen Poser",
+      "Tommaso Banzato",
+      "David Chiavegato",
+      "Roberto Venturini",
+      "Barbara Contiero",
+      "Alessandro Zotti"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128470/",
+    "doi": "",
+    "study_type": "후향적 연구",
+    "sample_size": "86",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43128470-radiographic-lae-measurements-cats-cardiomyopathy",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "radiography",
+      "echocardiography"
+    ],
+    "system": [
+      "cardiovascular",
+      "thorax"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "cat",
+      "radiography",
+      "echocardiography",
+      "cardiovascular",
+      "thorax"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "두 기관에서 같은 진료 시점에 흉부 방사선과 echocardiography를 모두 받은 고양이 86마리(건강 대조 33, feline cardiomyopathy 53)의 right lateral thoracic radiograph에서 VHS, LA-VHS, VLAS, RLAD의 재현성과 진단 정확도를 평가했다. Echocardiography 기준 LAE는 없음 38.4%, mild 13.9%, moderate 7%, severe 40.7%였다. 관찰자 3명 간 reliability는 ICC 0.85-0.97, intra-observer repeatability는 ICC 0.70-0.99로 양호했으나, VHS와 RLAD는 관찰자 간 측정값 차이가 유의했다(둘 다 p<0.001). Moderate-to-severe LAE 검출의 AUC는 0.73-0.83으로 중등도-양호했다.",
+    "summary_en": "In 86 cats (33 healthy, 53 with cardiomyopathy) with same-visit radiographs and echocardiography, VHS, LA-VHS, VLAS and RLAD showed good-to-excellent inter-observer reliability (ICC 0.85-0.97) and repeatability (ICC 0.70-0.99), although VHS and RLAD values differed significantly among three observers. AUCs for moderate-to-severe left atrial enlargement were 0.73-0.83. The authors consider the indices useful supportive screening tools but insufficient as stand-alone tests.",
+    "clinical_takeaway_ko": "고양이 흉부 방사선에서 VHS, LA-VHS, VLAS, RLAD는 LAE를 의심하는 선별용 보조 지표로 쓸 수 있지만, 단독으로 LAE를 배제·확진하기에는 정확도가 부족하다. 의심되면 echocardiography로 확인하고, VHS·RLAD처럼 관찰자 간 절대값 차이가 있는 지표는 추적 시 같은 사람이 같은 방법으로 재는 편이 안전하다."
+  },
+  {
+    "pmid": "43128341",
+    "title": "Computed tomography findings in dogs with acute oropharyngeal stick injuries: 30 cases (2010-2020).",
+    "journal": "Frontiers in Veterinary Science",
+    "year": "2026",
+    "authors": [
+      "April W Y Cheung",
+      "Andrea Kilduff-Taylor",
+      "Elizabeth Baines",
+      "Stephen J Baines"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128341/",
+    "doi": "",
+    "study_type": "후향적 연구",
+    "sample_size": "30",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43128341-ct-oropharyngeal-stick-injuries-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "head-neck",
+      "trauma"
+    ],
+    "topics": [
+      "head-neck-imaging"
+    ],
+    "tags": [
+      "dog",
+      "CT",
+      "head-neck",
+      "trauma"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "발생 7일 미만의 acute oropharyngeal stick injury(OSI) 개 30마리의 CT를 후향적으로 분석했다. CT에서 wooden foreign material이 확인된 것은 9/30마리(30.0%)였고, 흔한 이차 소견은 lymph node enlargement(90.0%), cervical emphysema(86.7%), pneumomediastinum(46.7%), injury tract의 contrast enhancement(43.3%)였다. 이후 intraoral exploration·endoscopy·수술을 기준으로 한 wooden foreign body 검출의 민감도는 69.2%(95% CI 38.6-90.9%), 특이도는 100%(95% CI 80.5-100.0%), PPV 100%, NPV 81.0%였다. 3마리는 눈에 보이는 목재 조각 없이 tract를 따라 mineral-attenuating foci만 보였으나 이후 목재 잔존이 확인되었고, post-contrast 영상이 pre-contrast만보다 검출을 개선했다.",
+    "summary_en": "In a retrospective study of 30 dogs with acute oropharyngeal stick injuries, CT identified wooden material in 9 dogs (30%). Secondary findings included lymph node enlargement, cervical emphysema, pneumomediastinum and tract enhancement. Against exploration, endoscopy or surgery, CT sensitivity was 69.2% and specificity 100% (PPV 100%, NPV 81.0%); post-contrast images improved detection, and a negative or unclear CT did not exclude retained wood.",
+    "clinical_takeaway_ko": "Stick injury가 의심되는 개에서 CT가 음성이거나 불분명해도 retained wood를 배제할 수 없다. Pre-/post-contrast를 모두 촬영하고 wide lung window와 standard bone window로 판독하며, tract를 따른 mineral-attenuating foci나 >0 HU 병소를 목재 조각 가능성으로 보고 탐색·내시경 계획에 활용하는 것이 합리적이다."
+  },
+  {
+    "pmid": "43126440",
+    "title": "Morphological and morphometric evaluation of the spinal cord-meningeal complex from atlas to sacrum in European Shorthair cats using computed tomography.",
+    "journal": "Veterinary Journal",
+    "year": "2026",
+    "authors": [
+      "Jessica Richter",
+      "Shenja Loderstedt",
+      "Christoph K W Mülling",
+      "Nicole Röhrmann"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126440/",
+    "doi": "10.1016/j.tvjl.2026.106996",
+    "study_type": "실험 연구",
+    "sample_size": "20",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43126440-ct-spinal-cord-meningeal-complex-cats",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "spine",
+      "neuro"
+    ],
+    "topics": [
+      "spinal-imaging"
+    ],
+    "tags": [
+      "cat",
+      "CT",
+      "spine",
+      "neuro"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "European Shorthair 사체 20마리 중 16마리를 주 분석 대상으로, CT로 C1부터 sacrum까지 spinal cord-meningeal complex(dural sac 포함)를 형태·계측했다. 4마리의 lumbosacral transitional vertebrae(LTV) 고양이는 따로 평가했다. Interpedicular·midsagittal diameter, cross-sectional area(CSA), volume, surface area와 spinal cord-to-vertebral canal area ratio(SC/VC), spinal cord circularity(CSC)를 구했다. Thoracic CSA와 전체 volume·surface area는 수컷에서 유의하게 컸지만(p<0.05) SC/VC는 대부분의 vertebral level에서 성별 차이가 없었고, 나이·체중·crown-rump length와의 상관도 대부분 유의하지 않았다. SC/VC는 소형견 보고치와 비슷해 종(species)보다 체격과 관련될 가능성이 제시되었다.",
+    "summary_en": "In 20 European Shorthair cadavers (16 in the main analysis, 4 with lumbosacral transitional vertebrae assessed separately), CT was used to measure the spinal cord with its dural sac from C1 to the sacrum. Thoracic CSA, total volume and surface area were larger in males, but SC/VC showed no sex difference at most levels and was largely unrelated to age, weight or crown-rump length. SC/VC resembled values reported for small-breed dogs, and circularity varied by region in parallel with vertebral canal morphology.",
+    "clinical_takeaway_ko": "고양이 척추 CT·myelo 평가에서 spinal cord와 vertebral canal의 면적 비(SC/VC)를 참조할 기초 계측 자료가 생겼다. 다만 사체 기반이고 계측에 dural sac이 포함되므로, 생체 영상에서의 cord 압박 판정 기준으로 바로 쓰기보다는 정상 범위를 가늠하는 참고 자료로 활용한다."
+  },
+  {
+    "pmid": "43126158",
+    "title": "[Primary mixed ureteral neoplasia in a dog].",
+    "journal": "Tierarztliche Praxis Ausgabe K: Kleintiere/Heimtiere",
+    "year": "2026",
+    "authors": [
+      "Gianna Fontaine",
+      "Lee Ann Wegener",
+      "Katharina Eckle",
+      "Alexandru Riscou",
+      "Nannette Stein",
+      "Lisa Hausmann"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126158/",
+    "doi": "10.1055/a-2951-9466",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43126158-primary-mixed-ureteral-neoplasia-dog",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "ultrasound",
+      "CT"
+    ],
+    "system": [
+      "urogenital",
+      "oncology"
+    ],
+    "topics": [
+      "urogenital-imaging"
+    ],
+    "tags": [
+      "dog",
+      "ultrasound",
+      "CT",
+      "urogenital",
+      "oncology"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "간헐적 심한 복통과 반복적 hematuria를 보인 14세 암컷 Belgian Malinois에서 초음파로 우측 ureter의 mass-like enlargement가 확인되어 종양이 의심되었다. 혈장 creatinine과 SDMA는 정상이었고, 흉부·복부 CT에서 전이 소견은 없었다. 우측 ureteronephrectomy 후 조직병리에서 carcinoma, spindle cell variant, epithelial mesenchymal transition 성분을 가진 malignant mixed neoplasm으로 분류되었다. 11개월 동안 복부 초음파 등으로 추적했으나 임상·영상 상 전이 소견은 없었다.",
+    "summary_en": "A 14-year-old Belgian Malinois with abdominal pain and recurrent hematuria had a mass-like enlargement of the right ureter on ultrasonography. Thoracic and abdominal CT showed no metastasis, and right ureteronephrectomy led to a diagnosis of malignant mixed neoplasm (carcinoma, spindle cell variant, epithelial mesenchymal transition). No metastasis was found during 11 months of follow-up. The authors describe it as the first report of this mixed tumor variant.",
+    "clinical_takeaway_ko": "복통과 반복성 hematuria가 있는 개에서 신기능 지표(creatinine, SDMA)가 정상이어도 ureter 전체 경로를 초음파로 따라가 ureter 비후·mass를 확인해야 한다. 종양이 의심되면 수술 전에 흉부·복부 CT로 전이 여부를 평가해 ureteronephrectomy 적응을 판단할 수 있다."
+  },
+  {
+    "pmid": "43120305",
+    "title": "Feasibility of contrast-enhanced ultrasound for evaluating radiation-associated hepatic perfusion changes in Beagle dogs: an exploratory study.",
+    "journal": "BMC Veterinary Research",
+    "year": "2026",
+    "authors": [
+      "Jin-Yoo Kim",
+      "Gunha Hwang",
+      "Moon-Yeong Choi",
+      "Hee Chun Lee",
+      "Tae Sung Hwang"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120305/",
+    "doi": "",
+    "study_type": "실험 연구",
+    "sample_size": "4",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43120305-ceus-radiation-hepatic-perfusion-beagle",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "ultrasound"
+    ],
+    "system": [
+      "hepatobiliary",
+      "oncology"
+    ],
+    "topics": [
+      "abdominal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "ultrasound",
+      "hepatobiliary",
+      "oncology"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "건강한 Beagle 4마리에서 stereotactic body radiation therapy(SBRT)로 한 간 부위에 30 Gy, 다른 부위에 15 Gy를 조사하고, 조사 전·1일 후·이후 8주간 매주 혈액검사, B-mode ultrasound, contrast-enhanced ultrasound(CEUS)를 시행했다. 혈청 간담도 효소는 6주째 정점을 보이며 상승했으나 통계적으로 유의하지 않았고 B-mode에서는 echogenicity 변화가 없었다. 반면 CEUS에서는 peak intensity(PI), time to peak(TTP), Up-slope의 시간적 변화가 관찰되었다. 30 Gy 부위에서 PI·Up-slope 감소와 TTP 증가 경향이 일관되었으나 표본이 작고 다중비교 보정이 엄격해 형식적 유의성은 제한되었으며, 15 Gy 부위는 특정 시점에서만 PI 감소가 유의했다. HA-HVTT는 변하지 않았다.",
+    "summary_en": "In four healthy Beagles given SBRT (30 Gy to one hepatic region, 15 Gy to another) and followed weekly for eight weeks, B-mode ultrasound showed no echogenicity change, whereas CEUS revealed temporal changes in peak intensity, time to peak and up-slope. The 30 Gy region showed consistent trends (lower PI/up-slope, longer TTP) that did not reach formal significance after multiplicity adjustment, and hepatic artery-to-vein transit time was unchanged. The authors suggest CEUS parameters may monitor early radiation-associated perfusion changes.",
+    "clinical_takeaway_ko": "간 종양 방사선치료 후 B-mode ultrasound가 정상이어도 CEUS에서 관류 변화가 먼저 나타날 가능성이 있어, RT 후 간 모니터링에 CEUS를 고려해 볼 수 있다. 다만 건강한 개 4마리의 탐색적 결과라 임상 cut-off로 쓸 수 없다."
+  },
+  {
+    "pmid": "43118299",
+    "title": "A Bayesian survival analysis of variables causally associated with the outcome of medical or interventional management of pulmonic stenosis in UK French Bulldogs.",
+    "journal": "Journal of Veterinary Internal Medicine",
+    "year": "2026",
+    "authors": [
+      "Mario Vastano",
+      "Alexander J German",
+      "Joanna Dukes-McEwan",
+      "Alexander Brown",
+      "Siddharth Sudunagunta",
+      "Christopher Linney"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43118299/",
+    "doi": "",
+    "study_type": "후향적 연구",
+    "sample_size": "113",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43118299-pulmonic-stenosis-french-bulldogs-survival",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "echocardiography",
+      "interventional"
+    ],
+    "system": [
+      "cardiovascular"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "dog",
+      "echocardiography",
+      "interventional",
+      "cardiovascular"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "Pulmonic stenosis(PS)로 진단된 French bulldog 113마리의 임상·echocardiographic·치료 변수를 Bayesian multilevel time-to-event 모델로 분석했다. 81마리가 intervention(balloon pulmonary valvuloplasty [BPV] 59, transpulmonary stent angioplasty 18, 둘 다 4)을 받았고 99마리가 atenolol을 투여받았다. 동반 선천성 질환(HR 3.14), 임상 증상(HR 3.01), right-sided CHF(HR 3.37; 89% HDI 0.83-7.15)가 사망 hazard 증가와 연관되었고, 정규화된 RVFWd(HR 1.82)와 RAD(HR 1.36)가 클수록 hazard가 높았으며 TAPSE가 클수록 보호적이었다(HR 0.69). Intervention 자체는 생존을 개선하지 않았으나(HR 0.90) high-pressure BPV가 low-pressure BPV보다 유리할 가능성(HR 0.43)과 intervention 후 atenolol의 보호 효과(HR 0.26)가 제시되었다.",
+    "summary_en": "In 113 French bulldogs with pulmonic stenosis, Bayesian survival models found that concurrent congenital disease, clinical signs and right-sided CHF, as well as larger normalized RVFWd and right atrial diameter, were associated with higher mortality hazard, whereas greater TAPSE was protective. Intervention overall did not improve survival, high-pressure BPV potentially did better than low-pressure BPV, and atenolol after intervention was protective.",
+    "clinical_takeaway_ko": "French bulldog PS의 예후를 평가할 때 echocardiography의 normalized RVFWd, RAD, TAPSE를 기록해 두면 위험도 층화에 참고가 된다. 다만 BPV·stent 같은 intervention이 생존을 개선한다는 근거는 이 연구에서 확인되지 않았고, high-pressure BPV의 이점은 가능성 수준이다."
+  },
+  {
+    "pmid": "43110904",
+    "title": "Diagnosis of parachute mitral valve dysplasia in two cats.",
+    "journal": "Journal of Veterinary Cardiology",
+    "year": "2026",
+    "authors": [
+      "M R Moreno-Carbonero",
+      "M Papa",
+      "E Boz",
+      "S Signorelli",
+      "V Forti",
+      "M Tursi",
+      "C Bussadori"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110904/",
+    "doi": "10.1016/j.jvc.2026.10.005",
+    "study_type": "증례보고",
+    "sample_size": "2",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43110904-parachute-mitral-valve-cats",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "echocardiography"
+    ],
+    "system": [
+      "cardiovascular"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "cat",
+      "echocardiography",
+      "cardiovascular"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "Parachute mitral valve(PMV)는 사람에서 funnel- 또는 pear-shaped mitral valve를 특징으로 하는 드문 선천성 심기형이다. 이 증례보고는 1세 미만 Domestic shorthair 고양이 2마리에서 서로 다른 임상 증상으로 내원해 echocardiography로 PMV를 진단한 경우를 기술한다. 1마리에서는 병리 검사로 parachute-like asymmetric mitral valve가 확인되어 사람 문헌의 소견과 일치했다. 저자들은 관찰된 echocardiographic 특징이 사람 증례와 매우 유사하다고 보고했다.",
+    "summary_en": "This report describes the echocardiographic diagnosis of parachute mitral valve in two domestic shorthair cats under one year of age with distinct clinical signs. Pathology in one cat confirmed a parachute-like asymmetric mitral valve consistent with human descriptions. The echocardiographic features closely resembled those reported in people.",
+    "clinical_takeaway_ko": "어린 고양이의 선천성 mitral valve 이상이 의심되면 leaflet 형태와 papillary muscle 부착 양상을 echocardiography로 세밀하게 평가해 PMV를 감별 목록에 포함할 만하다. 다만 구체적 측정값과 영상 기준은 초록에 없어 원문 확인이 필요하다."
+  },
+  {
+    "pmid": "43109571",
+    "title": "Radiation Therapy Planning and Delivery Following Permanent Tracheostomy in a Cat With Adenocarcinoma of the Laryngotracheal Junction.",
+    "journal": "Veterinary Radiology & Ultrasound",
+    "year": "2027",
+    "authors": [
+      "Akihiro Ohnishi",
+      "Shoma Mikawa",
+      "Shinya Mizutani",
+      "Yasuhiko Okamura",
+      "Taketoshi Asanuma"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43109571/",
+    "doi": "10.1111/vru.70266",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2027-43109571-rt-planning-tracheostomy-cat-laryngotracheal",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "head-neck",
+      "oncology"
+    ],
+    "topics": [
+      "head-neck-imaging"
+    ],
+    "tags": [
+      "cat",
+      "CT",
+      "head-neck",
+      "oncology"
+    ],
+    "added_on": "2026-12-07",
+    "summary_ko": "Laryngotracheal junction의 low-grade adenocarcinoma로 permanent tracheostomy를 받은 고양이 1마리의 radiation therapy(RT) 계획과 전달 과정을 기술한 증례보고이다. 임상적 제약 때문에 non-contrast CT로 treatment planning을 했고, 이전 contrast 영상을 바탕으로 target 위치를 근사해야 했다. Hypofractionated intensity-modulated radiation therapy(IMRT)를 시행했으며 positional reproducibility, airway 관리, tracheostomy 부위 근처의 dose distribution에 주의를 기울였다. Dose-volume histogram(DVH) 분석에서 target coverage와 인접 organs at risk 보호가 적절했고, 1년 이상 local control과 허용 가능한 호흡 기능이 유지되었으며 major acute 부작용은 없었다.",
+    "summary_en": "This case report describes radiation therapy planning and delivery in a cat with low-grade adenocarcinoma of the laryngotracheal junction after permanent tracheostomy. Planning used non-contrast CT with target approximation based on prior contrast imaging, and hypofractionated IMRT was delivered. DVH analysis showed appropriate target coverage and organ-at-risk sparing, with sustained local control and acceptable respiratory function for more than one year and no major acute adverse effects.",
+    "clinical_takeaway_ko": "Tracheostomy 등으로 airway 해부가 바뀐 고양이에서 contrast CT를 새로 찍기 어려울 때에도, 이전 contrast 영상을 참조해 target을 근사하면 hypofractionated IMRT 계획이 가능할 수 있다. 다만 단일 증례이므로, RT를 의뢰하기 전 계획용 CT에서 contrast 사용 가능 여부와 자세 재현성(positional reproducibility)을 방사선종양 담당과 미리 정해 두는 정도로 활용한다."
+  },
+  {
     "pmid": "43107667",
     "title": "Usefulness of Ultrasound for Persistent or Recurrent Lameness Exploration Following Tibial Plateau Levelling Osteotomy Surgery.",
     "journal": "Veterinary and Comparative Orthopaedics and Traumatology",

@@ -1,7 +1,7 @@
 ---
 title: "복부·소화기 영상"
 scope: "위장관, 간담도, 췌장, 비장, 복강"
-updated: 2026-11-30
+updated: 2026-12-07
 ---
 # 복부·소화기 영상
 
@@ -30,6 +30,9 @@ Triple-phase CT와 liver biopsy를 받은 개 36마리에서 hematocrit 보정 C
 ### 삼킴·식도 videofluoroscopy의 종간 차이
 임상 증상이 없는 건강한 고양이 13마리와 개 12마리의 표준화된 VFSS 비교에서, 고양이는 inter-swallow interval이 길고 pharyngeal transit time이 짧으며 primary peristalsis에 필요한 pharyngeal swallow 횟수가 많았고, esophageal volume accumulation과 distal esophageal transit 지연도 더 흔했다(P<.05) ([[papers/2026-42955828-videofluoroscopic-swallowing-dogs-cats|Grobman 2026]]; 전향적 연구, n=25). Physiologic reflux는 고양이 15.4%, 개 50%였고, 무증상 고양이 1마리에서 기침 없는 aspiration(P-A score 7)이 관찰되었다. 개 기준으로 고양이 VFSS를 판독하면 과대·과소 해석할 수 있다는 점을 시사하나, 건강한 동물 소규모 단일 연구라 질환 동물에서의 진단 기준으로는 제한적 근거다.
 
+### 방사선 조사 후 간 관류 변화의 CEUS 평가
+건강한 Beagle 4마리에서 SBRT로 간 한 부위에 30 Gy, 다른 부위에 15 Gy를 조사한 뒤 8주간 추적한 탐색적 연구에서, B-mode ultrasound는 echogenicity 변화를 보이지 않았으나 CEUS는 irradiated region의 peak intensity(PI)·time to peak(TTP)·Up-slope의 시간적 변화를 포착했다 ([[papers/2026-43120305-ceus-radiation-hepatic-perfusion-beagle|Kim 2026]]; 실험 연구, n=4). 30 Gy 부위는 PI·Up-slope 감소와 TTP 증가 경향이 일관되었으나 다중비교 보정 후 형식적 유의성은 제한되었고, 15 Gy 부위는 특정 시점에서만 PI 감소가 유의했으며 HA-HVTT는 변하지 않았다. 앞선 CTP·CT-ECV 연구가 종양·섬유화의 정량 평가였다면 이 연구는 RT 후 early perfusion 변화를 초음파로 보려는 시도이나, 건강한 개 4마리의 탐색적 결과로 — 제한적 근거.
+
 ### 정상 해부 참고자료
 성체 고양이 10마리를 이용해 흉복부 단면 해부와 조영증강 CT·3D 재구성을 상호 대조한 atlas 연구는 고양이 흉복부 CT 판독과 수술 계획을 위한 정상 해부 참고자료를 제공했으며, 조영증강이 혈관·장기 관계의 시인성을 크게 향상시켰다 ([[papers/2026-42710191-ct-atlas-feline-thorax-abdomen|Abdelmohsen 2026]]; 실험 연구, n=10 — [[topics/thoracic-imaging]]에도 해당).
 
@@ -45,9 +48,11 @@ Triple-phase CT와 liver biopsy를 받은 개 36마리에서 hematocrit 보정 C
 - 급성 췌장염에서 위장관 초음파 이상(UGASS)이 예후나 입원 기간과 연관되는지, BChE가 영상 소견 없이도 위장관 침범을 시사하는 지표가 되는지는 알 수 없다.
 
 - CT/US fusion의 정합 정확도가 실제 간 병변(특히 호흡 움직임이 있는 비마취 상태, 다른 자세)에서 유지되는지, 생검·ablation 같은 실제 중재의 표적 적중률을 개선하는지는 건강한 Beagle 연구로 알 수 없다.
+- RT 후 CEUS 관류 변화(PI·TTP·Up-slope)가 실제 RILD 발생이나 조직 손상과 연관되는지, 간 종양 환자에서도 재현되는지는 건강한 개 4마리 연구로 알 수 없다.
 - CT-ECV의 fibrosis 판별 threshold(29.56%)가 다른 scanner·조영 프로토콜·독립 코호트에서도 유지되는지, 낮은 민감도(63.6%)를 어떻게 개선할지는 알 수 없다. Fibrosis 단계별 구분 능력도 평가되지 않았다.
 
 ## 관련 논문
+- [[papers/2026-43120305-ceus-radiation-hepatic-perfusion-beagle]] — SBRT 후 B-mode는 정상이나 CEUS에서 PI·TTP·Up-slope 변화 포착, 형식적 유의성은 제한 (실험 연구, n=4)
 - [[papers/2026-43072603-pon1-bche-ultrasound-pancreatitis-dogs]] — 급성 췌장염 개의 61.4%에서 위장관 초음파 이상, BChE만 UGASS와 중등도 음의 상관 (후향적 연구, n=57)
 - [[papers/2026-43065036-ct-us-fusion-hepatic-interventions-dogs]] — 건강한 개에서 간 CT/US fusion이 약 73초, 오차 2 mm 이하로 정합 (실험 연구, n=10)
 - [[papers/2026-43057461-ct-ecv-canine-hepatic-fibrosis]] — CT-ECV가 개 clinically significant hepatic fibrosis와 연관, 탐색적 threshold 특이도 100%·민감도 63.6% (후향적 연구, n=36)

@@ -1,5 +1,30 @@
 # 변경 기록
 
+## 2026-12-07 점검
+- 논문 158편, 주제 16편 점검. 기계적 문제 없음(끊어진 링크·메타데이터·통제 어휘·양방향 링크·overview 논문 수 모두 정상, 주제-논문 연결 177건 일치). 직접 고친 것 없음.
+- 제안 7건을 `lint-report.md`에 남김(핵의학 이중 연결, `species: []` 1편, 2027년 표기 논문, cardiac 소제목 정리, 자리표시자, 소규모 주제 관찰, DOI 공란).
+
+## 2026-12-07 수집 (2차)
+- `data/raw_papers.json` 10편(앞선 2026-12-07 수집 기록의 pmid와 다른 새 목록): 5편 처리, 5편 건너뜀. `raw/pdf/`가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
+- 건너뜀 (`data/skipped.json`에 기록, 모두 영상이 부수적이라 애매하여 제외): `43131663`(femoral artery ligation vs repair 수술 비교), `43129281`(TTP block 진통 기법, CT는 사체 분포 확인), `43118298`(omecamtiv·pimobendan 약리), `43118296`(hypophysectomy 후 전해질), `43127455`(SD-OCT 안과 증례).
+- 신규 논문 페이지 5편 생성 및 주제 통합:
+  - `43128341`(급성 stick injury CT, 후향적 n=30) → `head-neck-imaging` (소제목 신설).
+  - `43110904`(parachute mitral valve 고양이 2마리, 증례보고 n=2), `43144579`(mirror-image ccTGA 고양이, 증례보고 n=1), `43118299`(French bulldog PS 생존 분석, 후향적 n=113) → `cardiac-imaging` (소제목 각 신설).
+  - `43120305`(SBRT 후 간 CEUS, 실험 연구 n=4) → `abdominal-imaging` (소제목 신설).
+- 갱신된 주제: `head-neck-imaging` 8→9, `cardiac-imaging` 34→37, `abdominal-imaging` 12→13. 신설 주제 없음.
+- 참고: PubMed 원자료의 DOI가 논문과 맞지 않는 `43128341`, `43118299`, `43120305`와 확신할 수 없는 `43144579`는 `doi`를 `""`로 두었음(원자료는 수정하지 않음).
+
+## 2026-12-07 수집
+- `data/raw_papers.json` 10편: 8편 처리, 2편 건너뜀. `raw/pdf/`가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
+- 건너뜀 (`data/skipped.json`에 기록, 영상이 부수적이거나 애매): `43142482`(가축·야생동물 testicular FNAC 종설), `43110215`(phaeohyphomycosis 부검·배양 증례, 영상 소견 없음).
+- 신규 논문 페이지 8편 생성 및 주제 통합:
+  - `43140425`(VPT dental radiograph 추적, 후향적 n=68), `43109571`(기도 변형 고양이 RT 계획 CT, 증례보고 n=1) → `head-neck-imaging` (소제목 각 신설).
+  - `43126158`(개 ureter 종양, 증례보고 n=1) → `urogenital-imaging`.
+  - `43126440`(고양이 spinal cord CT 계측, 실험 연구 n=20), `43129643`(hemilaminectomy 후 악화 원인, 후향적 n=65), `43129702`(MWD paraspinal muscle CT, 전향적 n=16) → `spinal-imaging`.
+  - `43128563`(NIME 아형 감별, 후향적 n=196) → `neuro-imaging`; `43128470`(고양이 LAE 방사선 지표, 후향적 n=86) → `cardiac-imaging`.
+- 갱신된 주제: `head-neck-imaging` 6→8, `urogenital-imaging` 9→10, `spinal-imaging` 11→14, `neuro-imaging` 17→18, `cardiac-imaging` 33→34. 신설 주제 없음.
+- 참고: PubMed 원자료의 DOI가 논문과 맞지 않아 `43140425`, `43129702`, `43129643`, `43128563`, `43128470`은 `doi`를 `""`로 두었음(원자료는 수정하지 않음). `43109571`은 PubMed 원자료의 발행 연도가 2027이라 그대로 따랐음(파일명 `2027-...`).
+
 ## 2026-11-30 수집 (3차)
 - `data/raw_papers.json` 9편: 5편 처리, 4편 건너뜀. `raw/pdf/`가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
 - 건너뜀 (`data/skipped.json`에 기록, 모두 영상이 부수적이라 애매하여 제외): `43104920`(MVP+LAA excision 증례군, ECG·수술 결과 중심), `43087563`(마취 중 PSV vs PCV 생리 비교, CT는 보조 지표), `43094654`(UBE 내시경 수술 술기), `43093972`(toceranib 부작용 증례).

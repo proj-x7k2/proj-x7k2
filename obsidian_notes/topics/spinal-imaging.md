@@ -1,7 +1,7 @@
 ---
 title: "척추·척수 영상"
 scope: "IVDD, 척수병증, 척추 기형"
-updated: 2026-11-30
+updated: 2026-12-07
 ---
 # 척추·척수 영상
 
@@ -40,7 +40,19 @@ Degenerative lumbosacral disease에 흔한 L7 neuropathy에 대해, 중·대형�
 ### 토끼 thoracolumbar 척추 종양과 CT 소견
 진행성 pelvic limb paraplegia를 보인 7세 pet rabbit에서 CT로 T11-T12 compressive lesion과 T11 perifocal osteolysis가 확인되었고, prednisone에 반응하지 않아 mini hemilaminectomy를 시행했다. 수술 중 T11 osteolysis와 T11-T12 annulus fibrosus·articular facet의 marked lysis가 확인되었으며 술후 myelomalacia로 악화되어 4일째 안락사했다 ([[papers/2026-43101046-thoracolumbar-spinal-mass-rabbit|Sarpataki 2026]]; 증례보고, n=1). 조직병리는 poorly differentiated malignant mesenchymal neoplasm(meningioma 감별 포함)이었으나 조직량·면역표현형 검사 제한으로 확정 분류가 어려웠고, 부검이 없어 전이 여부는 알 수 없다 — 단일 증례에 근거한 제한적 근거. MRI는 시행되지 않아 병변의 척수 내외 위치는 영상으로 구분되지 않았다.
 
+### 고양이 spinal cord-meningeal complex의 CT 계측
+European Shorthair 사체 20마리(주 분석 16마리, LTV 4마리 별도)에서 C1부터 sacrum까지 CT로 spinal cord와 dural sac을 함께 계측한 연구에서, thoracic CSA와 전체 volume·surface area는 수컷에서 유의하게 컸으나(p<0.05) spinal cord-to-vertebral canal area ratio(SC/VC)는 대부분의 level에서 성별 차이가 없었고 나이·체중·crown-rump length와도 대체로 무관했다 ([[papers/2026-43126440-ct-spinal-cord-meningeal-complex-cats|Richter 2026]]; 실험 연구, cadaveric, n=20). SC/VC는 소형견 보고치와 비슷해 종보다 체격과 연관될 가능성이 제시되었고, cord circularity는 level별로 크게 달라 vertebral canal 형태와 대체로 평행했다 — 사체 기반 소규모 연구로 제한적 근거이며, 계측에 dural sac이 포함되어 cord 단독 값이 아니다.
+
+### Hemilaminectomy 후 신경학적 악화의 원인별 시점
+Thoracolumbar IVDE로 hemilaminectomy를 받고 90일 이내 신경학적 악화로 repeat MRI와 재수술을 받은 개 65마리에서, 원인은 원래 disc 재extrusion(24), 인접 disc(20), 비인접 disc(11), 수술 부위 haematoma(10)였다 ([[papers/2026-43129643-neurological-deterioration-hemilaminectomy-ivdd-dogs|Patel 2026]]; 후향적 연구, n=65). 악화까지의 중앙 시간은 haematoma 2일, 원래 disc 8일, 비인접 disc 31일, 인접 disc 55일로 원인별로 유의하게 달랐고(p<0.0001), haematoma군이 더 무거웠다(중앙 13.7 kg). 재수술 후 92%가 퇴원 시 신경학적 grade가 안정·개선되었고 48%가 보행 가능했다. Repeat MRI 후 재수술을 받은 개만 포함한 두 기관 후향적 연구로 선택 편향이 있어 제한적 근거이며, 장기 결과는 초록에 없다.
+
+### 요천추 통증 작업견의 paraspinal muscle CT 평가
+경미한 lumbosacral pain이 있는 Military Working Dog 8마리와 대조견 8마리의 CT에서 통증견은 multifidus lumborum의 CSA(p=.016), symmetry(p=.00047), density(p=.03)가 유의하게 낮았다 ([[papers/2026-43129702-core-conditioning-paraspinal-muscle-military-dogs|Henderson 2026]]; 전향적 연구, exploratory pilot, n=16). 통증견 4마리가 8주 core stabilizing exercise를 한 뒤 multifidus CSA·symmetry·density가 개선되고 기능 점수가 57% 향상되었으나(휴식군 6%), 두 군 간 통증·기능 변화 차이는 유의하지 않았다 — 운동군이 4마리뿐인 예비 연구로 제한적 근거. DLSS의 MRI 평가(위 항목)가 신경근·foramen 소견에 초점을 둔다면, 이 연구는 주변 근육의 CT 계측을 다룬다.
+
 ## 남은 질문
+- 고양이 SC/VC 계측이 생체 CT·myelography에서 cord 압박 판정 기준으로 쓸 수 있는지, dural sac을 제외한 cord 단독 값은 사체 소규모 연구(n=16)로 알 수 없다.
+- Hemilaminectomy 후 악화의 원인별 시점 차이가 재수술 외 보존적 관리 대상 개체나 장기 보행 회복에도 적용되는지, 첫 수술 시 재extrusion 위험을 예측할 영상 인자가 있는지는 이 후향적 연구(n=65)로 알 수 없다.
+- Multifidus 위축·비대칭이 lumbosacral pain의 원인인지 결과인지, core exercise가 통증·기능을 실제로 개선하는지는 운동군 4마리의 예비 연구로 알 수 없다.
 - 토끼 척추 종양에서 CT 소견(osteolysis 등)과 MRI 소견·조직형·예후의 관계, 수술 전 감별 기준은 증례 1예로 알 수 없다.
 - Ventral ultrasound-guided L7 perineural injection이 생체(장 gas, 비만 환자 포함)에서도 같은 성공률을 보이는지, 실제 통증·신경학적 증상 호전으로 이어지는지는 사체 연구로 알 수 없다.
 - 경추 PNST에서 fluorescein 형광이 실제 종양 범위·잔존 종양과 일치하는지(nonfluorescent tissue 병리 확인 포함), 절제 범위가 재발·생존을 개선하는지는 3예 증례군으로는 알 수 없다.
@@ -54,6 +66,9 @@ Degenerative lumbosacral disease에 흔한 L7 neuropathy에 대해, 중·대형�
 - Pneumorrhachis가 incidental finding인지 실제 임상 증상(통증 등)과 연관되는지는 이 서술 연구에서 체계적으로 평가되지 않았으며, 고양이 표본(n=6)이 너무 작아 개와 동일한 패턴을 적용할 수 있는지도 알 수 없다.
 
 ## 관련 논문
+- [[papers/2026-43126440-ct-spinal-cord-meningeal-complex-cats]] — 고양이 C1-sacrum spinal cord-meningeal complex CT 계측, SC/VC는 성별·나이·체중과 대체로 무관하고 소형견과 유사 (실험 연구, n=20)
+- [[papers/2026-43129643-neurological-deterioration-hemilaminectomy-ivdd-dogs]] — hemilaminectomy 후 악화 원인별 시점 차이(haematoma 2일 ~ 인접 disc 55일), 재수술 후 92% 안정·개선 (후향적 연구, n=65)
+- [[papers/2026-43129702-core-conditioning-paraspinal-muscle-military-dogs]] — 요천추 통증 MWD에서 multifidus 위축·비대칭 확인, 8주 core 운동 후 근육 지표 개선하나 군 간 차이는 비유의 (전향적 연구, n=16)
 - [[papers/2026-43101046-thoracolumbar-spinal-mass-rabbit]] — 토끼 T11-T12 척추 종괴, CT상 T11 osteolysis, 술후 myelomalacia로 안락사, 조직형 확정 불가 (증례보고, n=1)
 - [[papers/2026-43061543-ventral-us-guided-l7-perineural-injection-cadaver]] — 개 사체에서 ventral 초음파 유도 L7 perineural injection 14회 중 11회 성공, 실패는 과체중 사체 (실험 연구, n=14 injections)
 - [[papers/2026-42855434-pneumorrhachis-dogs-cats-ct]] — 개·고양이 pneumorrhachis 125예, IVDD(특히 Hansen type I)와 가장 흔히 동반 (후향적 연구, n=125)

@@ -1,7 +1,7 @@
 ---
 title: "심장·대혈관 영상"
 scope: "심초음파, 심장 CT, 대혈관"
-updated: 2026-11-30
+updated: 2026-12-07
 ---
 # 심장·대혈관 영상
 
@@ -99,7 +99,22 @@ TVD와 severe TR이 있는 개 10마리에서 pimobendan 투여 전과 중앙값
 ### 복합 체강삼출과 tamponade로 발현한 multicentric lymphoma
 8세 mixed-breed 개에서 radiography·abdominal ultrasonography·echocardiography로 marked cardiomegaly, hepatomegaly, splenic mass, 흉강·심낭 삼출이 확인되었고, pericardiocentesis 후 심낭액 cytology로 malignant lymphoid proliferation(multicentric lymphoma에 합당)이 확인되었다 ([[papers/2026-43080212-pericardial-effusion-tamponade-multicentric-lymphoma|Pereira 2026]]; 증례보고, n=1). 일시적 안정화 후 빠르게 재발해 사망했다 — 단일 증례에 근거한 제한적 근거로, echocardiography의 구체적 소견은 초록에 제시되지 않았다. 원인불명 pericardial effusion에서 영상과 fluid 분석으로 원인을 가린 위의 cholesterol pericarditis 증례와 같이, 삼출의 원인 감별에 multimodal 영상과 cytology가 함께 쓰인 사례다.
 
+### 고양이 흉부 방사선의 LAE 지표: 재현성과 진단 정확도
+같은 진료 시점에 방사선과 echocardiography를 받은 고양이 86마리(건강 33, cardiomyopathy 53)에서 VHS, LA-VHS, VLAS, RLAD는 관찰자 3명 간 ICC 0.85-0.97, intra-observer ICC 0.70-0.99로 재현성이 양호했으나 VHS와 RLAD는 관찰자 간 측정값 차이가 유의했다(p<0.001) ([[papers/2026-43128470-radiographic-lae-measurements-cats-cardiomyopathy|Valente 2026]]; 후향적 연구, n=86). Echocardiography 기준 moderate-to-severe LAE 검출의 AUC는 0.73-0.83으로, 저자들은 선별·초기 평가의 보조 도구로는 유용하지만 단독 진단 검사로는 불충분하다고 결론지었다 — 단일 후향적 연구(moderate LAE 6마리)로 제한적 근거이며 cut-off와 민감도·특이도는 초록에 없다. 개의 VHS 기반 지표(VRHi, 자동 VHS·CTR 측정)와 같은 맥락에서 방사선 심장 크기 지표의 측정 표준화 문제를 보여준다.
+
+### Parachute mitral valve(PMV)
+1세 미만 Domestic shorthair 고양이 2마리에서 echocardiography로 PMV(funnel·pear-shaped mitral valve)를 진단한 증례보고가 있으며, 1마리는 병리에서 parachute-like asymmetric mitral valve가 확인되었고 관찰된 echocardiographic 특징이 사람 증례와 유사했다 ([[papers/2026-43110904-parachute-mitral-valve-cats|Moreno-Carbonero 2026]]; 증례보고, n=2). 구체적 측정값·동반 기형은 초록에 없어 — 증례 2예에 근거한 제한적 근거.
+
+### Mirror-image ccTGA와 multimodal 영상
+7개월령 고양이 1예에서 echocardiography와 ECG-gated cardiac CT로 atrial situs inversus, atrioventricular·ventriculoarterial discordance, pulmonary stenosis를 확인해 mirror-image congenitally corrected transposition of the great arteries(ccTGA)를 생전 진단했고, CT는 aberrant right subclavian artery에 의한 esophageal stenosis, asplenia, heterotaxy도 보여주었다 ([[papers/2026-43144579-mirror-image-cctga-cat|Hiramoto 2026]]; 증례보고, n=1). 복잡한 선천성 심기형에서 echocardiography와 ECG-gated CT의 병용이 연결 관계와 심외 기형 평가에 유용함을 보여주나 — 단일 증례에 근거한 제한적 근거. (위의 PAPVD·PMV 증례처럼 선천성 기형 증례는 대부분 증례 수준 근거다.)
+
+### French bulldog pulmonic stenosis의 echocardiographic 예후 지표
+PS French bulldog 113마리(intervention 81마리: BPV 59, stent 18, 둘 다 4; atenolol 99마리)의 Bayesian survival 분석에서, 동반 선천성 질환(HR 3.14)·임상 증상(HR 3.01)·right-sided CHF(HR 3.37; 89% HDI 0.83-7.15)와 함께 정규화된 RVFWd(HR 1.82)·RAD(HR 1.36)가 사망 hazard 증가와, TAPSE는 보호적 효과(HR 0.69)와 연관되었다 ([[papers/2026-43118299-pulmonic-stenosis-french-bulldogs-survival|Vastano 2026]]; 후향적 연구, n=113). Intervention 전체는 생존을 개선하지 않았고(HR 0.90; 0.37-1.58) high-pressure BPV(28마리)가 low-pressure BPV(35마리)보다 유리할 가능성(HR 0.43)과 intervention 후 atenolol의 보호 효과(HR 0.26)가 제시되었으나, HDI가 넓고 치료 선택이 무작위가 아닌 후향적 자료라 — 제한적 근거. 앞의 CFD 연구가 PS의 혈류역학을 모델링한 반면, 이 연구는 routine echocardiography 지표가 예후와 연관됨을 보여준다.
+
 ## 남은 질문
+- French bulldog PS에서 RVFWd·RAD·TAPSE의 구체적 예후 cut-off와, high-pressure BPV의 이점이 교란 보정 후에도 유지되는지는 후향적 Bayesian 분석만으로 알 수 없다.
+- PMV·mirror-image ccTGA 같은 드문 선천성 기형의 고양이에서의 빈도, 영상 진단 기준, 예후는 증례 1-2예로 알 수 없다.
+- 고양이 LAE 방사선 지표의 구체적 cut-off와 민감도·특이도, 관찰자 간 절대값 차이(VHS·RLAD)가 추적 평가에 미치는 영향은 초록으로 알 수 없고 moderate LAE군이 작다(n=6).
 - TVD에서 pimobendan이 RV·TVA 축소를 넘어 right-sided CHF 발생·생존을 늦추는지는 대조군 없는 10마리 후향적 연구로는 알 수 없다.
 - 체강삼출이 동반된 multicentric lymphoma에서 echocardiography상 심낭 내 종괴·침윤 소견의 빈도와 영상 소견이 예후에 미치는 영향은 증례 1예로 알 수 없다.
 - CCA-VTI가 preload 변화 상황이나 심질환 개체에서도 Ao-VTI와 비슷하게 변하는지, 독립적 혈류 기준 대비 정확도는 알 수 없다.
@@ -137,6 +152,10 @@ TVD와 severe TR이 있는 개 10마리에서 pimobendan 투여 전과 중앙값
 - C-Echo로 얻은 LVWT가 S-Echo보다 작게 측정되는 경향이 있어 HCM 진단 cut-off를 그대로 쓸 수 있는지, C-Echo 전용 기준값이 필요한지, C-Echo가 HCM 분류를 실제로 바꾸는지는 알 수 없다. 조영제 안전성도 초록에 제시되지 않았다.
 
 ## 관련 논문
+- [[papers/2026-43110904-parachute-mitral-valve-cats]] — 1세 미만 고양이 2마리에서 echocardiography로 parachute mitral valve 진단, 1마리 병리 확인 (증례보고, n=2)
+- [[papers/2026-43144579-mirror-image-cctga-cat]] — Echocardiography·ECG-gated CT로 mirror-image ccTGA·pulmonary stenosis·heterotaxy 생전 진단 (증례보고, n=1)
+- [[papers/2026-43118299-pulmonic-stenosis-french-bulldogs-survival]] — French bulldog PS에서 RVFWd·RAD 증가는 불리, TAPSE는 보호적, intervention 자체는 생존 개선 불확실 (후향적 연구, n=113)
+- [[papers/2026-43128470-radiographic-lae-measurements-cats-cardiomyopathy]] — 고양이 VHS·LA-VHS·VLAS·RLAD 재현성 양호하나 VHS·RLAD는 관찰자 간 차이, moderate-to-severe LAE AUC 0.73-0.83로 단독 진단에는 불충분 (후향적 연구, n=86)
 - [[papers/2026-43080578-pimobendan-tricuspid-valve-dysplasia]] — TVD 개에서 pimobendan 투여 후 normalized RV diameter·tricuspid annulus 감소, 다른 우심 지표는 불변 (후향적 연구, n=10)
 - [[papers/2026-43080212-pericardial-effusion-tamponade-multicentric-lymphoma]] — 흉강·심낭 삼출과 tamponade로 발현한 multicentric lymphoma, pericardiocentesis cytology로 진단 (증례보고, n=1)
 - [[papers/2026-43094008-carotid-aortic-vti-unsedated-dogs]] — 무진정 개에서 CCA-VTI가 Ao-VTI와 상관(r=0.70)하나 개체 변동으로 대체 불가 (전향적 연구, n=51)
