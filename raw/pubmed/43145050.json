@@ -1,0 +1,41 @@
+{
+  "pmid": "43145050",
+  "title": "Keratoplasty Using Porcine Acellular Stroma (VisuVet) in Dogs Evaluated by Optical Coherence Tomography: A Case Series.",
+  "journal": "Veterinary ophthalmology",
+  "year": "2027",
+  "authors": [
+    "Fábio L da C Brito",
+    "Maria Fernanda X S Rocha",
+    "Melina Cavalcante Gomes",
+    "Luiz C Dembogurski"
+  ],
+  "doi": "10.1111/vop.70313",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145050/",
+  "abstract": "OBJECTIVE: To evaluate the clinical and optical coherence tomography (OCT) outcomes of keratoplasty using an acellular porcine stroma (VisuVet) in dogs with deep corneal defects.\n\nMATERIALS AND METHODS: Medical records of client-owned dogs with deep stromal ulcers or descemetoceles that underwent grafting with VisuVet acellular porcine stroma (APS) between January and December 2024 and had at least 4 weeks follow-up were retrospectively reviewed. Data collected included breed, age, ulcer characteristics, graft dimensions, time to vascularization and re-epithelialization, postoperative complications, and visual outcome. Optical coherence tomography was used to assess epithelial integrity, graft-host interface reflectivity, and stromal integration.\n\nRESULTS: Six dogs met the inclusion criteria. Median graft thickness was 425 μM (250-450 μM). Median time to onset of graft vascularization was 15 days (15-28 days). Median time to complete corneal re-epithelialization was 23 days (15-28 days). Although two grafts failed, one healed via granulation tissue formation, and the other did not undergo further surgical intervention, though the affected area remained thin. Optical coherence tomography revealed preserved epithelial integrity, mild-to-moderate graft-host interface reflectivity; there was complete stromal integration in 4 out of 6 eyes. A persistent hyperreflective interface line was identified in five cases, suggesting satisfactory graft incorporation or fibrosis.\n\nCONCLUSION: Optical coherence tomography offered a means to document graft-host interface and epithelial dynamics in a series of cases of canine corneal reconstruction with APS including two graft failures. Larger, controlled prospective studies are needed to better understand the behavior of the graft and recipient cornea.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Dogs",
+    "Tomography, Optical Coherence",
+    "Dog Diseases",
+    "Female",
+    "Retrospective Studies",
+    "Corneal Transplantation",
+    "Male",
+    "Corneal Diseases",
+    "Swine",
+    "Corneal Stroma",
+    "Corneal Ulcer"
+  ],
+  "keywords": [
+    "OCT",
+    "canine cornea",
+    "corneal graft",
+    "corneal reconstruction",
+    "corneal ulcer",
+    "porcine extracellular matrix"
+  ],
+  "fetched_on": "2026-12-14"
+}

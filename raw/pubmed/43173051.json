@@ -1,0 +1,39 @@
+{
+  "pmid": "43173051",
+  "title": "Prediction of stage B2 myxomatous mitral valve disease without an echocardiogram in dogs using a combination of clinical and radiographic variables: a retrospective multicenter study.",
+  "journal": "Journal of veterinary cardiology : the official journal of the European Society of Veterinary Cardiology",
+  "year": "2026",
+  "authors": [
+    "S G Gordon",
+    "B F Wilson",
+    "J P Vitt",
+    "A B Saunders",
+    "S Wesselowski",
+    "S E Achen",
+    "R C Fries",
+    "R L Winter",
+    "J D Rhinehart",
+    "I S Samper",
+    "A H Estrada",
+    "J A Carlson",
+    "D Matthews",
+    "S Katodani",
+    "K Cusak",
+    "B Janacek"
+  ],
+  "doi": "10.1016/j.jvc.2026.11.004",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173051/",
+  "abstract": "INTRODUCTION/OBJECTIVES: Pimobendan prolongs the preclinical period of myxomatous mitral valve disease (MMVD) in dogs with cardiomegaly consistent with stage B2. Echocardiography is the gold standard for staging but is not always available. We aimed to identify vertebral heart size (VHS) and vertebral left atrial size (VLAS) cutoffs and develop multivariable models to predict echocardiographic cardiomegaly consistent with stage B2.\n\nANIMALS, MATERIALS AND METHODS: Physical examination and demographic data and clinical stage of MMVD (B1, B2, C, D) were extracted from electronic medical records of 896 client-owned dogs diagnosed with MMVD by echocardiography. Dogs were classified as group 1 (short-axis left atrial-to-aortic ratio [LA:Ao] <1.6 or normalized left ventricular internal dimension in diastole [LVIDDn] <1.7) or group 2 (LA:Ao ≥ 1.6 and LVIDDn ≥ 1.7). Right lateral radiographs were used to measure VHS and VLAS. Receiver operating characteristic, multivariable logistic regression, and decision tree analysis were performed.\n\nRESULTS: Vertebral heart size, VLAS, and their sum (VHS+VLAS) discriminated between group 1 and group 2, with areas under the curve of 0.815, 0.823, and 0.847 respectively. Murmur grade, VLAS, VHS, and age were retained in the multivariable models.\n\nSTUDY LIMITATIONS: Because this retrospective study included only dogs evaluated in referral hospitals, findings may not fully generalize to primary care settings.\n\nCONCLUSIONS: Vertebral heart size and VLAS can help identify dogs with echocardiographic cardiomegaly consistent with stage B2 MMVD stage assignment, and combining these measurements with murmur grade and age improves predictive accuracy.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "Canine",
+    "Degenerative",
+    "Heart failure",
+    "Vertebral heart size",
+    "Vertebral left atrial size"
+  ],
+  "fetched_on": "2026-12-14"
+}

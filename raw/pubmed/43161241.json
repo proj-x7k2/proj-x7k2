@@ -1,0 +1,45 @@
+{
+  "pmid": "43161241",
+  "title": "Routine Urinalysis Assessment After Recent MRI Using a Gadolinium-Based Contrast Agent: A Prospective Paired Study in 30 Dogs Without Advanced Kidney Disease.",
+  "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
+  "year": "2027",
+  "authors": [
+    "Rémi Bellon",
+    "Julien Fritz",
+    "Benoit Rannou",
+    "Swann Barthe",
+    "Elsa Edery",
+    "Delphine Rault"
+  ],
+  "doi": "10.1111/vru.70290",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43161241/",
+  "abstract": "Gadolinium-based contrast agents (GBCAs) are widely used in veterinary magnetic resonance imaging (MRI) to enhance tissue contrast. Although their renal elimination is well established, their potential impact on urinalysis parameters remains undocumented in veterinary medicine. This study aims to evaluate potential changes in urinary parameters in dogs undergoing recent contrast-enhanced MRI under general anesthesia. Thirty dogs referred for MRI were prospectively included. Urine samples were collected via cystocentesis before and after intravenous GBCA injection. Urinalysis included dipstick analysis, specific gravity (USG), protein-to-creatinine ratio (UPCR), and urine sediment examination. Statistical comparisons used paired tests, with p < 0.05 as the significance threshold. The median interval between cystocenteses was 60 minutes (range, 35-100 minutes), and between IV gadoterate meglumine administration and the second cystocentesis was 15 minutes (range, 10-30 minutes). Two parameters showed statistically significant variations. Urinary pH decreased slightly after injection, from a mean of 6.67 ± 1.04 before injection to 6.52 ± 1.08 after injection (p = 0.048). Additionally, dipstick hematuria increased, with red blood cells detected in 73.33% of dogs after the second cystocentesis, compared to 43.33% before injection (p = 0.016). This increase was considered most likely related to repeated cystocenteses. No statistically significant differences were detected for the other urinary parameters. These findings suggest that routine urinalysis performed on urine collected by cystocentesis within 30 minutes after contrast-enhanced MRI using gadoterate meglumine can be interpreted, with no major short-term changes detected in most urinary parameters, while taking into account a slight decrease in urinary pH.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Dogs",
+    "Contrast Media",
+    "Female",
+    "Urinalysis",
+    "Magnetic Resonance Imaging",
+    "Prospective Studies",
+    "Organometallic Compounds",
+    "Male",
+    "Gadolinium",
+    "Meglumine",
+    "Dog Diseases",
+    "Urinary Sediment Analysis",
+    "Kidney Diseases"
+  ],
+  "keywords": [
+    "contrast media",
+    "cystocentesis",
+    "dog",
+    "gadolinium‐based contrast agent",
+    "magnetic resonance imaging",
+    "urinalysis"
+  ],
+  "fetched_on": "2026-12-14"
+}

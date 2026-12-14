@@ -1,0 +1,30 @@
+{
+  "pmid": "43172894",
+  "title": "Establishment of Sedation Threshold Scores for Different Procedures in Domestic Rabbits (Oryctolagus cuniculus) and French Translation of the Rabbit Sedation Scale Using Cross-Cultural Adaptation.",
+  "journal": "Journal of the American Association for Laboratory Animal Science : JAALAS",
+  "year": "2026",
+  "authors": [
+    "Juliette Raulic",
+    "Renata H Pinho",
+    "Ophélie Cojean",
+    "Florent Modesto",
+    "Edouard Maccolini",
+    "Julie A Hébert",
+    "Kelsey R Chapman",
+    "Claire Vergneau-Grosset",
+    "Daniel Pang"
+  ],
+  "doi": "10.30802/AALAS-JAALAS-26-105",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172894/",
+  "abstract": "Sedation is a procedure commonly performed in rabbits. Although a validated sedation scale for rabbits exists, threshold scores have not yet been established. This multicentric study assessed client-owned rabbits undergoing sedation for intravenous catheter placement and diagnostic imaging using a validated rabbit sedation scale. The scale, originally validated in English, was translated into French using cross-cultural adaptation to ensure consistent use in French-speaking clinics. Sedation was scored by veterinarians and registered veterinary technicians, who also provided a binary response ('yes' and 'no') indicating whether the level of sedation was sufficient to proceed with the planned procedure or whether additional sedative administration was required. Threshold scores were determined for intravenous catheter placement, with separate thresholds calculated for auricular and cephalic vein catheterization, and for radiography and ultrasonography procedures. The Youden index was used to identify optimal threshold scores, and the area under the curve (AUC) was calculated to evaluate the discriminatory ability of the scale to distinguish between adequate and inadequate sedation for each procedure. Identified threshold scores and corresponding AUC values were 11 of 20 and 0.79 for general intravenous catheter placement, 8 of 20 and 0.82 for cephalic placement, and 14 of 20 and 0.83 for auricular vein catheterization. For diagnostic imaging, threshold scores and AUC values were 8 of 20 and 0.99 for radiography and 13 of 20 and 0.74 for ultrasonography. A higher level of sedation was required for auricular vein catheterization compared with cephalic vein catheterization, and ultrasonography required a higher level of sedation than radiography. The identified threshold scores may assist researchers, veterinarians, and animal care staff in determining the appropriate level of sedation required for intravenous catheter placement and diagnostic imaging in rabbits.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "AUC, area under the curve",
+    "T1, translation 1",
+    "T2, translation 2"
+  ],
+  "fetched_on": "2026-12-14"
+}

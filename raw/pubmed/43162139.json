@@ -1,0 +1,44 @@
+{
+  "pmid": "43162139",
+  "title": "Lung ultrasound - where are we now: a review.",
+  "journal": "Journal of the South African Veterinary Association",
+  "year": "2026",
+  "authors": [
+    "C Swanepoel",
+    "A Mouton",
+    "J C Coetzee",
+    "S Govender",
+    "M L Harris",
+    "A Pimosenco",
+    "J P Schoeman"
+  ],
+  "doi": "10.36303/JSAVA.757",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43162139/",
+  "abstract": "Lung ultrasound (LUS) is a rapidly evolving imaging modality in small animal practice, which is increasingly applied in emergency and nonemergency settings. Veterinary adaptations like Veterinary Bedside Lung Ultrasound Exam (Vet BLUE) and Thoracic Focused Assessment with Sonography for Trauma (TFAST) have transformed bedside assessment of respiratory distress, trauma, and cardiopulmonary disease, following its widespread use in human medicine and standardised protocols such as Bedside Lung Ultrasound Exam (BLUE). This narrative review evaluates current applications of LUS in small animals, compares its diagnostic utility with thoracic radiography (TRX) and computed tomography (TCT), and highlights limitations and future directions. Relevant veterinary and human medicine literature published between 1980 and 2025 was reviewed, focusing on diagnostic protocols, artifacts, scoring systems, and comparative studies of imaging modalities. Lung ultrasound offers a portable, safe, and radiationfree alternative to TRX and TCT, with superior sensitivity for peripheral lesions and rapid point-of-care assessment. It detects a wide range of pathologies including pulmonary oedema, effusions, pneumonia, neoplasia, contusions, and thromboemboli. Standardised protocols enable completion within minutes, while pathological artifacts (e.g. B-lines, shred sign, tissue sign) and scoring systems support real-time diagnosis and disease severity assessment. Lung ultrasound complements thoracic radiography by excelling in certain scenarios such as pleural effusion detection, despite inherent limitations in deep lesion visualisation and operator dependency. Lung ultrasound is emerging as a frontline imaging modality in small animal emergency, cardiology, and critical care. Its accessibility, diagnostic accuracy, and adaptability support broader integration into veterinary practice, though further research is needed to refine protocols and expand applications.",
+  "publication_types": [
+    "Journal Article",
+    "Review"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Ultrasonography",
+    "Lung Diseases",
+    "Lung",
+    "Dogs",
+    "Point-of-Care Systems",
+    "Dog Diseases",
+    "Cats",
+    "Cat Diseases"
+  ],
+  "keywords": [
+    "artifacts",
+    "lung ultrasound score",
+    "neoplasia",
+    "pneumonia",
+    "pneumothorax",
+    "thoracic computed tomography",
+    "thoracic point-of-care ultrasound",
+    "thoracic radiography"
+  ],
+  "fetched_on": "2026-12-14"
+}

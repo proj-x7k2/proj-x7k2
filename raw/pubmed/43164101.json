@@ -1,0 +1,39 @@
+{
+  "pmid": "43164101",
+  "title": "Relationship Between Abdominal Fat Percentage and Contrast Enhancement of Intra-Abdominal Organs in Feline Contrast-Enhanced Computed Tomography: A Retrospective Observational Study.",
+  "journal": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
+  "year": "2027",
+  "authors": [
+    "Tomohiro Bandai",
+    "Haruka Kouzuki",
+    "Tomohiro Nakayama"
+  ],
+  "doi": "10.1111/vru.70274",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164101/",
+  "abstract": "Contrast enhancement in computed tomography (CT) is influenced by physiologic variables, including body composition. Because adipose tissue contributes proportionally less to circulating blood volume than lean tissue, total body weight-based iodinated contrast dosing may not accurately reflect effective contrast distribution volume in obese patients. This retrospective observational study evaluated the association between abdominal fat percentage (AFP) and contrast enhancement of intra-abdominal organs in 23 client-owned cats undergoing contrast-enhanced CT. AFP was calculated as abdominal fat volume divided by total abdominal volume (%). Associations between AFP and attenuation parameters were assessed using Spearman's rank correlation, with robust regression as a secondary analysis. In addition, ΔHU values for each organ and phase were dichotomized at the median (12 vs. 11 cats), and AFP was compared using the Mann-Whitney U test. AFP showed moderate positive correlations with splenic attenuation and contrast enhancement across phases (ρ range, 0.420-0.473, p < 0.05 in unadjusted analyses) and with hepatic arterial-phase attenuation (ρ = 0.430, p = 0.041). Median-based comparisons demonstrated nominally higher AFP in cats with greater splenic portal-phase (p = 0.034) and equilibrium-phase (p = 0.039) enhancement, whereas no nominally significant differences in AFP were identified between higher and lower enhancement groups for hepatic or renal ΔHU. These findings suggest that greater adiposity was associated with increased organ contrast enhancement. Consideration of body composition may help explain enhancement variability, and prospective studies are needed to determine whether alternative dosing strategies improve imaging consistency.",
+  "publication_types": [
+    "Journal Article",
+    "Observational Study, Veterinary"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Cats",
+    "Contrast Media",
+    "Retrospective Studies",
+    "Tomography, X-Ray Computed",
+    "Female",
+    "Abdominal Fat",
+    "Male"
+  ],
+  "keywords": [
+    "abdominal fat",
+    "adipose tissue",
+    "blood volume",
+    "contrast enhancement",
+    "medicine",
+    "rank correlation",
+    "retrospective study",
+    "total body"
+  ],
+  "fetched_on": "2026-12-14"
+}

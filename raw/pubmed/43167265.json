@@ -1,0 +1,25 @@
+{
+  "pmid": "43167265",
+  "title": "EXPRESS: Right ventricular longitudinal systolic function in cats with restrictive versus obstructive respiratory disease.",
+  "journal": "Journal of feline medicine and surgery",
+  "year": "2026",
+  "authors": [
+    "Koichi Shimizu",
+    "Chiaki Saito",
+    "Michio Fujita"
+  ],
+  "doi": "10.1177/1098612X261514585",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167265/",
+  "abstract": "ObjectivesRespiratory diseases may increase pulmonary vascular resistance through hypoxic pulmonary vasoconstriction and affect right ventricular (RV) function. However, the association between respiratory disease subtype and RV systolic function in cats is unclear. This study evaluated echocardiographic findings suggestive of overt pulmonary hypertension (PH) and compared longitudinal RV systolic function between cats with restrictive lung disease (RLD) and obstructive airway/lung disease (OALD).MethodsFourteen healthy cats and 16 cats with respiratory disease (6 RLD, 10 OALD) were evaluated. All cats underwent physical examination and transthoracic echocardiography, and indirect blood pressure measurement was attempted in all cats. Cats with respiratory disease additionally underwent thoracic radiography, pulse oximetry and venous blood gas analysis. Longitudinal RV systolic function was assessed using tricuspid annular systolic velocity (RVs') and tricuspid annular plane systolic excursion (TAPSE).ResultsNone of the cats showed a combination of echocardiographic findings suggestive of overt PH. Venous blood gas parameters and SpO2 did not differ significantly between RLD and OALD groups. RVs' differed among the three groups (Welch's one-way ANOVA, p < 0.001) and was lower in RLD cats than in healthy cats (p = 0.001). TAPSE also differed among the three groups (one-way ANOVA, p = 0.033) and was lower in RLD cats than in healthy cats (p = 0.026). No significant differences in RVs' or TAPSE were observed between the RLD and OALD groups. No significant differences were observed among groups in right atrial diameter, RV outflow tract acceleration time, acceleration time-to-ejection time ratio or RV velocity time integral.Conclusions and relevanceIn the absence of echocardiographic findings suggestive of overt PH, cats with RLD had lower RVs' and TAPSE than healthy cats. Subtle alterations in longitudinal RV systolic function may occur in cats with RLD even without overt PH, although their clinical significance remains uncertain.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "obstructive airway/lung disease",
+    "pulmonary hypertension",
+    "restrictive lung disease",
+    "right ventricular function"
+  ],
+  "fetched_on": "2026-12-14"
+}

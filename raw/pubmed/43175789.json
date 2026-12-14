@@ -1,0 +1,32 @@
+{
+  "pmid": "43175789",
+  "title": "Acid-Base, Electrolyte, and Echocardiographic Profiles in Cats with Stage C Hypertrophic Cardiomyopathy and Their Association with Cardiac Mortality.",
+  "journal": "Animals : an open access journal from MDPI",
+  "year": "2026",
+  "authors": [
+    "Amir Naseri",
+    "Merve Ider",
+    "Hatice Betul Sahin",
+    "Seyhun Selcen Ozvar",
+    "Murat Kaan Durgut",
+    "Suleyman Serhat Iyigun",
+    "Berra Balci",
+    "Enes Akyuz"
+  ],
+  "doi": "10.1186/s12871-023-02138-5",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43175789/",
+  "abstract": "This study compared venous blood gas, lactate, and electrolyte profiles between healthy cats and cats with Stage C hypertrophic cardiomyopathy (HCM) and investigated their relationships with echocardiographic findings and three-month cardiac mortality. Fifty client-owned cats (40 with Stage C HCM and cardiogenic pulmonary edema; 10 healthy controls) were prospectively enrolled. Laboratory and echocardiographic variables were compared between groups, and factors associated with mortality were evaluated. Cats with HCM had lower venous pH and higher PvCO2 than controls, whereas other laboratory variables did not differ significantly. Left atrial enlargement, impaired diastolic indices, and higher LVOT Vmax were observed in HCM cats, while no laboratory-echocardiographic correlations remained significant after correction for multiple comparisons. Fourteen cats died of cardiac causes during follow-up, and arterial thromboembolism (ATE) was associated with higher mortality (OR, 7.56; p = 0.007). In the primary multivariable model, lower HCO3- and higher LVOT Vmax were associated with mortality. After adjustment for concurrent ATE, LVOT Vmax remained associated with mortality (p = 0.007), whereas the association with HCO3- was attenuated (p = 0.067). Cats with Stage C HCM exhibited altered venous pH and PvCO2, while HCO3- showed an ATE-dependent association with mortality and LVOT Vmax remained a potentially useful prognostic indicator.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [],
+  "keywords": [
+    "arterial thromboembolism",
+    "bicarbonate",
+    "cardiogenic pulmonary edema",
+    "echocardiography",
+    "left ventricular outflow tract velocity",
+    "venous blood gas analysis"
+  ],
+  "fetched_on": "2026-12-14"
+}

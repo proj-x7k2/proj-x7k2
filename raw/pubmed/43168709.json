@@ -1,0 +1,46 @@
+{
+  "pmid": "43168709",
+  "title": "Development of a standardized and reproducible osteochondral transplantation model in the femoral condyle of rats.",
+  "journal": "Frontiers in immunology",
+  "year": "2026",
+  "authors": [
+    "Yongsheng Ma",
+    "Fan Yang",
+    "Donglin Wang",
+    "Zehao Li",
+    "Xingguang Hou",
+    "Qian Li",
+    "Qitai Lin",
+    "Meiming Li",
+    "Fan Wang",
+    "Xiaoqing Hu",
+    "Wangping Duan",
+    "Xiaochun Wei"
+  ],
+  "doi": "10.1016/j.jot.2015.10.001",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43168709/",
+  "abstract": "BACKGROUND: Current osteochondral allograft (OCA) transplantation studies mainly rely on large animal and rabbit models. However, these models present substantial constraints for preliminary screening and high-throughput mechanistic investigations because of higher costs, considerable ethical burdens, and technical challenges associated with genetic manipulation. This study reports a standardized and reproducible OCA model in rats.\n\nMETHODS: A dedicated non-powered micro-osteochondral transplantation instrument system-comprising a pointed-bottom bone reamer, a flat-bottom bone reamer, a graft acquisition device, and a calibrated depth-measuring pushrod-was engineered and fabricated. Anatomical parameters of the trochlea and medial femoral condyle (MFC) in rats were quantitatively measured via vernier calipers and histology to determine standardized dimensions for donor grafts and recipient defects. Standardized osteochondral transplantation was performed at both anatomical sites, with grafts and recipient beds fixed at 1.6 mm in diameter and 1.0 mm in depth. Graft-recipient congruity, defect filling, and structural integration were evaluated longitudinally at 4, 8, and 12 weeks postoperatively using macroscopic observation, micro-CT, and histological staining, with empty defects serving as controls.\n\nRESULTS: Standardized rat osteochondral transplantation models were successfully established at two distinct anatomical regions: the trochlear groove (distal one-third to one-half region) and the MFC weight-bearing area. The peak step height between the transplanted graft and adjacent host cartilage was 22.94% of the MFC cartilage thickness, meeting the predefined structural congruity criterion (<25%). Micro-CT and histological analyses confirmed complete defect filling with anatomical surface contouring in the transplantation cohorts. Over 12 weeks of postoperative tracking, the transplantation groups exhibited significantly superior structural repair, hyaline matrix preservation, and subchondral reconstruction compared to the defect-only controls. Furthermore, the OCA model in rats reproduced key structural features observed clinically, including incomplete lateral integration at the graft-host interface and subchondral cyst formation.\n\nCONCLUSION: A specialized micro-instrumentation system was developed to establish a standardized and reproducible knee OCA model in rats. This platform provides an accessible, robust small-animal foundation to investigate graft transformation and biological fate, local graft-host immune microenvironments, and tissue-engineered regenerative therapies.",
+  "publication_types": [
+    "Journal Article"
+  ],
+  "mesh_terms": [
+    "Animals",
+    "Femur",
+    "Rats",
+    "Bone Transplantation",
+    "Cartilage, Articular",
+    "Male",
+    "Transplantation, Homologous",
+    "X-Ray Microtomography",
+    "Disease Models, Animal"
+  ],
+  "keywords": [
+    "cartilage repair",
+    "graft-host integration",
+    "osteochondral transplantation",
+    "surgical instrument",
+    "translational medicine",
+    "weight-bearing region"
+  ],
+  "fetched_on": "2026-12-14"
+}
