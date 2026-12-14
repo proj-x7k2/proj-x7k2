@@ -1,7 +1,7 @@
 ---
 title: "뇌·두개내 영상"
 scope: "뇌, 뇌신경, 두개내 병변"
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 # 뇌·두개내 영상
 
@@ -58,6 +58,9 @@ Meningioma 개 6마리에서 수술 6~24시간 전 ICG(중앙값 4.5 mg/kg)를 �
 ### Non-infectious meningoencephalitis(NIME) 아형 감별
 조직병리로 확진된 NIME 개 196마리(GME 37%, necrotizing encephalitis(NE) 34%, 기타 29%)의 다기관 후향적 연구에서 CSF leukocyte count는 GME에서 높았으나 208/μl cut-off의 GME 검출은 민감도 46.4%·특이도 78.5%에 그쳤고 우세 세포종은 아형과 일치하지 않았다 ([[papers/2026-43128563-nime-subtypes-clinical-differentiation-dogs|Nessler 2026]]; 후향적 연구, n=196). NE 감별은 체중에 forebrain 증상과 MRI 소견(FLAIR hypointense lesion, cerebellum·brainstem·spinal cord 침범)을 더하면 AUC 0.710에서 0.823으로 유의하게 향상되었다(p=0.024). CSF를 분석한 개 중 MRI와 CSF가 모두 정상인 경우는 없어, 두 검사가 동시에 정상이면 NIME 진단을 재고하라는 것이 저자들의 결론이다 — 조직병리 확진례만 포함한 단일 후향적 연구로 외부 검증이 없어 제한적 근거. MRI 소견이 구조적 병변 확인에 기여하는 PD(위 항목)와 달리, NIME에서는 MRI가 아형 추정의 한 요소로 쓰인다.
 
+### Acute leukemia 개의 intracranial·spinal subarachnoid hemorrhage
+Acute leukemia와 severe thrombocytopenia(16 K/μL)를 가진 15세 Shih Tzu 1예에서 신경학적 결손 없이 severe cervical pain이 주증상이었고, MRI에서 intracranial·cervical subarachnoid space 전반의 T2-weighted·T1-weighted·T2-FLAIR diffuse hyperintensity와 뚜렷한 T2* signal void가 확인되어 subarachnoid hemorrhage로 판단되었다 ([[papers/2026-43165587-subarachnoid-hemorrhage-acute-leukemia-dog|Lee 2026]]; 증례보고, n=1). 임상 악화로 안락사되어 조직학적 확진은 없다. 앞의 ITP 동반 subdural hemorrhage 증례와 함께 혈소판 감소 환자의 두개내 출혈에서 T2*-weighted sequence가 출혈 확인에 쓰였다는 공통점이 있으나 — 두 건 모두 단일 증례에 근거한 제한적 근거.
+
 ## 상충되는 근거
 (아직 없음)
 
@@ -79,10 +82,12 @@ Meningioma 개 6마리에서 수술 6~24시간 전 ICG(중앙값 4.5 mg/kg)를 �
 - 혈소판 감소 개에서 subdural/extra-axial hemorrhage의 MRI 소견이 시기별로 어떻게 변하는지, T2*-GRE가 조기 발견에 얼마나 기여하는지는 증례 1예(부검 확진 없음)로는 알 수 없다.
 - ICG fluorescence-guided surgery가 meningioma 절제 정도·재발·생존을 non-FGS 수술 대비 개선하는지, 술후 MRI의 reactive rim과 잔존 종양을 구분하는 기준은 6예 증례군으로는 알 수 없다.
 
+- Thrombocytopenia 개에서 신경학적 결손 없는 severe neck pain의 원인으로 subarachnoid hemorrhage가 얼마나 흔한지, 척수·뇌 전체 MRI의 적응증은 증례 1예로 알 수 없다.
 - sIHS에서 MRI 병변 용적의 구체적 cut-off와 소견(시퀀스별 신호, 원인 감별)이 예후를 예측하는지, 재출혈 위험은 25마리 후향적 연구로는 알 수 없다.
 - PD 개에서 MRI를 생략했을 때 놓칠 수 있는 구조적 병변의 빈도, 그리고 MRI가 필요한 환자를 가려낼 위험인자(연령, 발작 양상 등)는 MRI를 시행한 104마리 후향적 연구로는 알 수 없다.
 
 ## 관련 논문
+- [[papers/2026-43165587-subarachnoid-hemorrhage-acute-leukemia-dog]] — Acute leukemia 개에서 severe cervical pain, MRI(T2* void)로 intracranial·cervical subarachnoid hemorrhage 진단 (증례보고, n=1)
 - [[papers/2026-43128563-nime-subtypes-clinical-differentiation-dogs]] — NIME 196예에서 체중·forebrain 증상·MRI 조합이 NE 감별 향상(AUC 0.823), CSF 세포 수는 아형 구분에 불충분 (후향적 연구, n=196)
 - [[papers/2026-42786736-meningioma-pseudocyst-cats]] — 고양이 meningioma 4예에서 pseudocystic fluid accumulation 동반, microcystic형 1예 최초 보고 (증례군, n=4)
 - [[papers/2026-42730678-low-field-mri-canine-brain]] — 0.05T 저자장 MRI, hydrocephalus 평가 가능성 (실험 연구, n=23)

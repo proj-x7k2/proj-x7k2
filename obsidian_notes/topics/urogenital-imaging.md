@@ -1,7 +1,7 @@
 ---
 title: "비뇨생식기 영상"
 scope: "신장, 요관, 방광, 전립선, 생식기"
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 # 비뇨생식기 영상
 
@@ -37,7 +37,11 @@ IRIS stage 3 CKD와 paraneoplastic polycythemia를 가진 11세 고양이의 좌
 ### 개 primary ureteral neoplasia의 영상 평가
 간헐적 복통과 반복적 hematuria를 보인 14세 Belgian Malinois에서 초음파로 우측 ureter의 mass-like enlargement가 확인되어 종양이 의심되었고, creatinine·SDMA는 정상이었다 ([[papers/2026-43126158-primary-mixed-ureteral-neoplasia-dog|Fontaine 2026]]; 증례보고, n=1). 흉부·복부 CT에서 전이 소견이 없어 right ureteronephrectomy를 시행했고, 조직병리는 carcinoma·spindle cell variant·epithelial mesenchymal transition 성분의 malignant mixed neoplasm이었으며 11개월간 복부 초음파 추적에서 전이 소견이 없었다 — 단일 증례에 근거한 제한적 근거. 신기능 지표가 정상이어도 ureter 종양이 있을 수 있다는 점과, 수술 전 CT가 병기 판단에 쓰였다는 점이 이 증례의 영상 측면이다.
 
+### 고양이 태아의 prenatal ultrasonography: limb-body wall complex
+Dystocia 2세 Persian queen의 응급 transabdominal ultrasonography에서 심박이 있는 태아 2마리가 확인되었고 한 태아에서 abdominal wall disruption·장기 evisceration, pleural effusion에 의한 폐 압박, hindlimb deformity가 보였다 ([[papers/2026-43168952-prenatal-ultrasound-limb-body-wall-cat|Mankong 2026]]; 증례보고, n=1). 제왕절개로 태어난 3마리 모두 evisceration과 arthrogryposis·phocomelia 등을 보여 limb-body wall complex에 합당했고, 저자들은 고양이 태아의 complex body wall anomaly에 대한 첫 prenatal ultrasonographic diagnosis라고 밝혔다. 초음파에서 확인된 태아 수(2)와 출생 수(3)가 달랐다는 점에서 prenatal US의 한계도 시사되며 — 단일 증례에 근거한 제한적 근거.
+
 ## 남은 질문
+- 고양이 prenatal ultrasonography가 선천성 기형을 검출하는 민감도와 적절한 검사 시기는 증례 1예로 알 수 없다.
 - 고양이 renal tumor에서 MWA의 국소 종양 조절·생존 이득과 적절한 종양 크기·위치 기준, probe tract abscess 예방법은 단일 증례로는 알 수 없다.
 - 개 ureter 종양의 초음파·CT 특징(ureter 직경, enhancement 양상)과 양성 ureter 병변과의 감별 기준은 증례 1예이며 초록에 영상 소견이 구체적으로 제시되지 않아 알 수 없다.
 - 고양이 CKD에서 renal length·medullary thickness의 구체적 cut-off와 AUC, 숙련 관찰자 간 재현성, 연령·체중 보정 참고구간은 초록으로 알 수 없다.
@@ -51,6 +55,7 @@ IRIS stage 3 CKD와 paraneoplastic polycythemia를 가진 11세 고양이의 좌
 - 자궁각 torsion에서 CT의 bilateral whirl sign·peripheral rim enhancement 소견의 민감도·특이도는 증례 축적이 더 필요하다.
 
 ## 관련 논문
+- [[papers/2026-43168952-prenatal-ultrasound-limb-body-wall-cat]] — 고양이 태아 limb-body wall complex의 prenatal ultrasonographic diagnosis, 출생 후 gross 소견과 대응 (증례보고, n=1)
 - [[papers/2026-42772030-shear-wave-elastography-testicular-stiffness-cats]] — 건강한 고양이 고환의 2D-SWE 기준값, 좌우·부위·ROI 방식 간 유의한 차이 없음 (전향적 연구, n=19)
 - [[papers/2026-42759150-2d-swe-elastography-pyometra-uterus-liver]] — 2D-SWE로 CEH-P 개의 자궁벽 탄성도 상승 확인, 간 탄성도로 전신 영향도 평가 (전향적 연구, n=49)
 - [[papers/2026-42757221-hydrocolpos-vaginal-atresia-dog]] — 외상 의심 vaginal atresia에 의한 hydrocolpos, CT·vaginoscopy·retrograde cystography로 진단 (증례보고, n=1)

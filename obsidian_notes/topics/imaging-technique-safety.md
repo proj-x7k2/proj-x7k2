@@ -1,7 +1,7 @@
 ---
 title: "촬영 기법·안전"
 scope: "프로토콜, 조영제, 방사선 선량, 영상 품질"
-updated: 2026-11-30
+updated: 2026-12-14
 ---
 # 촬영 기법·안전
 
@@ -30,7 +30,15 @@ CT, MRI, ultrasonography, fluoroscopy를 수술 계획·navigation에 결합하�
 ### Cone beam CT(CBCT)의 적용과 한계
 CBCT에 대한 종설에서, CBCT는 소동물·말·토끼 같은 special species의 dentistry에서 intraoral radiography를 보완하거나 때로는 대체할 수 있고, 작은 field of view에서 mineralized structure의 spatial resolution이 conventional multidetector CT보다 우수하다고 정리했다. 반면 motion artifact에 매우 취약하고 soft tissue 평가는 불량하다 ([[papers/2026-43086096-cbct-veterinary-comparison-applications|Tolliver 2026]]; 종설, 초록 기반). 정량 성능 자료는 초록에 없어 — 제한적 근거. 움직임 통제 방법은 [[topics/sedation-restraint-imaging]]의 토끼 CT 보정 근거와 함께 볼 수 있다.
 
+### 체지방과 조영 CT enhancement
+조영 CT를 받은 고양이 23마리의 후향적 관찰 연구에서 abdominal fat percentage(AFP)는 spleen attenuation·enhancement와 전 phase에서 moderate positive correlation(ρ 0.420-0.473; 비보정 p<0.05)을, hepatic arterial-phase attenuation과도 상관(ρ=0.430, p=0.041)을 보였으나 hepatic·renal ΔHU 비교에서는 AFP 차이가 확인되지 않았다 ([[papers/2027-43164101-abdominal-fat-contrast-enhancement-feline-ct|Bandai 2027]]; 후향적 연구, n=23). 체중 기반 요오드 조영제 용량이 비만 고양이의 effective distribution volume을 반영하지 못할 가능성을 시사하지만, 일부 결과는 nominal 유의성이고 대체 용량 전략은 평가되지 않은 탐색적 — 제한적 근거.
+
+### MRI 조영제(GBCA)와 urinalysis
+MRI를 받은 개 30마리의 전향적 paired 연구에서 gadoterate meglumine 투여 후 10-30분(중앙값 15분)에 cystocentesis로 얻은 urinalysis는 USG, UPCR, sediment 등 대부분의 지표가 변하지 않았고, urinary pH가 평균 6.67에서 6.52로 약간 감소했다(p=0.048) ([[papers/2027-43161241-urinalysis-after-gadolinium-mri-dogs|Bellon 2027]]; 전향적 연구, n=30). Dipstick hematuria 증가(43.3%→73.3%, p=0.016)는 반복 cystocentesis 때문일 가능성이 높다고 해석되었으나 조영제 없이 반복 천자한 대조군이 없어 귀속은 추정이다. Advanced kidney disease 개는 제외되었고 단기 변화만 관찰한 — 제한적 근거. (신장 관련 소견은 [[topics/urogenital-imaging]] 참고.)
+
 ## 남은 질문
+- 체지방에 따른 조영 enhancement 차이가 실제로 조영제 용량을 체지방 보정(예: lean body weight 기준)으로 바꿨을 때 enhancement 일관성을 개선하는지, 개에서도 같은지는 n=23 후향적 연구로 알 수 없다.
+- GBCA 투여 후 30분 이후의 urinalysis 변화, advanced kidney disease가 있는 개, gadoterate 외 제제에서의 영향은 알 수 없다.
 - CBCT가 intraoral radiography·multidetector CT 대비 치과·턱 병변 진단 정확도를 실제로 얼마나 개선하는지, 소동물에서 motion artifact를 줄이는 진정·보정 조건은 초록만으로는 알 수 없다.
 - XR 기반 수술 계획·navigation이 수술 결과를 실제로 개선하는지, 고양이에서도 적용 가능한지는 전향적 임상 연구가 없어 알 수 없다.
 - 조영 CT 중 관찰된 순차적 CT 소견(esophageal wall edema, 장점막 과다조영증강, renal excretory phase 소실 등)이 실제로 조영제 과민반응을 예측하는 민감도·특이도는 단일 증례로는 알 수 없다.
@@ -42,6 +50,8 @@ CBCT에 대한 종설에서, CBCT는 소동물·말·토끼 같은 special speci
 - Modified Calgary PLUS 기법의 효용이 양압 환기 사체가 아닌 자연호흡 임상 환자에서도 동일하게 재현되는지는 아직 확인되지 않았다.
 
 ## 관련 논문
+- [[papers/2027-43164101-abdominal-fat-contrast-enhancement-feline-ct]] — 고양이 abdominal fat percentage가 높을수록 spleen contrast enhancement가 큰 경향 (후향적 연구, n=23)
+- [[papers/2027-43161241-urinalysis-after-gadolinium-mri-dogs]] — gadoterate meglumine MRI 후 30분 이내 urinalysis는 pH 소폭 감소 외 대부분 해석 가능 (전향적 연구, n=30)
 - [[papers/2026-43086096-cbct-veterinary-comparison-applications]] — CBCT는 치과 mineralized structure 해상도가 우수하나 motion artifact에 취약하고 soft tissue 평가는 불량 (종설)
 - [[papers/2026-42738496-ct-contrast-hypersensitivity-dog]] — 조영 CT 후 순차적 지연영상에서 중증 과민반응 진행 과정 서술 (증례보고, n=1)
 - [[papers/2026-42522404-ssde-canine-abdominal-ct]] — 단일 CT 영상의 DV+LAT 치수만으로 개 abdominal CT의 SSDE를 실용적이고 정확하게 추정 (후향적 연구, n=30)

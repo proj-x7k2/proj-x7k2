@@ -1,5 +1,30 @@
 # 변경 기록
 
+## 2026-12-14 수집 (2차)
+- `data/raw_papers.json` 9편(앞선 2026-12-14 수집 기록의 pmid와 다른 새 목록): 8편 처리, 1편 건너뜀. `raw/pdf/`가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
+- 건너뜀 (`data/skipped.json`에 기록): `43180218`(mast cell neoplasia·hemoperitoneum shock 증례, 영상은 부수적이라 애매하여 제외).
+- 신규 논문 페이지 8편 생성 및 주제 통합:
+  - `43173051`(VHS·VLAS로 stage B2 MMVD 예측, 후향적 n=896) → `cardiac-imaging`.
+  - `43151069`(PDH 개 pituitary tumor FDG-PET/CT 추적, 증례보고 n=1) → `endocrine-imaging` + `nuclear-medicine-imaging`.
+  - `43165587`(acute leukemia 개 subarachnoid hemorrhage MRI, 증례보고 n=1) → `neuro-imaging`.
+  - `43172894`(토끼 sedation scale threshold, 기타) → `sedation-restraint-imaging`.
+  - `43172893`(polyostotic osteomyelitis 2예, 증례보고 n=2) → `musculoskeletal-imaging`.
+  - `43162139`(lung ultrasound 종설) → `thoracic-imaging`.
+  - `43168952`(고양이 태아 LBWC prenatal US, 증례보고 n=1) → `urogenital-imaging`.
+  - `43155764`(ARFI elastography 림프종, 전향적 n=36) → `oncologic-imaging`.
+- 갱신된 주제(각 소제목 신설): cardiac 39→40, endocrine 4→5, nuclear-medicine 4→5, neuro 18→19, sedation-restraint 4→5, musculoskeletal 22→23, thoracic 8→9, urogenital 10→11, oncologic 7→8. 신설 주제 없음.
+- 참고: PubMed 원자료의 DOI가 논문과 맞지 않는 `43151069`, `43165587`, `43168952`, `43155764`는 `doi`를 `""`로 두었음(원자료는 수정하지 않음). `43172894`는 표본 수가 초록에 없어 `sample_size`를 `""`로 둠.
+
+## 2026-12-14 수집
+- `data/raw_papers.json` 10편: 5편 처리, 5편 건너뜀. `raw/pdf/`가 없어 워크플로우 B(전문 반영) 해당 사항 없음.
+- 건너뜀 (`data/skipped.json`에 기록): `43168709`(rat 실험동물 모델, 대상 종 아님), `43145050`(안과 OCT 각막 이식), `43171724`(French Bulldog 척추 기형 algometry, 영상 부수적), `43168493`(atlantoaxial 수술 성적), `43162455`(ARDS APRV 증례, CT는 추적 보조) — 영상이 부수적인 4편은 애매하여 제외.
+- 신규 논문 페이지 5편 생성 및 주제 통합:
+  - `43164101`(고양이 체지방과 조영 CT enhancement, 후향적 n=23), `43161241`(GBCA MRI 후 urinalysis, 전향적 n=30) → `imaging-technique-safety` (소제목 각 신설).
+  - `43172684`(MPL 개의 CT femoral torsion, 후향적) → `musculoskeletal-imaging` (소제목 신설).
+  - `43167265`(호흡기 질환 고양이 RV 기능, n=30), `43175789`(stage C HCM 고양이 예후 지표, 전향적 n=50) → `cardiac-imaging` (소제목 각 신설).
+- 갱신된 주제: `imaging-technique-safety` 8→10, `musculoskeletal-imaging` 21→22, `cardiac-imaging` 37→39. 신설 주제 없음.
+- 참고: PubMed 원자료의 DOI가 논문과 맞지 않는 `43175789`는 `doi`를 `""`로 두었음(원자료는 수정하지 않음). `43164101`·`43161241`은 PubMed 표기 연도(2027)를 그대로 사용.
+
 ## 2026-12-07 점검
 - 논문 158편, 주제 16편 점검. 기계적 문제 없음(끊어진 링크·메타데이터·통제 어휘·양방향 링크·overview 논문 수 모두 정상, 주제-논문 연결 177건 일치). 직접 고친 것 없음.
 - 제안 7건을 `lint-report.md`에 남김(핵의학 이중 연결, `species: []` 1편, 2027년 표기 논문, cardiac 소제목 정리, 자리표시자, 소규모 주제 관찰, DOI 공란).

@@ -1,7 +1,7 @@
 ---
 title: "근골격 영상"
 scope: "관절, 골, 근육, 골종양"
-updated: 2026-11-30
+updated: 2026-12-14
 ---
 # 근골격 영상
 
@@ -47,6 +47,12 @@ Maltese 4마리의 후향적 증례군에서 idiopathic immune-mediated polyarth
 ### Iliopsoas muscle의 morphometric 초음파 프로토콜
 만성 양측 iliopsoas 통증이 있는 소·중형견 17마리에서 muscle origin·belly·lesser trochanter insertion을 3회 반복 측정한 초음파 프로토콜은 ICC 95% CI 하한 ≥0.75, Bland-Altman 일치도 양호로 repeatability가 적절했다 ([[papers/2026-43104872-ultrasound-iliopsoas-photobiomodulation-dogs|Dos Santos 2026]]; 전향적 연구, n=17). 3개월간 photobiomodulation 후 origin·belly의 직교 직경이 유의하게 감소했고(보정 후에도 유지) 통증 점수·ultrasonographic injury grade가 호전되고 hip extension이 증가했으나, 대조군이 없고 rehabilitation 병용 효과를 분리할 수 없으며 inflammation·edema 호전이라는 해석은 추정이다 — 단일군 소규모 연구로 제한적 근거. 저자들은 개에서 iliopsoas의 표준화된 연속 morphometry를 기술한 첫 연구라고 밝혔다.
 
+### Medial patellar luxation 수술 개의 CT femoral torsion
+단일 기관에서 MPL 때문에 femoral corrective osteotomy를 받은 개의 CT 측정에서 평균 femoral torsion(FT)은 French Bulldog(FB) −2.47°, 비-FB bull breed 2.14°, 기타 품종 16.26°였고 평균 aLDFA는 각각 99.86°, 103.64°, 104.50°였다 ([[papers/2026-43172684-femoral-torsion-bull-breeds-patellar-luxation|Oxley 2026]]; 후향적 연구, n=초록에 없음). 저자들은 FB·bull breed가 clinically significant external torsion을 보이기 쉽고 FB는 varus 없는 torsion-only 변형이 더 흔하다고 결론지었으나, 수술한 개만 포함한 단일 기관 후향적 자료이고 초록에 표본 수와 p값이 없어 — 제한적 근거.
+
+### Hematogenous polyostotic bacterial osteomyelitis
+급성 bone pain과 발열을 보인 어린 개 2마리에서 CT·MRI로 axial·appendicular skeleton을 침범한 aggressive polyostotic lesion이 확인되었고, 원발 감염원은 각각 urinary tract infection(Staphylococcus aureus)과 traumatic rectal lesion에 의한 abscess(Staphylococcus pseudintermedius)로 추정되었다 ([[papers/2026-43172893-polyostotic-osteomyelitis-juvenile-dogs|Schlachet 2026]]; 증례보고, n=2). 장기 항생제로 두 마리 모두 경과가 좋았고 저자들은 early advanced imaging과 targeted sampling을 권고했다. 앞의 감염성 관절병증 증례(Brucella canis)와 함께 감염성 골·관절 질환에서 CT·MRI와 배양이 진단의 핵심이라는 점을 보여주나 — 증례 2예에 근거한 제한적 근거.
+
 ## 상충되는 근거
 (아직 없음)
 
@@ -54,6 +60,7 @@ Maltese 4마리의 후향적 증례군에서 idiopathic immune-mediated polyarth
 - 정상 개의 iliopsoas 초음파 참고치와, 측정값 감소가 photobiomodulation 효과인지 자연 경과·rehabilitation 효과인지는 대조군 없는 n=17 연구로 알 수 없다.
 - TPLO 후 파행에서 초음파 소견(LDE tenosynovitis, meniscal lesion)의 민감도·특이도와, 무증상 TPLO 개에서의 소견 빈도는 대조군이 없는 증례군(n=30)으로는 알 수 없다.
 - Erosive polyarthritis의 방사선 소견이 치료 반응·예후를 예측하는지, Maltese 품종 소인이 더 큰 코호트에서 재현되는지는 n=4로 알 수 없다.
+- Hematogenous polyostotic osteomyelitis의 CT·MRI 소견 특징과 다른 aggressive bone lesion(종양 등)과의 감별 기준은 증례 2예로 알 수 없다.
 - Brucella canis 감염견에서 hip 침범의 빈도와 영상 소견 특징은 증례 1예로 알 수 없다.
 - 3D 초음파의 CrCL rupture 실제 진단 성능(민감도·특이도)은 생체 개 대상 연구로 검증되어야 한다.
 - TPLO 술후 방사선 골유합 점수 차이(popliteus-sparing 등)가 실제 임상 기능 회복과 상관관계가 있는지는 아직 불명확하다.
@@ -66,9 +73,13 @@ Maltese 4마리의 후향적 증례군에서 idiopathic immune-mediated polyarth
 - ETF 고정 고양이에서 방사선상 정복 정확도·골유합과 기능적 결과의 관계는 초록만으로는 알 수 없다.
 - Tibial tuberosity avulsion 후 TPA 감소·tuberosity 위치 변화가 장기 기능(성장 종료 후)에 영향을 주는지, 어느 시점의 implant 제거가 변형을 줄이는지는 5마리·역사적 대조 연구로는 알 수 없다.
 
+- Bull breed MPL에서 CT femoral torsion 차이가 수술 방법 선택(derotation 여부)과 결과에 영향을 주는지, 품종별 표본 수와 측정 재현성은 초록으로 알 수 없다.
+
 - LCPD 개의 FHNO 후 proximal femur cortical 변화가 1개월 이후에도 지속·진행하는지, 임상 기능 회복과 관련 있는지는 n=16·1개월 추적으로는 알 수 없다.
 
 ## 관련 논문
+- [[papers/2026-43172893-polyostotic-osteomyelitis-juvenile-dogs]] — 어린 개 2마리의 hematogenous polyostotic osteomyelitis, CT·MRI와 배양으로 진단, 장기 항생제로 양호 (증례보고, n=2)
+- [[papers/2026-43172684-femoral-torsion-bull-breeds-patellar-luxation]] — MPL osteotomy 개의 CT FT가 French Bulldog −2.47°, 기타 품종 16.26°로 달라 FB는 torsion-only 변형이 흔함 (후향적 연구)
 - [[papers/2026-43104872-ultrasound-iliopsoas-photobiomodulation-dogs]] — iliopsoas 초음파 morphometry 프로토콜 repeatability 양호, photobiomodulation 후 근육 직경·통증 점수 감소 (전향적 연구, n=17)
 - [[papers/2026-43107667-ultrasound-lameness-post-tplo]] — TPLO 후 지속 파행에서 초음파로 LDE tenosynovitis·meniscal lesion 확인, 발생 시기 상이 (증례군, n=30)
 - [[papers/2026-43101797-erosive-polyarthritis-maltese-dogs]] — Maltese의 erosive immune-mediated polyarthritis, carpal bone lysis, 치료 반응 제한적 (증례군, n=4)

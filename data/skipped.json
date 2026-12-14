@@ -622,5 +622,41 @@
     "title": "SD-OCT diagnosis of optic nerve head drusen and pseudopapilledema associated with advanced chorioretinopathy in a dog: case report.",
     "reason": "안과 SD-OCT 중심 증례, 기존 안과 OCT 논문(43073654)과 같이 범위 밖으로 판단(애매하여 제외)",
     "date": "2026-12-07"
+  },
+  {
+    "pmid": "43145050",
+    "title": "Keratoplasty Using Porcine Acellular Stroma (VisuVet) in Dogs Evaluated by Optical Coherence Tomography: A Case Series.",
+    "reason": "안과 OCT 중심 각막 이식 증례군, 기존 안과 OCT 건과 같이 범위 밖으로 판단(애매하여 제외)",
+    "date": "2026-12-14"
+  },
+  {
+    "pmid": "43171724",
+    "title": "Congenital vertebral malformations in French Bulldogs without owner-recognized neurologic abnormalities are not associated with reduced paraspinal mechanical sensory thresholds.",
+    "reason": "주 평가변수가 pressure algometry이고 방사선검사는 군 구분용으로 부수적(애매하여 제외)",
+    "date": "2026-12-14"
+  },
+  {
+    "pmid": "43168493",
+    "title": "Outcomes for ventral atlantoaxial stabilization with self-drilling screws and PMMA managed postoperatively with cervical coaptation: A retrospective study in 30 dogs (2015-2024).",
+    "reason": "수술 술식·임상 결과 중심, 영상은 부수적(애매하여 제외)",
+    "date": "2026-12-14"
+  },
+  {
+    "pmid": "43162455",
+    "title": "Acute Respiratory Distress Syndrome in a Dog: Managing Lung Atelectasis With Airway Pressure Release Ventilation.",
+    "reason": "인공호흡(APRV) 치료 증례, CT는 추적 보조(애매하여 제외)",
+    "date": "2026-12-14"
+  },
+  {
+    "pmid": "43168709",
+    "title": "Development of a standardized and reproducible osteochondral transplantation model in the femoral condyle of rats.",
+    "reason": "사람 질환 연구용 rat 실험동물 모델, 대상 종이 개·고양이·토끼가 아님",
+    "date": "2026-12-14"
+  },
+  {
+    "pmid": "43180218",
+    "title": "Disseminated Mast Cell Neoplasia in a Dog With Hemoperitoneum and Warm Distributive Shock.",
+    "reason": "초점이 shock 병태생리·응급 처치이고 POCUS·CT는 부수적 진단 수단(애매하여 제외)",
+    "date": "2026-12-14"
   }
 ]

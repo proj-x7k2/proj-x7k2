@@ -1,7 +1,7 @@
 ---
 title: "흉부 영상"
 scope: "폐, 기도, 종격, 흉막"
-updated: 2026-11-30
+updated: 2026-12-14
 ---
 # 흉부 영상
 
@@ -31,7 +31,11 @@ CT와 exploratory thoracotomy를 모두 받은 pyothorax 고양이 37마리에�
 ### 약물 유발 폐질환(DILD) 의심 증례
 Steroid-responsive meningitis-arteritis로 prednisone·leflunomide·cyclosporine을 투여 중이던 1세 개 1마리에서 thoracic radiograph의 interstitial pulmonary pattern과 CT의 diffuse pulmonary infiltrate·severe tracheobronchial lymphadenomegaly가 확인되었고, 감염성 원인 배제 후 leflunomide 중단과 corticosteroid에 완전히 반응해 DILD로 추정되었다 ([[papers/2026-43081715-leflunomide-induced-lung-injury-dog|Verschoor-Kirss 2026]]; 증례보고, n=1). 저자들은 수의학 최초 보고라고 밝혔다. 영상 소견은 비특이적이고 진단이 치료 반응에 근거한 추정이라 — 단일 증례에 근거한 제한적 근거.
 
+### Lung ultrasound 종설
+1980–2025년 수의·인의학 문헌을 검토한 narrative review에서 LUS는 Vet BLUE·TFAST protocol, B-lines·shred sign·tissue sign 같은 artifact와 scoring system을 통해 pulmonary edema, effusion, pneumonia, neoplasia, contusion, thromboembolism 평가에 쓰이며, peripheral lesion과 pleural effusion 검출에서 radiography·CT를 보완한다고 정리되었다 ([[papers/2026-43162139-lung-ultrasound-review|Swanepoel 2026]]; 종설). Deep lesion 시각화 한계와 operator dependency가 단점으로 지적되었다. 앞의 사체 POCUS 연구와 마취 후 LUS 연구는 이 종설이 말하는 protocol 표준화·scoring 연구에 해당한다. 체계적 검색이 아닌 narrative review이고 초록에 정확도 수치가 없어 — 근거 수준이 제한적이다.
+
 ## 남은 질문
+- LUS의 질환별 진단 정확도(민감도·특이도)를 CT 기준으로 직접 비교한 연구와 operator 간 재현성 근거는 종설 초록만으로는 알 수 없다.
 - 개에서 leflunomide 등 약물 유발 폐질환의 영상 패턴이 감염성·면역매개성 간질성 폐질환과 구분되는지, 약물 중단 후 영상이 어떻게 변하는지는 증례 1예로 알 수 없다.
 - 고양이 pyothorax에서 CT 음성 소견이 수술 불필요를 뜻하는지, 마취 하 촬영이나 영상 프로토콜이 병변 검출을 실제로 개선하는지는 수술받지 않은 개체를 포함한 전향적 연구가 필요하다.
 - 기관 narrowing 개체에서 intramural hemorrhage와 tracheal collapse를 radiograph 소견만으로 구분할 수 있는 특징이 있는지, 응고장애 환자에서 확진을 위한 영상(CT 등)이 필요한지는 증례 1예로 알 수 없다.
@@ -42,6 +46,7 @@ Steroid-responsive meningitis-arteritis로 prednisone·leflunomide·cyclosporine
 - Modified Calgary PLUS 기법의 흉막삼출 검출 우위가 양압 환기 사체가 아닌 자연호흡 임상 환자에서도 재현되는지는 아직 확인되지 않았다.
 
 ## 관련 논문
+- [[papers/2026-43162139-lung-ultrasound-review]] — 소동물 LUS 응용·protocol·artifact·scoring 종설, radiography·CT 보완, operator dependency 한계 (종설)
 - [[papers/2026-43081715-leflunomide-induced-lung-injury-dog]] — Leflunomide 투여 개에서 interstitial pattern·diffuse infiltrate, 약물 중단 후 완전 반응한 DILD 의심 (증례보고, n=1)
 - [[papers/2026-43106145-ct-surgical-findings-feline-pyothorax]] — 고양이 pyothorax에서 CT의 수술 병변 검출 민감도 낮음(parenchymal 41.7%, mediastinal 5.9%) (후향적 연구, n=37)
 - [[papers/2026-42710191-ct-atlas-feline-thorax-abdomen]] — 고양이 흉부·복부 CT-해부 대조 atlas (실험 연구, n=10)

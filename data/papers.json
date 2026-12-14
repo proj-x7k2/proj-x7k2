@@ -1,5 +1,596 @@
 [
   {
+    "pmid": "43175789",
+    "title": "Acid-Base, Electrolyte, and Echocardiographic Profiles in Cats with Stage C Hypertrophic Cardiomyopathy and Their Association with Cardiac Mortality.",
+    "journal": "Animals",
+    "year": "2026",
+    "authors": [
+      "Amir Naseri",
+      "Merve Ider",
+      "Hatice Betul Sahin",
+      "Seyhun Selcen Ozvar",
+      "Murat Kaan Durgut",
+      "Suleyman Serhat Iyigun",
+      "Berra Balci",
+      "Enes Akyuz"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175789/",
+    "doi": "",
+    "study_type": "전향적 연구",
+    "sample_size": "50",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43175789-venous-blood-gas-echocardiography-stage-c-hcm-cats",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "echocardiography"
+    ],
+    "system": [
+      "cardiovascular"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "cat",
+      "echocardiography",
+      "cardiovascular"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "Stage C HCM과 cardiogenic pulmonary edema가 있는 고양이 40마리와 건강 대조 10마리에서 venous blood gas, lactate, electrolyte와 echocardiographic 지표를 비교하고 3개월 cardiac mortality 연관 인자를 분석했다. HCM군은 대조군보다 venous pH가 낮고 PvCO2가 높았으며, left atrial enlargement, 이완기 지표 이상, 높은 LVOT Vmax를 보였다. 다중 비교 보정 후에는 laboratory-echocardiographic 상관이 유의하지 않았다. 14마리가 심장 원인으로 사망했고 arterial thromboembolism(ATE)이 사망과 연관되었다(OR 7.56; p=0.007). 1차 다변량 모델에서 낮은 HCO3−와 높은 LVOT Vmax가 사망과 연관되었으나, ATE를 보정하면 HCO3−의 연관성은 약해지고(p=0.067) LVOT Vmax만 유지되었다(p=0.007).",
+    "summary_en": "In 40 cats with stage C HCM and 10 healthy controls, HCM cats had lower venous pH and higher PvCO2, along with left atrial enlargement, impaired diastolic indices and higher LVOT Vmax. Fourteen cats died of cardiac causes; ATE was associated with mortality, and after adjusting for ATE only LVOT Vmax remained associated with mortality, while the HCO3− association was attenuated.",
+    "clinical_takeaway_ko": "Stage C HCM 고양이의 초기 평가에서 echocardiography의 LVOT Vmax를 반드시 기록해 두면 3개월 사망 위험 층화에 참고가 될 수 있다. 정맥혈 가스 지표(HCO3− 등)는 ATE 동반 여부에 따라 해석이 달라지므로 단독 예후 지표로 쓰기는 이르다."
+  },
+  {
+    "pmid": "43173051",
+    "title": "Prediction of stage B2 myxomatous mitral valve disease without an echocardiogram in dogs using a combination of clinical and radiographic variables: a retrospective multicenter study.",
+    "journal": "Journal of Veterinary Cardiology",
+    "year": "2026",
+    "authors": [
+      "S G Gordon",
+      "B F Wilson",
+      "J P Vitt",
+      "A B Saunders",
+      "S Wesselowski",
+      "S E Achen",
+      "R C Fries",
+      "R L Winter",
+      "J D Rhinehart",
+      "I S Samper",
+      "A H Estrada",
+      "J A Carlson",
+      "D Matthews",
+      "S Katodani",
+      "K Cusak",
+      "B Janacek"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173051/",
+    "doi": "10.1016/j.jvc.2026.11.004",
+    "study_type": "후향적 연구",
+    "sample_size": "896",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43173051-vhs-vlas-predict-stage-b2-mmvd",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "radiography",
+      "echocardiography"
+    ],
+    "system": [
+      "cardiovascular",
+      "thorax"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "dog",
+      "radiography",
+      "echocardiography",
+      "cardiovascular",
+      "thorax"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "Echocardiography로 MMVD를 진단받은 client-owned 개 896마리의 의무기록을 후향적으로 검토해, LA:Ao ≥1.6이고 LVIDDn ≥1.7인 군(group 2, stage B2에 합당한 cardiomegaly)과 그렇지 않은 군(group 1)을 구분하는 right lateral radiograph의 VHS·VLAS cutoff와 다변량 모델을 구했다. VHS, VLAS, 둘의 합(VHS+VLAS)의 AUC는 각각 0.815, 0.823, 0.847이었다. Murmur grade, VLAS, VHS, 나이가 다변량 모델에 유지되었고, 이들을 결합하면 예측 정확도가 향상되었다.",
+    "summary_en": "In 896 client-owned dogs with echocardiographically diagnosed MMVD, VHS, VLAS and their sum discriminated echocardiographic cardiomegaly consistent with stage B2 (LA:Ao ≥1.6 and LVIDDn ≥1.7) with AUCs of 0.815, 0.823 and 0.847. Murmur grade, VLAS, VHS and age were retained in multivariable models, and combining them improved predictive accuracy. The study was limited to referral hospitals.",
+    "clinical_takeaway_ko": "Echocardiography를 바로 시행하기 어려운 상황에서 right lateral radiograph의 VHS·VLAS, murmur grade, 나이를 함께 보면 pimobendan 시작 대상인 stage B2 가능성을 가려내는 데 도움이 될 수 있다. 다만 초록에 구체적 cutoff가 없어 원문 확인이 필요하고, 최종 staging은 echocardiography로 확인하는 것이 안전하다."
+  },
+  {
+    "pmid": "43172894",
+    "title": "Establishment of Sedation Threshold Scores for Different Procedures in Domestic Rabbits (Oryctolagus cuniculus) and French Translation of the Rabbit Sedation Scale Using Cross-Cultural Adaptation.",
+    "journal": "Journal of the American Association for Laboratory Animal Science",
+    "year": "2026",
+    "authors": [
+      "Juliette Raulic",
+      "Renata H Pinho",
+      "Ophélie Cojean",
+      "Florent Modesto",
+      "Edouard Maccolini",
+      "Julie A Hébert",
+      "Kelsey R Chapman",
+      "Claire Vergneau-Grosset",
+      "Daniel Pang"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172894/",
+    "doi": "10.30802/AALAS-JAALAS-26-105",
+    "study_type": "기타",
+    "sample_size": "",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43172894-rabbit-sedation-threshold-scores",
+    "species": [
+      "rabbit"
+    ],
+    "modality": [
+      "radiography",
+      "ultrasound"
+    ],
+    "system": [
+      "sedation-restraint"
+    ],
+    "topics": [
+      "sedation-restraint-imaging"
+    ],
+    "tags": [
+      "rabbit",
+      "radiography",
+      "ultrasound",
+      "sedation-restraint"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "검증된 rabbit sedation scale(20점 만점)을 이용해, IV catheter 삽입과 diagnostic imaging을 위해 진정된 client-owned rabbit에서 시술별 \"충분한 진정\" threshold score를 구한 다기관 연구이다. 수의사와 technician이 점수와 함께 진정이 충분한지(yes/no)를 기록했고 Youden index로 threshold를 정했다. Radiography는 8/20(AUC 0.99), ultrasonography는 13/20(AUC 0.74)이었고, IV catheter는 전체 11/20, cephalic 8/20, auricular 14/20이었다. 이 척도는 프랑스어로도 cross-cultural adaptation으로 번역되었다.",
+    "summary_en": "Using a validated 20-point rabbit sedation scale in client-owned rabbits, this multicentre study derived procedure-specific thresholds for adequate sedation. For imaging, the thresholds were 8/20 for radiography (AUC 0.99) and 13/20 for ultrasonography (AUC 0.74); for IV catheterisation 11/20 overall, 8/20 cephalic and 14/20 auricular. Ultrasonography required deeper sedation than radiography, and auricular catheterisation deeper than cephalic. The scale was also translated into French.",
+    "clinical_takeaway_ko": "토끼 진정 시 radiography는 비교적 얕은 진정(8/20)으로도 가능하지만 ultrasonography는 더 깊은 진정(13/20)이 필요하다고 보고되었으므로, 검사 종류에 맞춰 진정 깊이를 목표 점수로 정해 추가 투약 여부를 판단할 수 있다. Ultrasonography threshold는 AUC 0.74로 변별력이 낮아 보조 지표로 쓰는 것이 낫다."
+  },
+  {
+    "pmid": "43172893",
+    "title": "Hematogenous Polyostotic Bacterial Osteomyelitis in Two Juvenile Dogs.",
+    "journal": "Journal of the American Animal Hospital Association",
+    "year": "2026",
+    "authors": [
+      "Alexandra Schlachet",
+      "Juliette Burg-Personnaz",
+      "Marine Saint-Maxent",
+      "Pablo Barge-Carmona",
+      "Bérénice Lutz"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172893/",
+    "doi": "10.5326/JAAHA-MS-7522",
+    "study_type": "증례보고",
+    "sample_size": "2",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43172893-polyostotic-osteomyelitis-juvenile-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "CT",
+      "MRI"
+    ],
+    "system": [
+      "musculoskeletal"
+    ],
+    "topics": [
+      "musculoskeletal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "CT",
+      "MRI",
+      "musculoskeletal"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "급성 bone pain과 발열을 보인 어린 개 2마리에서 CT와 MRI로 axial·appendicular skeleton을 침범한 aggressive polyostotic bone lesion이 확인되어 osteomyelitis에 합당했다. 첫 증례는 urinary tract infection이 원발 감염원으로 추정되었고 urine·blood·bone biopsy에서 Staphylococcus aureus가 배양되었다. 두 번째 증례는 traumatic rectal lesion과 이차 abscess가 원발 부위였고 abscess·blood에서 Staphylococcus pseudintermedius가 배양되었다. 두 마리 모두 장기 항생제 치료로 좋은 경과를 보였다.",
+    "summary_en": "Two young dogs with acute bone pain and fever had aggressive polyostotic lesions in the axial and appendicular skeleton on CT and MRI, consistent with osteomyelitis. Hematogenous spread was suspected from a urinary tract infection (S. aureus) in one dog and from a traumatic rectal lesion with abscesses (S. pseudintermedius) in the other. Both did well with prolonged antibiotic therapy; the authors recommend early advanced imaging and targeted sampling.",
+    "clinical_takeaway_ko": "어린 개가 발열과 다발성 bone pain을 보이면 hematogenous polyostotic osteomyelitis를 감별하고, CT·MRI로 병변 분포를 확인한 뒤 bone biopsy·혈액 배양을 병행하며 원발 감염원(요로, 직장 등)도 찾아야 한다."
+  },
+  {
+    "pmid": "43172684",
+    "title": "Femoral Torsion Differs Between Bull-Type and Non-Bull-Type Dog Breeds Undergoing Femoral Corrective Osteotomy for Medial Patellar Luxation.",
+    "journal": "Veterinary and Comparative Orthopaedics and Traumatology",
+    "year": "2026",
+    "authors": [
+      "Bill Oxley",
+      "Boris Serck",
+      "Ben Keeley",
+      "Steve Bright"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172684/",
+    "doi": "10.1055/a-3008-4845",
+    "study_type": "후향적 연구",
+    "sample_size": "",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43172684-femoral-torsion-bull-breeds-patellar-luxation",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "musculoskeletal"
+    ],
+    "topics": [
+      "musculoskeletal-imaging"
+    ],
+    "tags": [
+      "dog",
+      "CT",
+      "musculoskeletal"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "단일 기관에서 medial patellar luxation(MPL) 때문에 femoral corrective osteotomy를 받은 개의 CT에서 femoral torsion(FT)과 anatomical lateral distal femoral angle(aLDFA)을 측정하고 French Bulldog(FB), FB 외 bull breed, 기타 품종을 비교했다. 평균 FT는 전체 5.77°, FB −2.47°, 비-FB bull breed 2.14°, 기타 품종 16.26°였고, 평균 aLDFA는 각각 102.63°, 99.86°, 103.64°, 104.50°였다. 저자들은 FB와 다른 bull breed가 임상적으로 의미 있는 femoral external torsion을 보이기 쉽고, FB는 varus 성분 없이 torsion만 있는 변형이 더 흔하다고 결론지었다.",
+    "summary_en": "In dogs undergoing femoral corrective osteotomy for MPL, CT-measured femoral torsion differed by breed group (FB −2.47°, non-FB bull breeds 2.14°, other breeds 16.26°). French Bulldogs and other bull breeds were predisposed to clinically significant external torsion, and FBs more often had torsion-only deformity without a varus component.",
+    "clinical_takeaway_ko": "Bull-type 품종, 특히 French Bulldog의 MPL 수술 계획에서는 distal femoral varus가 없어도 femoral torsion이 있을 수 있으므로, aLDFA만 보지 말고 CT로 torsion을 함께 측정하는 편이 좋다. 다만 수술 결과와의 관계는 이 연구에서 확인되지 않았다."
+  },
+  {
+    "pmid": "43168952",
+    "title": "Prenatal ultrasonographic diagnosis of limb-body wall complex in a cat.",
+    "journal": "JFMS Open Reports",
+    "year": "2026",
+    "authors": [
+      "Kanchanarat Mankong",
+      "Kaj Chokeshaiusaha",
+      "Thanida Sananmuang"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168952/",
+    "doi": "",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43168952-prenatal-ultrasound-limb-body-wall-cat",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "ultrasound"
+    ],
+    "system": [
+      "urogenital"
+    ],
+    "topics": [
+      "urogenital-imaging"
+    ],
+    "tags": [
+      "cat",
+      "ultrasound",
+      "urogenital"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "Dystocia로 내원한 2세 Persian 경산 queen에서 응급 transabdominal ultrasonography로 심박이 있는 태아 2마리가 확인되었고, 한 태아에서 abdominal wall disruption과 장기 evisceration, pleural effusion에 의한 폐 압박, hindlimb deformity가 관찰되었다. 응급 제왕절개로 기형 새끼 3마리가 태어났고 모두 evisceration과 arthrogryposis·phocomelia 등 limb deformity를 보여 limb-body wall complex(LBWC)에 합당했다. 저자들은 이것이 고양이 태아에서 CBWA의 prenatal ultrasonographic diagnosis를 처음 기술한 보고라고 했다.",
+    "summary_en": "A 2-year-old Persian queen with dystocia underwent emergency transabdominal ultrasonography, which showed one fetus with abdominal wall disruption and evisceration, pleural effusion with lung compression and hindlimb deformities. Caesarean section delivered three malformed kittens with evisceration and limb deformities (arthrogryposis, phocomelia), consistent with limb-body wall complex. The authors report this as the first prenatal ultrasonographic diagnosis of a complex body wall anomaly in a feline fetus.",
+    "clinical_takeaway_ko": "난산 queen의 응급 초음파에서 태아 생존 여부 확인과 함께 체벽 결손·장기 탈출 같은 중증 기형도 평가할 수 있어, 제왕절개 결정과 보호자 상담에 참고가 된다. 다만 1예이므로 민감도는 알 수 없고, 초음파로 모든 태아의 기형을 확인하지는 못했다(태아 2마리 확인, 출생 3마리)."
+  },
+  {
+    "pmid": "43167265",
+    "title": "EXPRESS: Right ventricular longitudinal systolic function in cats with restrictive versus obstructive respiratory disease.",
+    "journal": "Journal of Feline Medicine and Surgery",
+    "year": "2026",
+    "authors": [
+      "Koichi Shimizu",
+      "Chiaki Saito",
+      "Michio Fujita"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167265/",
+    "doi": "10.1177/1098612X261514585",
+    "study_type": "기타",
+    "sample_size": "30",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43167265-right-ventricular-function-cats-respiratory-disease",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "echocardiography",
+      "radiography"
+    ],
+    "system": [
+      "cardiovascular",
+      "thorax"
+    ],
+    "topics": [
+      "cardiac-imaging"
+    ],
+    "tags": [
+      "cat",
+      "echocardiography",
+      "radiography",
+      "cardiovascular",
+      "thorax"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "건강한 고양이 14마리와 호흡기 질환 고양이 16마리(restrictive lung disease [RLD] 6, obstructive airway/lung disease [OALD] 10)에서 transthoracic echocardiography로 overt pulmonary hypertension(PH)에 합당한 소견과 right ventricle(RV)의 longitudinal systolic function을 비교했다. 어느 고양이도 overt PH를 시사하는 echocardiographic 소견 조합을 보이지 않았다. RVs'(p<0.001)와 TAPSE(p=0.033)는 세 군 간 차이가 있었고 RLD 고양이가 건강 고양이보다 낮았다(RVs' p=0.001, TAPSE p=0.026). RLD와 OALD 간 차이는 없었고, right atrial diameter, RVOT acceleration time, AT:ET ratio, RV VTI는 군 간 차이가 없었다.",
+    "summary_en": "In 14 healthy cats and 16 cats with respiratory disease (6 RLD, 10 OALD), none had echocardiographic findings suggestive of overt PH. Cats with RLD had lower RVs' and TAPSE than healthy cats, with no significant difference between RLD and OALD. The authors conclude that subtle changes in longitudinal RV systolic function may occur in RLD without overt PH, with uncertain clinical significance.",
+    "clinical_takeaway_ko": "호흡기 질환 고양이의 echocardiography에서 PH 소견이 없더라도 RLD가 의심되면 RVs'와 TAPSE가 낮을 수 있음을 알아 두면 좋다. 이 값만으로 우심 기능 이상이나 예후를 판단하지는 말고, 임상적 의미는 아직 불확실하다."
+  },
+  {
+    "pmid": "43165587",
+    "title": "Severe pain associated with intracranial and spinal subarachnoid hemorrhage in a dog with acute leukemia.",
+    "journal": "Journal of Veterinary Internal Medicine",
+    "year": "2026",
+    "authors": [
+      "Hyeon-Sook Lee",
+      "Gahee Yun",
+      "Hyun-Ki Hong",
+      "Na-Hyun Kwon",
+      "Byung-Gee Ko",
+      "Se-Hoon Kim",
+      "Yong-Baek Kim",
+      "Ji-Hye Choi",
+      "Kyoung-Won Seo",
+      "Min-Ok Ryu"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165587/",
+    "doi": "",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43165587-subarachnoid-hemorrhage-acute-leukemia-dog",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "MRI"
+    ],
+    "system": [
+      "neuro",
+      "spine"
+    ],
+    "topics": [
+      "neuro-imaging"
+    ],
+    "tags": [
+      "dog",
+      "MRI",
+      "neuro",
+      "spine"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "Acute leukemia로 진단된 15세 중성화 수컷 Shih Tzu가 급성 severe cervical pain으로 내원했고, 혈소판이 16 K/μL로 심한 thrombocytopenia였다. 신경학적 검사에서 cervical hyperesthesia 외 이상은 없었으나 paroxysmal pain이 생기고 multimodal analgesia에도 악화되었다. MRI에서 intracranial·cervical subarachnoid space 전반에 T2-weighted, T1-weighted, T2-FLAIR diffuse hyperintensity와 뚜렷한 T2* signal void가 보여 subarachnoid hemorrhage로 판단되었고, 임상 악화로 보호자가 안락사를 선택했다.",
+    "summary_en": "A 15-year-old Shih Tzu with acute leukemia and severe thrombocytopenia (16 K/μL) presented with acute severe cervical pain and otherwise normal neurological findings. MRI showed diffuse T2-, T1- and FLAIR hyperintensity with prominent T2* signal voids throughout the intracranial and cervical subarachnoid spaces, consistent with subarachnoid hemorrhage. The dog was euthanized after deterioration; the authors describe this as a report of concurrent intracranial and spinal subarachnoid hemorrhage with acute leukemia.",
+    "clinical_takeaway_ko": "Thrombocytopenia가 있는 개가 신경학적 결손 없이 severe neck pain만 보여도 subarachnoid hemorrhage가 원인일 수 있으며, 이때 MRI에서 T2* (GRE) sequence가 출혈 확인에 유용하다. 뇌와 경추를 함께 촬영하는 것이 합리적이다."
+  },
+  {
+    "pmid": "43164101",
+    "title": "Relationship Between Abdominal Fat Percentage and Contrast Enhancement of Intra-Abdominal Organs in Feline Contrast-Enhanced Computed Tomography: A Retrospective Observational Study.",
+    "journal": "Veterinary Radiology & Ultrasound",
+    "year": "2027",
+    "authors": [
+      "Tomohiro Bandai",
+      "Haruka Kouzuki",
+      "Tomohiro Nakayama"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164101/",
+    "doi": "10.1111/vru.70274",
+    "study_type": "후향적 연구",
+    "sample_size": "23",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2027-43164101-abdominal-fat-contrast-enhancement-feline-ct",
+    "species": [
+      "cat"
+    ],
+    "modality": [
+      "CT"
+    ],
+    "system": [
+      "abdomen",
+      "technique"
+    ],
+    "topics": [
+      "imaging-technique-safety"
+    ],
+    "tags": [
+      "cat",
+      "CT",
+      "abdomen",
+      "technique"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "Contrast-enhanced CT를 시행한 고양이 23마리에서 abdominal fat percentage(AFP = abdominal fat volume ÷ total abdominal volume)와 장기별 contrast enhancement의 연관성을 Spearman correlation과 robust regression으로 분석했다. AFP는 spleen의 attenuation 및 enhancement와 전 phase에서 moderate positive correlation을 보였고(ρ 0.420-0.473; 비보정 분석 p<0.05), hepatic arterial-phase attenuation과도 상관했다(ρ=0.430, p=0.041). ΔHU를 중앙값으로 나눈 비교에서는 splenic portal·equilibrium phase enhancement가 높은 고양이의 AFP가 명목상 더 높았으나(p=0.034, 0.039), hepatic·renal ΔHU에서는 차이가 없었다. 저자들은 adiposity가 클수록 organ enhancement가 커지는 경향이 있다고 해석했다.",
+    "summary_en": "In 23 cats undergoing contrast-enhanced CT, abdominal fat percentage showed moderate positive correlations with splenic attenuation and enhancement across phases and with hepatic arterial-phase attenuation, but not clearly with hepatic or renal enhancement. The authors suggest that body composition may explain part of the enhancement variability and that prospective studies of alternative dosing strategies are needed.",
+    "clinical_takeaway_ko": "체중 기반(total body weight) 조영제 용량이 비만 고양이에서 effective distribution volume을 반영하지 못할 수 있으므로, 비만 고양이의 spleen enhancement가 상대적으로 강하게 보일 수 있음을 염두에 두고 판독하는 것이 좋다. 다만 용량을 줄이는 등 프로토콜을 바꿀 근거는 아직 없다."
+  },
+  {
+    "pmid": "43162139",
+    "title": "Lung ultrasound - where are we now: a review.",
+    "journal": "Journal of the South African Veterinary Association",
+    "year": "2026",
+    "authors": [
+      "C Swanepoel",
+      "A Mouton",
+      "J C Coetzee",
+      "S Govender",
+      "M L Harris",
+      "A Pimosenco",
+      "J P Schoeman"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162139/",
+    "doi": "10.36303/JSAVA.757",
+    "study_type": "종설",
+    "sample_size": "",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43162139-lung-ultrasound-review",
+    "species": [
+      "dog",
+      "cat"
+    ],
+    "modality": [
+      "ultrasound",
+      "radiography",
+      "CT"
+    ],
+    "system": [
+      "thorax"
+    ],
+    "topics": [
+      "thoracic-imaging"
+    ],
+    "tags": [
+      "dog",
+      "cat",
+      "ultrasound",
+      "radiography",
+      "CT",
+      "thorax"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "1980–2025년의 수의·인의학 문헌을 검토한 narrative review로, 소동물 lung ultrasound(LUS)의 응용을 정리하고 thoracic radiography(TRX), thoracic CT(TCT)와 비교했다. Vet BLUE, TFAST 같은 protocol과 B-lines, shred sign, tissue sign 등 artifact, scoring system이 pulmonary edema, effusion, pneumonia, neoplasia, contusion, thromboembolism 평가에 쓰인다고 정리했다. 저자들은 LUS가 방사선 없는 portable 검사이고 peripheral lesion과 pleural effusion 검출에 강점이 있으나 deep lesion 관찰과 operator dependency가 한계라고 했다.",
+    "summary_en": "This narrative review (literature 1980–2025) covers small-animal lung ultrasound, including Vet BLUE and TFAST protocols, artifacts (B-lines, shred and tissue signs) and scoring systems, and compares LUS with thoracic radiography and CT. The authors report superior sensitivity for peripheral lesions and pleural effusion and rapid point-of-care use, with limitations in deep lesion visualisation and operator dependency. They conclude that LUS is emerging as a frontline modality and that protocols need further refinement.",
+    "clinical_takeaway_ko": "호흡곤란 환자의 초기 평가에서 Vet BLUE·TFAST로 pleural effusion, pulmonary edema, pneumothorax 여부를 빠르게 확인하고 방사선 촬영 전 stabilization 결정에 활용할 수 있다. 다만 deep parenchymal lesion은 놓칠 수 있어 음성 소견을 radiography·CT 대체로 해석하지 않는다."
+  },
+  {
+    "pmid": "43161241",
+    "title": "Routine Urinalysis Assessment After Recent MRI Using a Gadolinium-Based Contrast Agent: A Prospective Paired Study in 30 Dogs Without Advanced Kidney Disease.",
+    "journal": "Veterinary Radiology & Ultrasound",
+    "year": "2027",
+    "authors": [
+      "Rémi Bellon",
+      "Julien Fritz",
+      "Benoit Rannou",
+      "Swann Barthe",
+      "Elsa Edery",
+      "Delphine Rault"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161241/",
+    "doi": "10.1111/vru.70290",
+    "study_type": "전향적 연구",
+    "sample_size": "30",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2027-43161241-urinalysis-after-gadolinium-mri-dogs",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "MRI"
+    ],
+    "system": [
+      "urogenital",
+      "technique"
+    ],
+    "topics": [
+      "imaging-technique-safety"
+    ],
+    "tags": [
+      "dog",
+      "MRI",
+      "urogenital",
+      "technique"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "MRI를 위해 의뢰된 개 30마리에서 gadoterate meglumine(GBCA) 정맥 투여 전후로 cystocentesis를 두 번 시행해 urinalysis(dipstick, USG, UPCR, sediment)를 paired 비교했다. 두 cystocentesis 간격 중앙값은 60분(35-100분), GBCA 투여 후 두 번째 채뇨까지는 중앙값 15분(10-30분)이었다. Urinary pH는 평균 6.67에서 6.52로 약간 감소했고(p=0.048), dipstick hematuria는 43.3%에서 73.3%로 증가했으나(p=0.016) 저자들은 반복 cystocentesis 때문일 가능성이 높다고 보았다. 그 외 parameter는 유의한 변화가 없었다.",
+    "summary_en": "In 30 dogs, paired urinalysis before and 10-30 minutes after IV gadoterate meglumine showed only a slight decrease in urinary pH and an increase in dipstick hematuria, the latter most likely attributable to repeated cystocentesis. USG, UPCR and other sediment findings did not change significantly, so routine urinalysis within 30 minutes after contrast-enhanced MRI appears interpretable.",
+    "clinical_takeaway_ko": "Gadoterate meglumine을 쓴 MRI 직후(30분 이내)에 cystocentesis로 얻은 urinalysis는 pH가 약간 낮아질 수 있음만 감안하면 해석해도 된다. 같은 마취 중 두 번 천자하면 hematuria가 생길 수 있으므로, 채뇨는 가능하면 1회로 하고 hematuria 소견은 천자 영향을 고려한다."
+  },
+  {
+    "pmid": "43155764",
+    "title": "Applicability of B-mode ultrasound, Doppler, and ARFI elastography in the diagnosis and therapeutic monitoring of multicentric lymphoma in dogs.",
+    "journal": "BMC Veterinary Research",
+    "year": "2026",
+    "authors": [
+      "Michelle do Carmo Pereira Rocha",
+      "Igor Cezar Kniphoff da Cruz",
+      "Bruna Bressianini Lima",
+      "Gabriel João Unger Carra",
+      "Laís Calazans Menescal Linhares",
+      "Ricardo Andres Ramirez Uscategui",
+      "Heidge Fukumasu",
+      "Gabriela Castro Lopes Evangelista",
+      "Josiane de Morais Pazzini",
+      "Marcus Antônio Rossi Feliciano",
+      "Andrigo Barboza de Nardi"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155764/",
+    "doi": "",
+    "study_type": "전향적 연구",
+    "sample_size": "36",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43155764-arfi-elastography-canine-lymphoma",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "ultrasound"
+    ],
+    "system": [
+      "oncology"
+    ],
+    "topics": [
+      "oncologic-imaging"
+    ],
+    "tags": [
+      "dog",
+      "ultrasound",
+      "oncology"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "Multicentric B-cell lymphoma 개 20마리와 건강 대조 16마리를 전향적으로 평가해, CHOP chemotherapy 전후 여러 시점에서 lymph node의 morphology, echotexture, vascularization, shear-wave velocity(SWV)를 ultrasonography로 분석했다. 진단 시 lymphoma군의 림프절은 대조군보다 더 둥글고 불균질하며 stiffer했고(p<0.001), complete response를 보인 개에서 SWV가 유의하게 감소했다가(p=0.033) relapse 시 다시 증가했다. 진단 시 SWV >3.11 m/s는 짧은 생존과 연관되었다(HR 6.27; p=0.006). 조직에서는 immature type III collagen이 우세했다.",
+    "summary_en": "In 20 dogs with multicentric B-cell lymphoma and 16 healthy controls, lymph nodes in lymphoma were rounder, more heterogeneous and stiffer than controls (p<0.001). SWV fell significantly in dogs reaching complete response (p=0.033) and rose again at relapse. An SWV above 3.11 m/s at diagnosis predicted shorter survival (HR 6.27; p=0.006), and lymphoma nodes had more immature type III collagen. The authors suggest ARFI elastography and Doppler as non-invasive tools for monitoring and prognosis.",
+    "clinical_takeaway_ko": "림프종 개의 CHOP 치료 중 caliper 측정에 더해 ARFI elastography가 가능한 장비라면 SWV를 추적해 relapse 조기 감지에 활용해 볼 수 있다. 다만 3.11 m/s cutoff는 소규모 단일 코호트에서 나온 값이라 장비마다 보정·검증 없이 그대로 쓰기 어렵다."
+  },
+  {
+    "pmid": "43151069",
+    "title": "Case Report: Change in the 18F-fluorodeoxyglucose avidity of the pituitary lesion following trilostane treatment in a dog with presumptive pituitary-dependent hypercortisolism.",
+    "journal": "Frontiers in Veterinary Science",
+    "year": "2026",
+    "authors": [
+      "Yueui Lee",
+      "Yoonhoi Koo",
+      "Yeon Chae",
+      "Sang-Hwan Hyun",
+      "Taesik Yun",
+      "Hakhyun Kim",
+      "Byeong-Teck Kang"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151069/",
+    "doi": "",
+    "study_type": "증례보고",
+    "sample_size": "1",
+    "evidence_basis": "abstract",
+    "starred": false,
+    "file": "2026-43151069-fdg-pet-ct-pituitary-trilostane-dog",
+    "species": [
+      "dog"
+    ],
+    "modality": [
+      "nuclear-medicine",
+      "CT",
+      "MRI"
+    ],
+    "system": [
+      "endocrine",
+      "neuro"
+    ],
+    "topics": [
+      "endocrine-imaging",
+      "nuclear-medicine-imaging"
+    ],
+    "tags": [
+      "dog",
+      "nuclear-medicine",
+      "CT",
+      "MRI",
+      "endocrine",
+      "neuro"
+    ],
+    "added_on": "2026-12-14",
+    "summary_ko": "6세 중성화 암컷 Maltese가 polyuria·polydipsia와 발작으로 내원했고, ACTH stimulation test·임상병리·복부 ultrasonography 소견이 PDH에 합당했다. MRI에서 5.25 × 3.88 × 9.1 mm의 pituitary microtumor가 확인되었고, 진단 시 FDG-PET/CT에서 4.66 × 3.75 × 8.02 mm의 enhancing mass가 SUVmax 2.81, TBR 1.28로 나타났다. Trilostane 치료 127일째 추적 PET/CT에서 mass는 11.2 × 6.65 × 8.7 mm의 macrotumor로 커졌고 SUVmax 3.49, TBR 1.37로 FDG uptake도 증가했다.",
+    "summary_en": "A 6-year-old Maltese with presumptive PDH had a pituitary microtumor on MRI and FDG-PET/CT (SUVmax 2.81, TBR 1.28). After 127 days of trilostane, follow-up contrast-enhanced CT showed enlargement to a macrotumor with increased FDG uptake (SUVmax 3.49, TBR 1.37). This is a serial FDG-PET/CT report of progressive pituitary tumor growth with rising FDG uptake during trilostane therapy.",
+    "clinical_takeaway_ko": "Trilostane으로 PDH를 조절하는 동안에도 pituitary tumor가 커질 수 있으므로, 신경학적 증상이 생기거나 임상 조절이 흔들리면 MRI·CT 추적을 고려할 수 있다. FDG uptake 변화의 임상적 의미는 1예로는 판단할 수 없다."
+  },
+  {
     "pmid": "43144579",
     "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
     "journal": "Journal of Veterinary Internal Medicine",

@@ -1,7 +1,7 @@
 ---
 title: "심장·대혈관 영상"
 scope: "심초음파, 심장 CT, 대혈관"
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 # 심장·대혈관 영상
 
@@ -111,7 +111,19 @@ TVD와 severe TR이 있는 개 10마리에서 pimobendan 투여 전과 중앙값
 ### French bulldog pulmonic stenosis의 echocardiographic 예후 지표
 PS French bulldog 113마리(intervention 81마리: BPV 59, stent 18, 둘 다 4; atenolol 99마리)의 Bayesian survival 분석에서, 동반 선천성 질환(HR 3.14)·임상 증상(HR 3.01)·right-sided CHF(HR 3.37; 89% HDI 0.83-7.15)와 함께 정규화된 RVFWd(HR 1.82)·RAD(HR 1.36)가 사망 hazard 증가와, TAPSE는 보호적 효과(HR 0.69)와 연관되었다 ([[papers/2026-43118299-pulmonic-stenosis-french-bulldogs-survival|Vastano 2026]]; 후향적 연구, n=113). Intervention 전체는 생존을 개선하지 않았고(HR 0.90; 0.37-1.58) high-pressure BPV(28마리)가 low-pressure BPV(35마리)보다 유리할 가능성(HR 0.43)과 intervention 후 atenolol의 보호 효과(HR 0.26)가 제시되었으나, HDI가 넓고 치료 선택이 무작위가 아닌 후향적 자료라 — 제한적 근거. 앞의 CFD 연구가 PS의 혈류역학을 모델링한 반면, 이 연구는 routine echocardiography 지표가 예후와 연관됨을 보여준다.
 
+### 호흡기 질환 고양이의 RV longitudinal systolic function
+건강 고양이 14마리와 호흡기 질환 고양이 16마리(RLD 6, OALD 10)의 echocardiography에서 overt PH에 합당한 소견 조합은 아무도 없었으나, RLD 고양이의 RVs'(p=0.001)와 TAPSE(p=0.026)가 건강 고양이보다 낮았고 RLD와 OALD 간 차이는 없었다 ([[papers/2026-43167265-right-ventricular-function-cats-respiratory-disease|Shimizu 2026]]; 기타(비교 연구), n=30). 저자들도 임상적 의미가 불확실하다고 했고 RLD가 6마리뿐이라 — 제한적 근거. 개 heartworm에서 우심 remodeling을 다룬 위 연구들과 달리 PH가 없는 고양이 호흡기 질환에서의 미세한 RV 기능 변화를 다룬다. (흉부 소견은 [[topics/thoracic-imaging]] 참고.)
+
+### Stage C HCM 고양이의 echocardiographic 예후 지표
+Stage C HCM(cardiogenic pulmonary edema 동반) 고양이 40마리와 건강 대조 10마리의 전향적 연구에서 HCM군은 left atrial enlargement, 이완기 지표 이상, 높은 LVOT Vmax를 보였고, 14마리가 3개월 내 심장 원인으로 사망했다 ([[papers/2026-43175789-venous-blood-gas-echocardiography-stage-c-hcm-cats|Naseri 2026]]; 전향적 연구, n=50). ATE가 사망과 연관되었고(OR 7.56; p=0.007), ATE 보정 후에도 LVOT Vmax는 사망과 연관된 반면(p=0.007) HCO3−의 연관성은 약해졌다(p=0.067). 사망 14건·대조군 10마리의 단일 연구이고 LVOT Vmax cut-off가 초록에 없어 — 제한적 근거. 위의 LA 중심 근거(LA reservoir strain, 종설)와 달리 이 연구는 LVOT 폐쇄 지표가 stage C 예후와 연관될 수 있음을 보여준다.
+
+### 흉부 방사선(VHS·VLAS)과 임상 변수로 stage B2 MMVD 예측
+Echocardiography로 진단된 MMVD 개 896마리의 후향적 다기관 연구에서, right lateral radiograph의 VHS(AUC 0.815), VLAS(0.823), 둘의 합 VHS+VLAS(0.847)가 echocardiographic cardiomegaly(LA:Ao ≥1.6 및 LVIDDn ≥1.7, stage B2에 합당)를 구분했다 ([[papers/2026-43173051-vhs-vlas-predict-stage-b2-mmvd|Gordon 2026]]; 후향적 연구, n=896). Murmur grade, VLAS, VHS, 나이가 다변량 모델에 유지되었고 이들을 결합하면 예측 정확도가 향상되었다. 앞의 머신러닝 선별 모델(AUC 0.922, n=387)이 혈액·요검사 변수까지 쓴 것과 달리 이 연구는 진료실에서 얻는 변수만으로 접근했다는 점이 다르며, 두 연구 모두 echocardiography 없이 B2를 선별하려는 같은 방향이다. 의뢰병원 환자만 포함되어 1차 진료로의 일반화가 제한되고 초록에 cutoff가 없어 — 제한적 근거.
+
 ## 남은 질문
+- MMVD에서 VHS·VLAS·murmur grade·나이 결합 모델의 구체적 cutoff와 민감도·특이도, 1차 진료 환경에서의 성능은 초록으로 알 수 없다. 앞의 머신러닝 모델과의 직접 비교도 없다.
+- 호흡기 질환 고양이의 낮은 RVs'·TAPSE가 임상 경과나 이후 PH 발생과 연관되는지, RLD 진단 기준별 결과는 6마리 연구로는 알 수 없다.
+- Stage C HCM에서 LVOT Vmax의 구체적 예후 cut-off와 ATE·HCO3−와의 독립성은 사망 14건의 단일 연구로는 알 수 없다.
 - French bulldog PS에서 RVFWd·RAD·TAPSE의 구체적 예후 cut-off와, high-pressure BPV의 이점이 교란 보정 후에도 유지되는지는 후향적 Bayesian 분석만으로 알 수 없다.
 - PMV·mirror-image ccTGA 같은 드문 선천성 기형의 고양이에서의 빈도, 영상 진단 기준, 예후는 증례 1-2예로 알 수 없다.
 - 고양이 LAE 방사선 지표의 구체적 cut-off와 민감도·특이도, 관찰자 간 절대값 차이(VHS·RLAD)가 추적 평가에 미치는 영향은 초록으로 알 수 없고 moderate LAE군이 작다(n=6).
@@ -152,6 +164,9 @@ PS French bulldog 113마리(intervention 81마리: BPV 59, stent 18, 둘 다 4; 
 - C-Echo로 얻은 LVWT가 S-Echo보다 작게 측정되는 경향이 있어 HCM 진단 cut-off를 그대로 쓸 수 있는지, C-Echo 전용 기준값이 필요한지, C-Echo가 HCM 분류를 실제로 바꾸는지는 알 수 없다. 조영제 안전성도 초록에 제시되지 않았다.
 
 ## 관련 논문
+- [[papers/2026-43173051-vhs-vlas-predict-stage-b2-mmvd]] — VHS·VLAS(AUC 0.815·0.823, 합 0.847)와 murmur grade·나이 결합으로 stage B2 MMVD cardiomegaly 예측 (후향적 연구, n=896)
+- [[papers/2026-43175789-venous-blood-gas-echocardiography-stage-c-hcm-cats]] — Stage C HCM 고양이에서 ATE 보정 후에도 LVOT Vmax가 3개월 심장 사망과 연관 (전향적 연구, n=50)
+- [[papers/2026-43167265-right-ventricular-function-cats-respiratory-disease]] — RLD 고양이에서 overt PH 없이 RVs'·TAPSE 저하, RLD와 OALD 간 차이 없음 (기타, n=30)
 - [[papers/2026-43110904-parachute-mitral-valve-cats]] — 1세 미만 고양이 2마리에서 echocardiography로 parachute mitral valve 진단, 1마리 병리 확인 (증례보고, n=2)
 - [[papers/2026-43144579-mirror-image-cctga-cat]] — Echocardiography·ECG-gated CT로 mirror-image ccTGA·pulmonary stenosis·heterotaxy 생전 진단 (증례보고, n=1)
 - [[papers/2026-43118299-pulmonic-stenosis-french-bulldogs-survival]] — French bulldog PS에서 RVFWd·RAD 증가는 불리, TAPSE는 보호적, intervention 자체는 생존 개선 불확실 (후향적 연구, n=113)
